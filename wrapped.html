@@ -30,14 +30,14 @@
 <body>
     <div data-layout="nav"></div>
     <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
-    <script src="assets/js/cookies.js?v=20261119a"></script>
+    <script src="assets/js/cookies.js?v=20261203b"></script>
     <script src="assets/js/layout.js?v=20261203a"></script>
     <main class="wrapped pb-5">
         <div class="container" id="wrappedContainer">
         <div class="row">
             <div class="col-12 pt-7 lg:pt-12">
                 <h1 class="kb-paginakop">Kleine Boodschap Wrapped <span id="selectedYear"></span></h1>
-                <p class="fs-lg fw-light">Ontdek unieke statistieken en jaaroverzichten van de Kleine Boodschap podcast in Wrapped.</p>
+                <p class="fs-lg fw-light">Hoe zag het jaar van Kleine Boodschap eruit? Afleveringen, luistertijd, de langste zit en jouw favorieten op een rij.</p>
                 <!-- Alert: Wrapped blijft beschikbaar tot 1 maart -->
                 <div id="wrappedAlert" class="alert theme-info d-none" role="alert">
                     <i class="bi bi-info-circle-fill me-3"></i>
@@ -62,7 +62,7 @@
                     <div class="card-body">
                         <div class="row mb-5">
                             <div class="col-12 md:col-9">
-                                <label for="categoryFilter" class="form-label">Filter op categorie:</label>
+                                <label for="categoryFilter" class="form-label">Categorie</label>
                                 <select id="categoryFilter" class="form-control">
                                     <option value="all">Alle categorieën</option>
                                     <option value="nieuws">Nieuws</option>
@@ -72,7 +72,7 @@
                                 </select>
                             </div>
                             <div class="col-12 md:col-3">
-                                <label for="yearSelect" class="form-label">Kies een ander jaar:</label>
+                                <label for="yearSelect" class="form-label">Jaar</label>
                                 <select id="yearSelect" class="form-control"></select>
                             </div>
                         </div>
@@ -135,7 +135,7 @@
                                 <th aria-sort="none"><button type="button" class="kb-sorteerknop" onclick="sortTable(1)">ID <i class="bi bi-sort-down" aria-hidden="true"></i></button></th>
                                 <th>Titel</th>
                                 <th>Categorie</th>
-                                <th aria-sort="none"><button type="button" class="kb-sorteerknop" onclick="sortTable(4)">Tijdsduur <i class="bi bi-sort-down" aria-hidden="true"></i></button></th>
+                                <th aria-sort="none"><button type="button" class="kb-sorteerknop" onclick="sortTable(4)">Duur <i class="bi bi-sort-down" aria-hidden="true"></i></button></th>
                                 <th aria-sort="none"><button type="button" class="kb-sorteerknop" onclick="sortTable(5)">Datum <i class="bi bi-sort-down" aria-hidden="true"></i></button></th>
                             </tr>
                         </thead>

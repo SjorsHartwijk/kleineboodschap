@@ -105,7 +105,14 @@ function loadEpisodesPerYear() {
     })
     .catch(error => {
         console.error('Error:', error);
-        alert('Er is een fout opgetreden bij het laden van de gegevens.');
+        // Melding op de pagina zelf, niet als pop-up
+        const canvas = document.getElementById('yearBarChart');
+        if (canvas) {
+            const melding = document.createElement('p');
+            melding.className = 'small kb-muted mt-3';
+            melding.textContent = 'De afleveringen konden niet geladen worden. Probeer het later nog eens.';
+            canvas.replaceWith(melding);
+        }
     });
 }
 

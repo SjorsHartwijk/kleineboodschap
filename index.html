@@ -31,7 +31,7 @@
     <!-- Navigation-->
     <div data-layout="nav"></div>
     <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
-    <script src="assets/js/cookies.js?v=20261119a"></script>
+    <script src="assets/js/cookies.js?v=20261203b"></script>
     <script src="assets/js/layout.js?v=20261203a"></script>
     <main>
     <div class="container">
@@ -165,7 +165,7 @@
                             </div>
                             <!-- Legenda en filter voor alle drie de weergaven (assets/js/chart_episodes.js) -->
                             <div class="kb-filterlegenda mt-5" id="grafiekLegenda" role="group" aria-label="Filter op categorie"></div>
-                            <p class="small kb-muted mt-1 mb-3">Klik op een categorie om die te verbergen of weer te tonen.</p>
+                            <p class="small kb-muted mt-1 mb-3">Klik op een categorie om die aan of uit te zetten.</p>
                             <div class="tab-content kb-filtergebied">
                                 <div class="tab-pane" id="grafiekV" role="tabpanel" aria-labelledby="grafiekV-tab" tabindex="0">
                                     <p class="small kb-muted mb-3">Duur per aflevering in minuten, van aflevering 1 bovenaan tot de nieuwste onderaan. Tik of wijs een staaf aan voor de titel.</p>
@@ -192,8 +192,8 @@
                         <div class="card-body">
                             <h3 class="h4">Publicatiedagen</h3>
                             <p>
-                                De meeste afleveringen van Kleine Boodschap verschijnen op maandag. Momenteel <strong id="mondayCount"></strong> van de in totaal <span id="totalCount"></span>
-                                geïndexeerde afleveringen. In het staafdiagram hieronder zie je op welke dagen de overige <strong id="otherCount"></strong> afleveringen zijn verschenen.</p>
+                                De meeste afleveringen van Kleine Boodschap verschijnen op maandag: <strong id="mondayCount"></strong> van de <span id="totalCount"></span>.
+                                Hieronder zie je op welke dagen de andere <strong id="otherCount"></strong> verschenen.</p>
                                 <script>
                                     // Wait for mondayCount and totalCount to be set
                                     function updateOtherCount() {
@@ -271,7 +271,7 @@
                     <div class="card mb-5 h-100">
                         <div class="card-body">
                             <h3 class="h4">Gesproken taal</h3>
-                            <p>In deze meter zie je een overzicht van alle geïndexeerde afleveringen en in welke talen deze worden gesproken.</p>
+                            <p>Bijna alle afleveringen zijn in het Nederlands, een enkele is in het Engels.</p>
                             <canvas id="languageChart" role="img" aria-label="Ringdiagram van de gesproken talen in de afleveringen"></canvas>
                         </div>
                     </div>
@@ -280,10 +280,8 @@
             <div class="card my-5">
                 <div class="card-body">
                     <h3 class="h4 card-title">Door de jaren heen</h3>
-                    <p class="card-text">In dit staafdiagram zie je het aantal gepubliceerde afleveringen van Kleine Boodschap per
-                                kalenderjaar, gestapeld per categorie.</p>
-                    <small class="card-text fst-italic">Tip: klik op de categorieën onder het diagram om deze aan of uit
-                                te zetten.</small>
+                    <p class="card-text">Hoeveel afleveringen er elk jaar verschenen, per categorie.</p>
+                    <small class="card-text fst-italic">Klik op een categorie om die aan of uit te zetten.</small>
                     <canvas id="yearBarChart" role="img" aria-label="Staafdiagram van het aantal gepubliceerde afleveringen per jaar"></canvas>
                 </div>
             </div>
@@ -317,7 +315,7 @@
     </div>
     <div class="dialog-body">
         <span id="modalEpisodeBadge" class="badge mb-7"></span>
-        <p><strong>Tijdsduur:</strong> <span id="modalTijd"></span> minuten<br/>
+        <p><strong>Duur:</strong> <span id="modalTijd"></span> minuten<br/>
         <strong>Publicatiedatum:</strong> <span id="modalDatum"></span></p>
     </div>
 </dialog>
@@ -382,7 +380,7 @@
     </script>
     <!-- grafieken -->
     <script src="assets/js/chart_episodes.js?v=20261119a" defer></script>
-    <script src="assets/js/chart_episodes_year.js?v=20261119a" defer></script>
+    <script src="assets/js/chart_episodes_year.js?v=20261203b" defer></script>
     <script src="assets/js/chart_languages.js?v=20261119a" defer></script>
     <script src="assets/js/mijlpalen.js?v=20261119a" defer></script>
     <script src="assets/js/homepage.js?v=20261119a" defer></script>

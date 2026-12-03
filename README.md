@@ -78,6 +78,9 @@ De menubalk bovenaan (met de datumregel eronder) en de footer staan op één ple
 
 Op mobiel en tablet blijft de menubalk bovenaan staan bij het scrollen. De knop naar Wrapped wordt automatisch alleen getoond van 1 januari t/m eind februari (en altijd op de Wrapped-pagina zelf).
 
+### Teksten schrijven
+Alle teksten op de site volgen dezelfde toon: informeel, warm en precies, met *je* voor de bezoeker en *ik* voor de maker. Zie [TONE-OF-VOICE.md](TONE-OF-VOICE.md) voor de regels, vaste woorden en een snelle check.
+
 ## Bijdragen
 
 Pull requests zijn welkom. Voor grote veranderingen, open alsjeblieft eerst een probleem om te bespreken wat je zou willen veranderen.

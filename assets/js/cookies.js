@@ -76,7 +76,7 @@
             <figcaption class="blockquote-footer mb-0"><cite>Heks</cite></figcaption>
         </figure>
         <h2 id="kbCookiesTitel" class="h5">Cookies op deze website</h2>
-        <p class="small">Deze website bewaart een paar kleine dingen op je apparaat om goed te werken. Daarnaast willen we graag met <strong>Google Analytics</strong> bijhouden hoe de site wordt gebruikt, maar alleen als jij daar toestemming voor geeft. Je kunt je keuze altijd wijzigen via <em>Cookies</em> onderaan de pagina of in het instellingenmenu (tandwiel).</p>
+        <p class="small">Deze website bewaart een paar kleine dingen op je apparaat om goed te werken. Daarnaast wil ik graag met <strong>Google Analytics</strong> bijhouden hoe de site wordt gebruikt, maar alleen als jij daar toestemming voor geeft. Je kunt je keuze altijd wijzigen via <em>Cookies</em> onderaan de pagina of in het instellingenmenu (het schuifjes-icoon rechtsboven).</p>
 
         <div class="kb-cookiegroep">
             <div class="form-field">
