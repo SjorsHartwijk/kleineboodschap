@@ -13,13 +13,14 @@
     const paginas = [
         { href: 'index.html', titel: 'Home' },
         { href: 'afleveringen.html', titel: 'Afleveringen' },
+        { href: 'wrapped.html', titel: 'Wrapped', wrapped: true },
         { href: 'kaart.html', titel: 'Kaart' },
         { href: 'kalender.html', titel: 'Kalender' },
         { href: 'gasten.html', titel: 'Gasten' },
-        { href: 'reeks.html', titel: 'Reeks' },
-        { href: 'luisteren.html', titel: 'Luistertip' },
         { href: 'mijlpalen.html', titel: 'Mijlpalen' },
-        { href: 'wrapped.html', titel: 'Wrapped', wrapped: true },
+        { href: 'luisteren.html', titel: 'Luistertip' },
+        { href: 'reeks.html', titel: 'Reeks' },
+        { href: 'speeltuin.html', titel: 'Speeltuin' },
         { href: 'over.html', titel: 'Over' },
     ];
 

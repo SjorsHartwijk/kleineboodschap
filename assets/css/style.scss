@@ -2337,4 +2337,243 @@ main:focus {
         text-underline-offset: 4px;
     }
 }
+
+/* ==========================================================================
+   Speeltuin (speeltuin.html): zelf een grafiek bouwen of twee reeksen vergelijken
+   ========================================================================== */
+:root,
+[data-bs-theme=light] {
+    --kb-reeks-a: #1B2A36;
+    --kb-reeks-b: #8EA3B6;
+}
+[data-bs-theme=dark] {
+    --kb-reeks-a: #EDE6D6;
+    --kb-reeks-b: #5C7891;
+}
+.kb-speelintro {
+    max-width: 640px;
+    font-size: 1.125rem;
+    color: var(--kb-muted);
+}
+.kb-speelmodus {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--kb-text);
+}
+.kb-vragen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 20px 0 32px;
+}
+.kb-vraag {
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--kb-border);
+    border-radius: 2px;
+    background-color: var(--kb-surface);
+    color: var(--kb-text);
+    font: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+    &:hover {
+        border-color: var(--kb-primary);
+    }
+    &[aria-pressed=true] {
+        background-color: var(--kb-primary);
+        border-color: var(--kb-primary);
+        color: var(--kb-on-primary);
+        font-weight: 500;
+    }
+}
+.kb-speeltuin {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: flex-start;
+}
+.kb-speelpaneel {
+    flex: 1 1 260px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--kb-border);
+    @media (max-width: 767.98px) {
+        max-width: none;
+    }
+}
+.kb-speelgrafiek {
+    flex: 999 1 560px;
+    min-width: 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--kb-border);
+}
+.kb-veldlabel {
+    display: block;
+    margin-bottom: 6px;
+    padding: 0;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--kb-muted);
+}
+.kb-soorten {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+.kb-soortknop {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid var(--kb-border);
+    border-radius: 2px;
+    background-color: var(--kb-surface);
+    color: var(--kb-text);
+    font: inherit;
+    cursor: pointer;
+    &:hover {
+        border-color: var(--kb-primary);
+    }
+    &[aria-pressed=true] {
+        border: 2px solid var(--kb-text);
+        font-weight: 600;
+    }
+}
+.kb-periode {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.kb-periode-velden,
+.kb-reeks-velden {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+.kb-reeks-velden {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    @media (max-width: 575.98px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+.kb-speelpaneel select:disabled {
+    opacity: .55;
+}
+.kb-speeltitel {
+    margin: 0;
+    font-family: "Alegreya", serif;
+    font-weight: 700;
+    font-size: 1.85rem;
+    line-height: 1.15;
+}
+.kb-speelcanvas {
+    position: relative;
+    height: 380px;
+    margin-top: 16px;
+    @media (max-width: 575.98px) {
+        height: 300px;
+    }
+}
+.kb-speelcanvas-laag {
+    height: 280px;
+}
+.kb-watzie {
+    margin-top: 28px;
+    padding: 16px 0;
+    border-top: 1px solid var(--kb-border);
+    border-bottom: 1px solid var(--kb-border);
+    h3 {
+        margin: 0 0 6px;
+        font-family: inherit;
+        font-size: .8rem;
+        font-weight: 600;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        color: var(--kb-muted);
+    }
+    p {
+        margin: 0;
+        font-size: 1.05rem;
+    }
+}
+.kb-waarschuwing {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-top: 12px;
+    font-size: .875rem;
+    svg {
+        flex: none;
+        margin-top: 2px;
+        color: var(--kb-cat-nieuws);
+    }
+    p {
+        margin: 0;
+    }
+}
+.kb-speelacties {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+    margin-top: 28px;
+}
+.kb-reeksen {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    @media (max-width: 767.98px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+.kb-reeks {
+    min-width: 0;
+    margin: 0;
+    padding: 16px 0 0;
+    border: 0;
+    border-top: 4px solid var(--kb-reeks-kleur);
+    legend {
+        float: none;
+        width: auto;
+        margin: 0 0 12px;
+        padding: 0;
+        font-family: "Alegreya", serif;
+        font-weight: 700;
+        font-size: 1.5rem;
+    }
+}
+.kb-reeks-a { --kb-reeks-kleur: var(--kb-reeks-a); }
+.kb-reeks-b { --kb-reeks-kleur: var(--kb-reeks-b); }
+.kb-reeksstip {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    vertical-align: -1px;
+    background-color: var(--kb-reeks-kleur, var(--kb-reeks-a));
+    border: 1px solid var(--kb-text);
+}
+.kb-reeksstip-a { --kb-reeks-kleur: var(--kb-reeks-a); }
+.kb-reeksstip-b { --kb-reeks-kleur: var(--kb-reeks-b); }
+.kb-vergelijktabel {
+    font-size: 1.05rem;
+    th[scope=col] {
+        font-size: .8rem;
+        font-weight: 600;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        color: var(--kb-muted);
+        white-space: nowrap;
+    }
+    th[scope=row] {
+        font-weight: 500;
+    }
+}
 }

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/theme.js?v=20261119a"></script>
+    <script src="assets/js/instellingen.js?v=20261119a"></script>
+    <link rel="stylesheet" href="assets/vendor/bootstrap-6.0.0-alpha.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203a">
+    <link rel="preload" href="assets/fonts/geist-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/alegreya-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#154666"/>
+    <title>Speeltuin: bouw je eigen grafiek | Kleine Boodschap Data</title>
+    <meta name="description" content="Stel je eigen vraag aan de data van Kleine Boodschap: kies wat je wilt zien en de grafiek tekent zich vanzelf. Of vergelijk twee periodes of categorieën met elkaar.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://kbdata.nl/speeltuin.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Kleine Boodschap Data">
+    <meta property="og:title" content="Speeltuin: bouw je eigen grafiek | Kleine Boodschap Data">
+    <meta property="og:description" content="Stel je eigen vraag aan de data van Kleine Boodschap: kies wat je wilt zien en de grafiek tekent zich vanzelf. Of vergelijk twee periodes of categorieën met elkaar.">
+    <meta property="og:url" content="https://kbdata.nl/speeltuin.html">
+    <meta property="og:image" content="https://kbdata.nl/assets/images/opengraph.png">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="d-flex flex-column h-100">
+    <!-- Navigation-->
+    <div data-layout="nav"></div>
+    <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
+    <script src="assets/js/cookies.js?v=20261119a"></script>
+    <script src="assets/js/layout.js?v=20261203a"></script>
+    <main class="flex-shrink-0" id="speeltuin">
+        <section class="py-12">
+            <div class="container">
+                <h1 class="kb-paginakop">Speeltuin</h1>
+                <p class="kb-speelintro">In deze virtuele speeltuin stel je je eigen grafieken en waarden samen met de beschikbare data van de podcast Kleine Boodschap. Kies wat je wilt zien en bouw zelf grafieken.</p>
+                <p class="kb-muted fst-italic">Tip: deze pagina bekijk je het best op een groot scherm, zoals een desktop of laptop.</p>
+                <p class="small kb-muted" data-kb-snelheid-notitie hidden></p>
+
+                <div class="kb-speelmodus d-flex flex-wrap column-gap-7 row-gap-1" role="group" aria-label="Kies wat je wilt doen">
+                    <button type="button" class="btn btn-outline-secondary active" data-modus="bouw" aria-pressed="true" aria-controls="bouw">Bouw je grafiek</button>
+                    <button type="button" class="btn btn-outline-secondary" data-modus="vergelijk" aria-pressed="false" aria-controls="vergelijk">Vergelijk twee reeksen</button>
+                </div>
+
+                <!-- Bouw je grafiek -->
+                <div id="bouw">
+                    <div class="kb-vragen" role="group" aria-label="Voorbeeldvragen">
+                        <span class="small kb-muted">Probeer:</span>
+                        <button type="button" class="kb-vraag" data-vraag="groei" aria-pressed="false">Welke categorie groeit?</button>
+                        <button type="button" class="kb-vraag" data-vraag="langer" aria-pressed="false">Wordt de podcast langer?</button>
+                        <button type="button" class="kb-vraag" data-vraag="dag" aria-pressed="false">Op welke dag verschijnt nieuws?</button>
+                        <button type="button" class="kb-vraag" data-vraag="interview" aria-pressed="false">Hoe lang duurt een interview?</button>
+                    </div>
+
+                    <div class="kb-speeltuin">
+                        <form class="kb-speelpaneel" id="bouwKeuzes" aria-label="Instellingen van de grafiek">
+                            <div>
+                                <span class="kb-veldlabel" id="soortLabel">Soort grafiek</span>
+                                <div class="kb-soorten" role="group" aria-labelledby="soortLabel">
+                                    <button type="button" class="kb-soortknop" data-soort="staaf" aria-pressed="true">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"></path></svg>Staaf</button>
+                                    <button type="button" class="kb-soortknop" data-soort="lijn" aria-pressed="false">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9"></path></svg>Lijn</button>
+                                    <button type="button" class="kb-soortknop" data-soort="verdeling" aria-pressed="false">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M5 20v-4M9 20v-9M13 20V6M17 20v-7M21 20v-3"></path></svg>Verdeling</button>
+                                    <button type="button" class="kb-soortknop" data-soort="spreiding" aria-pressed="false">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6" cy="16" r="2"></circle><circle cx="10" cy="9" r="2"></circle><circle cx="15" cy="13" r="2"></circle><circle cx="19" cy="6" r="2"></circle></svg>Spreiding</button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="kiesX" class="kb-veldlabel">Horizontaal (x-as)</label>
+                                <select id="kiesX" class="form-control">
+                                    <option value="jaar">Jaar</option>
+                                    <option value="maand">Maand</option>
+                                    <option value="weekdag">Weekdag</option>
+                                    <option value="duur">Duur (per 15 minuten)</option>
+                                    <option value="gasten">Aantal gasten</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="kiesY" class="kb-veldlabel">Verticaal (y-as)</label>
+                                <select id="kiesY" class="form-control">
+                                    <option value="aantal">Aantal afleveringen</option>
+                                    <option value="gemiddeld">Gemiddelde duur</option>
+                                    <option value="luistertijd">Totale luistertijd</option>
+                                    <option value="gasten">Gastoptredens</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="kiesSplits" class="kb-veldlabel">Splitsen op</label>
+                                <select id="kiesSplits" class="form-control">
+                                    <option value="categorie">Categorie</option>
+                                    <option value="taal">Taal</option>
+                                    <option value="geen">Niet splitsen</option>
+                                </select>
+                            </div>
+
+                            <fieldset class="kb-periode">
+                                <legend class="kb-veldlabel">Periode</legend>
+                                <div class="kb-periode-velden">
+                                    <div>
+                                        <label for="kiesVan" class="small kb-muted">Van</label>
+                                        <select id="kiesVan" class="form-control"></select>
+                                    </div>
+                                    <div>
+                                        <label for="kiesTot" class="small kb-muted">Tot en met</label>
+                                        <select id="kiesTot" class="form-control"></select>
+                                    </div>
+                                </div>
+                                <div class="form-field mt-5">
+                                    <input class="check" type="checkbox" id="kiesLopend">
+                                    <label for="kiesLopend" id="kiesLopendLabel">Dit jaar meetellen <span class="kb-muted">(nog niet compleet)</span></label>
+                                </div>
+                            </fieldset>
+
+                            <p class="small kb-muted mb-0" id="vastNotitie" hidden></p>
+                        </form>
+
+                        <section class="kb-speelgrafiek" aria-labelledby="grafiekTitel">
+                            <h2 class="kb-speeltitel" id="grafiekTitel">Grafiek</h2>
+                            <p class="small kb-muted mb-0" id="grafiekSub"></p>
+                            <div class="kb-speelcanvas"><canvas id="speelGrafiek" role="img" aria-label="Grafiek"></canvas></div>
+                            <div class="kb-watzie">
+                                <h3>Wat zie je?</h3>
+                                <p id="watZie"></p>
+                            </div>
+                            <div id="waarschuwingen"></div>
+                            <div class="kb-speelacties">
+                                <button type="button" class="btn btn-outline-secondary" data-actie="png"><i class="bi bi-download" aria-hidden="true"></i> Download als afbeelding</button>
+                                <button type="button" class="btn btn-outline-secondary" data-actie="csv"><i class="bi bi-filetype-csv" aria-hidden="true"></i> Download data (CSV)</button>
+                                <button type="button" class="btn btn-outline-secondary" data-actie="link"><i class="bi bi-share" aria-hidden="true"></i> Kopieer link naar deze grafiek</button>
+                                <span class="small kb-muted" data-status role="status"></span>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Vergelijk twee reeksen -->
+                <div id="vergelijk" hidden>
+                    <div class="kb-vragen" role="group" aria-label="Snel vergelijken">
+                        <span class="small kb-muted">Snel vergelijken:</span>
+                        <button type="button" class="kb-vraag" data-preset="beginnu" aria-pressed="false">Begin tegen nu</button>
+                        <button type="button" class="kb-vraag" data-preset="achtergrondnieuws" aria-pressed="false">Achtergrond tegen nieuws</button>
+                        <button type="button" class="kb-vraag" data-preset="jaren" aria-pressed="false">Vorig jaar tegen het jaar ervoor</button>
+                    </div>
+
+                    <div class="kb-reeksen">
+                        <fieldset class="kb-reeks kb-reeks-a">
+                            <legend><span class="kb-reeksstip" aria-hidden="true"></span>Reeks A</legend>
+                            <div class="kb-reeks-velden">
+                                <div>
+                                    <label for="aVan" class="small kb-muted">Van</label>
+                                    <select id="aVan" class="form-control"></select>
+                                </div>
+                                <div>
+                                    <label for="aTot" class="small kb-muted">Tot en met</label>
+                                    <select id="aTot" class="form-control"></select>
+                                </div>
+                                <div>
+                                    <label for="aCat" class="small kb-muted">Categorie</label>
+                                    <select id="aCat" class="form-control"></select>
+                                </div>
+                            </div>
+                        </fieldset>
+                        <fieldset class="kb-reeks kb-reeks-b">
+                            <legend><span class="kb-reeksstip" aria-hidden="true"></span>Reeks B</legend>
+                            <div class="kb-reeks-velden">
+                                <div>
+                                    <label for="bVan" class="small kb-muted">Van</label>
+                                    <select id="bVan" class="form-control"></select>
+                                </div>
+                                <div>
+                                    <label for="bTot" class="small kb-muted">Tot en met</label>
+                                    <select id="bTot" class="form-control"></select>
+                                </div>
+                                <div>
+                                    <label for="bCat" class="small kb-muted">Categorie</label>
+                                    <select id="bCat" class="form-control"></select>
+                                </div>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <section class="mt-12" aria-labelledby="kerncijfersTitel">
+                        <h2 class="kb-speeltitel mb-5" id="kerncijfersTitel">Kerncijfers</h2>
+                        <div class="table-responsive">
+                            <table class="table kb-vergelijktabel">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><span class="visually-hidden">Gegeven</span></th>
+                                        <th scope="col" class="text-end" id="kopA">Reeks A</th>
+                                        <th scope="col" class="text-end" id="kopB">Reeks B</th>
+                                        <th scope="col" class="text-end">Verschil</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="kerncijfers"></tbody>
+                            </table>
+                        </div>
+                        <div id="vergelijkNotities"></div>
+                    </section>
+
+                    <section class="mt-12" aria-labelledby="verdelingTitel">
+                        <h2 class="kb-speeltitel" id="verdelingTitel">Verdeling over de categorieën</h2>
+                        <p class="small kb-muted mb-0" id="verdelingSub">Aandeel van elke categorie binnen de reeks</p>
+                        <div class="kb-speelcanvas kb-speelcanvas-laag" id="verdelingVlak"><canvas id="vergelijkGrafiek" role="img" aria-label="Aandeel per categorie in reeks A en reeks B"></canvas></div>
+                        <p class="kb-muted" id="verdelingLeeg" hidden>Kies bij beide reeksen <em>Alle categorieën</em> om de verdeling over de categorieën te zien.</p>
+                    </section>
+
+                    <div class="kb-watzie">
+                        <h3>Wat zie je?</h3>
+                        <p id="vergelijkWatZie"></p>
+                    </div>
+
+                    <div class="kb-speelacties">
+                        <button type="button" class="btn btn-outline-secondary" data-actie="png"><i class="bi bi-download" aria-hidden="true"></i> Download als afbeelding</button>
+                        <button type="button" class="btn btn-outline-secondary" data-actie="csv"><i class="bi bi-filetype-csv" aria-hidden="true"></i> Download data (CSV)</button>
+                        <button type="button" class="btn btn-outline-secondary" data-actie="link"><i class="bi bi-share" aria-hidden="true"></i> Kopieer link naar deze vergelijking</button>
+                        <span class="small kb-muted" data-status role="status"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div data-layout="footer"></div>
+    <!-- bootstrap -->
+    <script type="module" src="assets/js/bootstrap-global.js"></script>
+    <script src="assets/js/speeltuin.js?v=20261203a"></script>
+</body>
+
+</html>
