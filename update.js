@@ -1,8 +1,9 @@
 // Haalt nieuwe afleveringen op uit de RSS-feed van Kleine Boodschap, voegt ze toe aan
 // afleveringen.csv en zet de csv om naar episodes.json. De lastmod van de homepage in
 // sitemap.xml wordt op het huidige tijdstip gezet. Bij interviews en achtergrondafleveringen
-// vraagt het script naar de gasten (kolom 'gasten', gescheiden door ';'). Daarna vraagt het
-// script of de commit mag plaatsvinden.
+// vraagt het script naar de gasten (kolom 'gasten', gescheiden door ';'). Daarna stelt het
+// onderwerpen en thema's voor uit de vaste lijst in onderwerpen.json; de reeks volgt uit de
+// titel. Tot slot vraagt het script of de commit mag plaatsvinden.
 //
 //   node update.js               nieuwe afleveringen toevoegen, daarna vragen om te committen
 //   node update.js --no-commit   alleen bestanden bijwerken, niet vragen om te committen
@@ -15,6 +16,7 @@
 const fs = require('fs');
 const readline = require('readline');
 const { execSync } = require('child_process');
+const O = require('./onderwerpen');
 
 const FEED = 'https://kleineboodschap.fireside.fm/rss';
 const CSV = 'afleveringen.csv';
@@ -64,6 +66,7 @@ async function haalFeed() {
       tijd: minuten(tag(item, 'itunes:duration')),
       datum: datum(tag(item, 'pubDate')),
       tekst: tag(item, 'itunes:subtitle'),
+      beschrijving: O.leesBeschrijving(item.match(/<description>([\s\S]*?)<\/description>/)?.[1] || ''),
     };
   }).filter(e => e.id).sort((a, b) => a.id - b.id);
 }
@@ -126,6 +129,30 @@ function maakLezer() {
     },
     close: () => rl.close(),
   };
+}
+
+// Vraagt een lijst namen (gescheiden door ;) met een voorstel. Enter = voorstel, - = geen.
+// Namen die niet in onderwerpen.json staan, worden gemeld; je kunt ze dan verbeteren of bewust houden.
+async function vraagLijst(rl, label, voorstel, bekend) {
+  const standaard = voorstel.length ? voorstel.join('; ') : 'geen';
+  while (true) {
+    const antwoord = await rl.vraag(`  ${label}, gescheiden door ; (Enter = ${standaard}, - = geen): `);
+    if (antwoord === '-') return '';
+    const namen = antwoord ? O.splits(antwoord) : voorstel;
+    const fout = O.onbekend(namen, bekend);
+    if (!fout.length) return namen.join('; ');
+    console.log(`  Niet in onderwerpen.json: ${fout.map(f => f.naam + (f.bedoel ? ` (bedoel je "${f.bedoel}"?)` : '')).join(', ')}`);
+    if ((await rl.vraag('  Toch zo opslaan? (j/n): ')).toLowerCase() === 'j') return namen.join('; ');
+  }
+}
+
+// Zorgt dat de kopregel van afleveringen.csv alle kolommen heeft, ook onderwerpen, themas en reeks
+function zorgVoorKoppen() {
+  const tekst = fs.readFileSync(CSV, 'utf8');
+  const [kop, ...rest] = tekst.split(/(?<=\n)/);
+  const nl = kop.endsWith('\r\n') ? '\r\n' : '\n';
+  if (kop.trim() === O.KOPPEN.join(',')) return;
+  fs.writeFileSync(CSV, O.KOPPEN.join(',') + nl + rest.join(''));
 }
 
 // Zet de lastmod van de homepage op nu, in hetzelfde formaat als de rest van de sitemap
@@ -191,6 +218,7 @@ async function main() {
   }
 
   const rl = maakLezer();
+  const lijst = O.laadLijst();
   const regels = [];
   for (const e of nieuw) {
     console.log(`\n${e.id}: ${e.titel} (${e.datum}, ${e.tijd} min)`);
@@ -209,12 +237,18 @@ async function main() {
       gasten = (await rl.vraag('  Gasten, gescheiden door ; (Enter = geen): '))
         .split(';').map(n => n.trim()).filter(Boolean).join('; ');
     }
-    const velden = [e.id, taal, csvVeld(e.titel), e.tijd, e.datum, categorie];
-    if (locatie || gasten) velden.push(...(locatie ? locatie.split(',').map(s => s.trim()) : ['', '']));
-    if (gasten) velden.push(csvVeld(gasten));
-    regels.push(velden.join(','));
+    // Onderwerpen en thema's: voorstel uit de vaste lijst, Enter neemt het over, - betekent geen
+    const voorstel = O.stelVoor({ titel: e.titel, categorie, ...e.beschrijving }, lijst);
+    const onderwerpen = await vraagLijst(rl, 'Onderwerpen', voorstel.onderwerpen, lijst.onderwerpen);
+    const themas = await vraagLijst(rl, "Thema's", voorstel.themas, lijst.themaNamen);
+    const reeks = O.reeks(e.titel, lijst);
+    if (reeks) console.log(`  Reeks: ${reeks}`);
+
+    const [latitude = '', longitude = ''] = locatie ? locatie.split(',').map(s => s.trim()) : [];
+    regels.push(O.csvRegel({ id: e.id, taal, titel: e.titel, tijd: e.tijd, datum: e.datum, categorie, latitude, longitude, gasten, onderwerpen, themas, reeks }));
   }
 
+  zorgVoorKoppen();
   const huidig = fs.readFileSync(CSV, 'utf8');
   const nl = huidig.includes('\r\n') ? '\r\n' : '\n';
   const scheiding = huidig.endsWith('\n') ? '' : nl;

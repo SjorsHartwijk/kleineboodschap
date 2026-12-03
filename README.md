@@ -30,6 +30,8 @@ Het script `update.js` haalt nieuwe afleveringen op uit de RSS-feed van Kleine B
    - **Taal**: druk op Enter voor `nl`, of typ `en` voor een Engelstalige aflevering.
    - **Locatie** (alleen bij achtergrond en reportage): typ de coördinaten als `51.6497, 5.0435` of druk op Enter als er geen locatie is.
    - **Gasten** (alleen bij achtergrond en interview): typ de namen gescheiden door een puntkomma, bijvoorbeeld `Voornaam Achternaam; Voornaam Achternaam`, of druk op Enter als er geen gasten zijn. Ze komen in de kolom `gasten` van `afleveringen.csv`.
+   - **Onderwerpen** en **thema's**: het script stelt ze voor uit de vaste lijst in `onderwerpen.json` (zie [Onderwerpen, thema's en reeks](#onderwerpen-themas-en-reeks)). Druk op Enter om het voorstel over te nemen, typ `-` voor geen, of typ zelf namen gescheiden door een puntkomma. Een naam die niet in de lijst staat, meldt het script.
+   - De **reeks** (zoals *Mijmeren met* of *De Glazen Bol*) volgt vanzelf uit de titel.
 3. Het script voegt de aflevering(en) toe aan `afleveringen.csv` en zet die om naar `episodes.json`.
 4. Het script vraagt daarna of de commit mag plaatsvinden, bijvoorbeeld `Aflevering 528: Titel van de aflevering`. Zijn er meerdere nieuwe afleveringen (bijvoorbeeld na een vakantie), dan worden ze samen in één commit gezet als `Afleveringen 535 t/m 538`. Na het pushen verschijnt er dan één Bluesky-bericht: "Afleveringen 535 t/m 538 van @kleineboodschap.com zijn toegevoegd …".
    - Typ `j` om te committen. `afleveringen.csv`, `episodes.json` en `sitemap.xml` worden samen in één commit gezet.
@@ -56,7 +58,7 @@ Zorg ervoor dat je node.js hebt geinstalleerd.
 Voeg de data van een aflevering toe aan het afleveringen.csv bestand, begin op een nieuwe regel en voeg toe als volgt:
 
 ```csv
-id,taal,titel,tijd,datum,categorie,latitude,longitude
+id,taal,titel,tijd,datum,categorie,latitude,longitude,gasten,onderwerpen,themas,reeks
 ```
 Navigeer vervolgens in een terminalvenster naar het project en voer volgend commando uit
 ```terminal
@@ -65,6 +67,29 @@ node convert.js
 
 
 De afleveringen in de csv worden omgezet naar het episodes.json bestand. De grafieken en data op de index pagina gebruiken dit bestand als bron van de data, het is belangrijk dat dit bestand altijd beschikbaar is.
+
+### Onderwerpen, thema's en reeks
+Elke aflevering kan drie extra kolommen hebben in `afleveringen.csv`:
+
+| Kolom | Wat | Voorbeeld |
+|---|---|---|
+| `onderwerpen` | Waar de aflevering over gaat: attracties, sprookjes, shows, hotels, gebouwen, en een karakter of persoon als die centraal staat. Maximaal 3, bij nieuws maximaal 5. | `Danse Macabre; Pardoes` |
+| `themas` | Het thema, uit een korte vaste lijst. Maximaal 3. | `Geschiedenis; Muziek` |
+| `reeks` | De vaste reeks, volgt uit de titel. | `Mijmeren met` |
+
+**De vaste lijst** staat in `onderwerpen.json`: alle onderwerpen met hun groep en andere namen (aliassen), de thema's met trefwoorden, en de reeksen met het patroon in de titel. Alleen namen uit die lijst komen in de data, zodat er geen spelvarianten ontstaan. Heeft een attractie een andere naam gekregen, zet de oude naam dan als alias bij hetzelfde onderwerp (zoals bij het Café-Restaurant: Panorama en Kashba).
+
+**Hoe het voorstel werkt** (`onderwerpen.js`):
+- Achtergrond, interview en reportage: onderwerpen en thema's uit de titel en de beschrijving in de feed.
+- Nieuws: de titel is vaak een uitspraak uit de aflevering, dus de onderwerpen komen uit de beschrijving en de show notes. Wat in de beschrijving staat gaat voor; uit de show notes alleen wat minstens twee keer voorkomt. Thema's stelt het script bij nieuws niet voor.
+- Links naar eerdere afleveringen in de show notes tellen niet mee.
+
+**Alle afleveringen in één keer vullen** gaat in twee stappen:
+1. `node onderwerpen-vullen.js` maakt `onderwerpen-controle.csv` met een voorstel per aflevering. De kolom `gevonden` laat zien waar elk onderwerp vandaan komt. Al ingevulde waarden blijven staan.
+2. Controleer en verbeter de kolommen `reeks`, `onderwerpen` en `themas` in dat bestand.
+3. `node onderwerpen-vullen.js --toepassen` zet ze in `afleveringen.csv` en maakt `episodes.json` opnieuw. Staat er een naam in die niet in `onderwerpen.json` voorkomt, dan wijzigt het script niets en meldt het welke naam het is.
+
+`onderwerpen-controle.csv` staat in `.gitignore`; het is alleen een werkbestand.
 
 ### Navigatie en footer
 De menubalk bovenaan (met de datumregel eronder) en de footer staan op één plek: `assets/js/layout.js`. Een pagina toevoegen aan het menu doe je door die toe te voegen aan de lijst `paginas` in dat bestand. In elke pagina staan alleen placeholders:

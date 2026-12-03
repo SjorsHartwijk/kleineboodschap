@@ -15,7 +15,11 @@
         "titel": "Nieuwe rotsdeur in steengoede darkride",
         "tijd": "31",
         "datum": "2018-01-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bob",
+            "Symbolica"
+        ]
     },
     {
         "id": "3",
@@ -26,6 +30,11 @@
         "categorie": "interview",
         "gasten": [
             "Mari van Heumen"
+        ],
+        "onderwerpen": [
+            "Kabouterdorp",
+            "Spookslot",
+            "Fata Morgana"
         ]
     },
     {
@@ -34,7 +43,11 @@
         "titel": "Dat souvenir interesseert me geen moer",
         "tijd": "65",
         "datum": "2018-01-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Loonsche Land",
+            "Python"
+        ]
     },
     {
         "id": "5",
@@ -42,7 +55,11 @@
         "titel": "Een storm in een glas Hertog Jan",
         "tijd": "55",
         "datum": "2018-01-22",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Vliegende Fakir",
+            "Python"
+        ]
     },
     {
         "id": "6",
@@ -50,7 +67,8 @@
         "titel": "Onze 10 favoriete plekken in het Efteling park",
         "tijd": "56",
         "datum": "2018-01-29",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "7",
@@ -58,7 +76,11 @@
         "titel": "Tips voor een dagje Efteling met kleine kinderen",
         "tijd": "73",
         "datum": "2018-02-05",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ],
+        "reeks": "Tips voor"
     },
     {
         "id": "8",
@@ -85,7 +107,10 @@
         "titel": "Koffiedik kijken",
         "tijd": "63",
         "datum": "2018-02-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Python"
+        ]
     },
     {
         "id": "11",
@@ -95,7 +120,11 @@
         "datum": "2018-03-05",
         "categorie": "achtergrond",
         "latitude": "51.650076",
-        "longitude": "5.050237"
+        "longitude": "5.050237",
+        "onderwerpen": [
+            "Symbolica",
+            "Pardoes"
+        ]
     },
     {
         "id": "12",
@@ -103,7 +132,10 @@
         "titel": "Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 1)",
         "tijd": "74",
         "datum": "2018-03-12",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "13",
@@ -111,7 +143,10 @@
         "titel": "Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 2)",
         "tijd": "47",
         "datum": "2018-03-19",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "14",
@@ -129,7 +164,10 @@
         "datum": "2018-03-31",
         "categorie": "reportage",
         "latitude": "51.646817",
-        "longitude": "5.053528"
+        "longitude": "5.053528",
+        "onderwerpen": [
+            "Python"
+        ]
     },
     {
         "id": "16",
@@ -145,7 +183,10 @@
         "titel": "Een kapbeitel overstemmen",
         "tijd": "75",
         "datum": "2018-04-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bob"
+        ]
     },
     {
         "id": "18",
@@ -153,7 +194,10 @@
         "titel": "Dromen over 2030",
         "tijd": "61",
         "datum": "2018-04-16",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "19",
@@ -161,7 +205,13 @@
         "titel": "Advocaat Wolf",
         "tijd": "62",
         "datum": "2018-04-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Symbolica",
+            "Droomvlucht",
+            "Bob",
+            "PandaDroom"
+        ]
     },
     {
         "id": "20",
@@ -169,7 +219,11 @@
         "titel": "Roversnest",
         "tijd": "60",
         "datum": "2018-04-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Dwarrelplein",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "21",
@@ -179,7 +233,10 @@
         "datum": "2018-05-02",
         "categorie": "achtergrond",
         "latitude": "51.645490",
-        "longitude": "5.047561"
+        "longitude": "5.047561",
+        "onderwerpen": [
+            "Efteling Loonsche Land"
+        ]
     },
     {
         "id": "22",
@@ -195,7 +252,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "36",
         "datum": "2018-05-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "24",
@@ -211,7 +269,11 @@
         "titel": "Tips voor een regenachtige dag in de Efteling",
         "tijd": "42",
         "datum": "2018-05-21",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ],
+        "reeks": "Tips voor"
     },
     {
         "id": "26",
@@ -230,7 +292,11 @@
         "titel": "Onze favoriete Eftelingmuziek",
         "tijd": "96",
         "datum": "2018-06-04",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Muziek"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "28",
@@ -241,6 +307,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Philip Corsius"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
         ]
     },
     {
@@ -249,7 +318,10 @@
         "titel": "Genoveva? Witte gij da?",
         "tijd": "121",
         "datum": "2018-06-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Piraña"
+        ]
     },
     {
         "id": "30",
@@ -257,7 +329,11 @@
         "titel": "Dode beelden stinken zo",
         "tijd": "73",
         "datum": "2018-06-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn",
+            "Europalaan"
+        ]
     },
     {
         "id": "31",
@@ -265,7 +341,10 @@
         "titel": "Onderhoud in de Efteling",
         "tijd": "62",
         "datum": "2018-07-02",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "32",
@@ -273,7 +352,12 @@
         "titel": "Een roze hazmat suit",
         "tijd": "67",
         "datum": "2018-07-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn",
+            "Symbolica",
+            "Bob"
+        ]
     },
     {
         "id": "33",
@@ -281,7 +365,10 @@
         "titel": "Onze wensen voor de Efteling",
         "tijd": "67",
         "datum": "2018-07-16",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Café-Restaurant"
+        ]
     },
     {
         "id": "34",
@@ -291,7 +378,13 @@
         "datum": "2018-07-19",
         "categorie": "reportage",
         "latitude": "51.656997",
-        "longitude": "5.040410"
+        "longitude": "5.040410",
+        "onderwerpen": [
+            "Kaatsheuvel"
+        ],
+        "themas": [
+            "Overnachten"
+        ]
     },
     {
         "id": "35",
@@ -299,7 +392,11 @@
         "titel": "Die is het achtbaanspoor bijster",
         "tijd": "82",
         "datum": "2018-07-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn",
+            "Stoomtrein"
+        ]
     },
     {
         "id": "36",
@@ -309,7 +406,10 @@
         "datum": "2018-07-26",
         "categorie": "reportage",
         "latitude": "51.649490",
-        "longitude": "5.044586"
+        "longitude": "5.044586",
+        "onderwerpen": [
+            "Dwarrelplein"
+        ]
     },
     {
         "id": "37",
@@ -317,7 +417,11 @@
         "titel": "Tips voor een warme dag in de Efteling",
         "tijd": "55",
         "datum": "2018-07-30",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ],
+        "reeks": "Tips voor"
     },
     {
         "id": "38",
@@ -325,7 +429,10 @@
         "titel": "Die mot je nie",
         "tijd": "69",
         "datum": "2018-08-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn"
+        ]
     },
     {
         "id": "39",
@@ -333,7 +440,13 @@
         "titel": "Komt het nieuwe Reizenrijk er zo uit te zien...?",
         "tijd": "47",
         "datum": "2018-08-07",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Efteling Bosrijk"
+        ],
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "40",
@@ -341,7 +454,10 @@
         "titel": "Eten en drinken in de Efteling",
         "tijd": "86",
         "datum": "2018-08-13",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Eten, drinken en winkels"
+        ]
     },
     {
         "id": "41",
@@ -359,7 +475,10 @@
         "titel": "Allez Tom Tom",
         "tijd": "86",
         "datum": "2018-08-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Symbolica"
+        ]
     },
     {
         "id": "43",
@@ -367,7 +486,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "41",
         "datum": "2018-08-22",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "44",
@@ -383,7 +503,10 @@
         "titel": "Ons favoriete entertainment in de Efteling",
         "tijd": "76",
         "datum": "2018-09-03",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Entertainment en shows"
+        ]
     },
     {
         "id": "46",
@@ -391,7 +514,10 @@
         "titel": "Seizoenen in de Efteling",
         "tijd": "75",
         "datum": "2018-09-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Winter Efteling"
+        ]
     },
     {
         "id": "47",
@@ -399,7 +525,11 @@
         "titel": "Het bestemmingsplandemonium",
         "tijd": "155",
         "datum": "2018-09-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Fata Morgana",
+            "Kabouterdorp"
+        ]
     },
     {
         "id": "48",
@@ -409,7 +539,10 @@
         "datum": "2018-09-19",
         "categorie": "reportage",
         "latitude": "51.648425",
-        "longitude": "5.043599"
+        "longitude": "5.043599",
+        "themas": [
+            "Entertainment en shows"
+        ]
     },
     {
         "id": "49",
@@ -417,7 +550,8 @@
         "titel": "Onze favoriete parken buiten de Efteling",
         "tijd": "81",
         "datum": "2018-09-24",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "50",
@@ -425,7 +559,10 @@
         "titel": "Een flesje kinderchampagne",
         "tijd": "86",
         "datum": "2018-10-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Zes Zwanen"
+        ]
     },
     {
         "id": "51",
@@ -435,7 +572,13 @@
         "datum": "2018-10-04",
         "categorie": "reportage",
         "latitude": "51.647095",
-        "longitude": "5.045066"
+        "longitude": "5.045066",
+        "onderwerpen": [
+            "Fata Morgana"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "52",
@@ -446,6 +589,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Philip Corsius"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
         ]
     },
     {
@@ -454,7 +600,14 @@
         "titel": "Ik wil niet dat m’n bossen een lunapark worden",
         "tijd": "101",
         "datum": "2018-10-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bob",
+            "Max & Moritz",
+            "Fata Morgana",
+            "Vogel Rok",
+            "De Zes Zwanen"
+        ]
     },
     {
         "id": "54",
@@ -462,7 +615,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "66",
         "datum": "2018-10-22",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "55",
@@ -470,7 +624,12 @@
         "titel": "Gegarandeerd bingo",
         "tijd": "60",
         "datum": "2018-10-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kabouterdorp",
+            "Winter Efteling",
+            "Huis van de Vijf Zintuigen"
+        ]
     },
     {
         "id": "56",
@@ -489,7 +648,12 @@
         "titel": "Die van Pardoes is groter",
         "tijd": "80",
         "datum": "2018-11-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Europalaan",
+            "Python",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "58",
@@ -497,7 +661,15 @@
         "titel": "De toekomst van het Sprookjesbos",
         "tijd": "63",
         "datum": "2018-11-19",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Sprookjesbos",
+            "Kaatsheuvel"
+        ],
+        "themas": [
+            "Verhalen en sprookjes",
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "59",
@@ -505,7 +677,13 @@
         "titel": "Die benen hebben onderhoud nodig",
         "tijd": "108",
         "datum": "2018-11-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "De Zes Zwanen",
+            "Vogel Rok",
+            "Europalaan"
+        ]
     },
     {
         "id": "60",
@@ -516,6 +694,9 @@
         "categorie": "interview",
         "gasten": [
             "Wessel Wit"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -524,7 +705,14 @@
         "titel": "Animaltronics",
         "tijd": "106",
         "datum": "2018-12-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kabouterdorp",
+            "Europalaan",
+            "Max & Moritz",
+            "De Zes Zwanen",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "62",
@@ -535,6 +723,12 @@
         "categorie": "interview",
         "gasten": [
             "Mario Dieltjes"
+        ],
+        "onderwerpen": [
+            "Winter Efteling"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -543,7 +737,13 @@
         "titel": "Eftemal Kingdom",
         "tijd": "99",
         "datum": "2018-12-24",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen",
+            "Efteling Hotel",
+            "Anton Pieck",
+            "Piraña"
+        ]
     },
     {
         "id": "64",
@@ -551,7 +751,11 @@
         "titel": "Tips voor een winters dagje Efteling",
         "tijd": "50",
         "datum": "2018-12-31",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ],
+        "reeks": "Tips voor"
     },
     {
         "id": "65",
@@ -559,7 +763,11 @@
         "titel": "Kabouterziektes",
         "tijd": "69",
         "datum": "2019-01-07",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Vrouw Holle"
+        ]
     },
     {
         "id": "66",
@@ -567,7 +775,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "42",
         "datum": "2019-01-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "67",
@@ -578,6 +787,10 @@
         "categorie": "interview",
         "gasten": [
             "Marwin van de Hoeve"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen",
+            "Ton van de Ven"
         ]
     },
     {
@@ -589,6 +802,9 @@
         "categorie": "nieuws",
         "gasten": [
             "Danny van der Weel"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
         ]
     },
     {
@@ -605,7 +821,10 @@
         "titel": "Carnaval Restyle",
         "tijd": "55",
         "datum": "2019-01-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Carnaval Festival"
+        ]
     },
     {
         "id": "71",
@@ -613,7 +832,12 @@
         "titel": "Fantasievliegers",
         "tijd": "73",
         "datum": "2019-02-04",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Carnaval Festival",
+            "Kaatsheuvel",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "72",
@@ -621,7 +845,10 @@
         "titel": "Een Efteling-plattegrond uit 1991",
         "tijd": "73",
         "datum": "2019-02-11",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Efteling Hotel"
+        ]
     },
     {
         "id": "73",
@@ -632,6 +859,9 @@
         "categorie": "nieuws",
         "gasten": [
             "Domien Verschuuren"
+        ],
+        "onderwerpen": [
+            "Baron 1898"
         ]
     },
     {
@@ -645,6 +875,11 @@
         "longitude": "5.040829",
         "gasten": [
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "De Vliegende Hollander",
+            "Joris en de Draak"
         ]
     },
     {
@@ -653,7 +888,12 @@
         "titel": "Grote Pardoes-sloffen",
         "tijd": "102",
         "datum": "2019-02-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "De Zes Zwanen",
+            "De Vliegende Hollander"
+        ]
     },
     {
         "id": "76",
@@ -661,7 +901,10 @@
         "titel": "De Vijf Zintuigen Efteling Pubquiz 2019",
         "tijd": "38",
         "datum": "2019-02-27",
-        "categorie": "reportage"
+        "categorie": "reportage",
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
+        ]
     },
     {
         "id": "77",
@@ -680,6 +923,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Danny van der Weel"
+        ],
+        "themas": [
+            "Andere parken"
         ]
     },
     {
@@ -688,7 +934,14 @@
         "titel": "Reacties van luisteraars",
         "tijd": "26",
         "datum": "2019-03-07",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Efteling Loonsche Land"
+        ],
+        "themas": [
+            "Plannen en toekomst"
+        ],
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "80",
@@ -696,7 +949,14 @@
         "titel": "Ik wil wel met jou in De Zweef",
         "tijd": "86",
         "datum": "2019-03-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kinderspoor",
+            "Efteling Bosrijk",
+            "De Zes Zwanen",
+            "Carnaval Festival",
+            "De Vliegende Hollander"
+        ]
     },
     {
         "id": "81",
@@ -704,7 +964,13 @@
         "titel": "Onze top-7 sprookjes in het Sprookjesbos",
         "tijd": "59",
         "datum": "2019-03-18",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Sprookjesbos"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
+        ]
     },
     {
         "id": "82",
@@ -712,7 +978,14 @@
         "titel": "Een Doorn in het oog",
         "tijd": "105",
         "datum": "2019-03-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Dwarrelplein",
+            "Fabula",
+            "PandaDroom",
+            "De Zes Zwanen",
+            "Efteling Bosrijk"
+        ]
     },
     {
         "id": "83",
@@ -722,7 +995,11 @@
         "datum": "2019-04-01",
         "categorie": "achtergrond",
         "latitude": "51.651171",
-        "longitude": "5.049103"
+        "longitude": "5.049103",
+        "onderwerpen": [
+            "PandaDroom",
+            "Stoomcarrousel"
+        ]
     },
     {
         "id": "84",
@@ -732,7 +1009,10 @@
         "datum": "2019-04-08",
         "categorie": "achtergrond",
         "latitude": "51.648195",
-        "longitude": "5.050852"
+        "longitude": "5.050852",
+        "onderwerpen": [
+            "Baron 1898"
+        ]
     },
     {
         "id": "85",
@@ -740,7 +1020,14 @@
         "titel": "Het wordt wel warm onder dat dekje",
         "tijd": "103",
         "datum": "2019-04-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Zes Zwanen",
+            "Efteling Bosrijk",
+            "Carnaval Festival",
+            "De Oude Tufferbaan",
+            "Raveleijn"
+        ]
     },
     {
         "id": "86",
@@ -761,6 +1048,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Marwin van de Hoeve"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -769,7 +1059,13 @@
         "titel": "De Efteling voor 1952 - Deel 1",
         "tijd": "103",
         "datum": "2019-04-29",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Sprookjesbos"
+        ],
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "89",
@@ -777,7 +1073,13 @@
         "titel": "Die uitwerpselen zijn niet op schaal",
         "tijd": "116",
         "datum": "2019-05-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Oude Tufferbaan",
+            "De Zes Zwanen",
+            "Efteling Bosrijk",
+            "Anton Pieck"
+        ]
     },
     {
         "id": "90",
@@ -785,7 +1087,10 @@
         "titel": "De Efteling voor 1952 - Deel 2",
         "tijd": "85",
         "datum": "2019-05-13",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "91",
@@ -793,7 +1098,14 @@
         "titel": "Goeie pijpenbuigers",
         "tijd": "100",
         "datum": "2019-05-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Fabula",
+            "PandaDroom",
+            "Vrouw Holle",
+            "Carnaval Festival",
+            "Huis van de Vijf Zintuigen"
+        ]
     },
     {
         "id": "92",
@@ -806,6 +1118,9 @@
         "longitude": "5.052309",
         "gasten": [
             "Wessel Wit"
+        ],
+        "onderwerpen": [
+            "Carnaval Festival"
         ]
     },
     {
@@ -814,7 +1129,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "58",
         "datum": "2019-05-27",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "94",
@@ -826,6 +1142,12 @@
         "gasten": [
             "Marwin van de Hoeve",
             "Sander Roeling"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -834,7 +1156,14 @@
         "titel": "Niet Efteling-Monkey Town",
         "tijd": "115",
         "datum": "2019-06-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Carnaval Festival",
+            "Efteling Golfpark",
+            "De Zes Zwanen",
+            "Negen Pleinen Festijn",
+            "Efteling Museum"
+        ]
     },
     {
         "id": "96",
@@ -842,7 +1171,11 @@
         "titel": "Tips voor een drukke dag in de Efteling",
         "tijd": "86",
         "datum": "2019-06-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ],
+        "reeks": "Tips voor"
     },
     {
         "id": "97",
@@ -850,7 +1183,11 @@
         "titel": "Team Fata vs. Team Joris",
         "tijd": "102",
         "datum": "2019-06-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "De Zes Zwanen"
+        ]
     },
     {
         "id": "98",
@@ -858,7 +1195,11 @@
         "titel": "Onze favoriete details in de Efteling",
         "tijd": "56",
         "datum": "2019-06-24",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Ontwerp en thematisering"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "99",
@@ -866,7 +1207,13 @@
         "titel": "Alsof ze curling aan het spelen waren",
         "tijd": "116",
         "datum": "2019-07-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Zes Zwanen",
+            "Max & Moritz",
+            "Negen Pleinen Festijn",
+            "Café-Restaurant"
+        ]
     },
     {
         "id": "100",
@@ -880,6 +1227,10 @@
         "gasten": [
             "Robert-Jaap Jansen",
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "Efteling Bosrijk",
+            "Symbolica"
         ]
     },
     {
@@ -890,7 +1241,10 @@
         "datum": "2019-07-10",
         "categorie": "reportage",
         "latitude": "51.652104",
-        "longitude": "5.049709"
+        "longitude": "5.049709",
+        "onderwerpen": [
+            "Efteling Museum"
+        ]
     },
     {
         "id": "102",
@@ -898,7 +1252,11 @@
         "titel": "Wolf tegen Lam",
         "tijd": "98",
         "datum": "2019-07-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn",
+            "Efteling Museum"
+        ]
     },
     {
         "id": "103",
@@ -906,7 +1264,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "42",
         "datum": "2019-07-18",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "104",
@@ -925,7 +1284,14 @@
         "titel": "Jullie favoriete sprookjes (en reacties)",
         "tijd": "28",
         "datum": "2019-07-25",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Sprookjesbos"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "106",
@@ -944,6 +1310,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Boukje Koop"
+        ],
+        "onderwerpen": [
+            "Efteling Loonsche Land"
         ]
     },
     {
@@ -952,7 +1321,14 @@
         "titel": "Twinkel, twinkel, yeah, yeah, yeah!",
         "tijd": "158",
         "datum": "2019-08-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "De Zes Zwanen",
+            "Negen Pleinen Festijn",
+            "Grand Circus Balancé",
+            "Bob"
+        ]
     },
     {
         "id": "109",
@@ -960,7 +1336,12 @@
         "titel": "Hele kleine puntjes",
         "tijd": "52",
         "datum": "2019-08-19",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bob",
+            "Aquanura",
+            "Raveleijn"
+        ]
     },
     {
         "id": "110",
@@ -968,7 +1349,11 @@
         "titel": "Jullie favoriete details",
         "tijd": "34",
         "datum": "2019-08-21",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Ontwerp en thematisering"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "111",
@@ -976,7 +1361,10 @@
         "titel": "De mooiste gebouwen in de Efteling",
         "tijd": "67",
         "datum": "2019-08-26",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Ontwerp en thematisering"
+        ]
     },
     {
         "id": "112",
@@ -984,7 +1372,12 @@
         "titel": "Watergate",
         "tijd": "86",
         "datum": "2019-09-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Golfpark",
+            "De Zes Zwanen",
+            "Negen Pleinen Festijn"
+        ]
     },
     {
         "id": "113",
@@ -994,7 +1387,13 @@
         "datum": "2019-09-04",
         "categorie": "reportage",
         "latitude": "51.648073",
-        "longitude": "5.047392"
+        "longitude": "5.047392",
+        "onderwerpen": [
+            "Bob"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
+        ]
     },
     {
         "id": "114",
@@ -1005,6 +1404,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Ralf Verhoef"
+        ],
+        "themas": [
+            "Andere parken"
         ]
     },
     {
@@ -1013,7 +1415,12 @@
         "titel": "Anton Koekblik",
         "tijd": "98",
         "datum": "2019-09-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bob",
+            "De Zes Zwanen",
+            "Polles Keuken"
+        ]
     },
     {
         "id": "116",
@@ -1021,7 +1428,11 @@
         "titel": "Niet-gerealiseerde Efteling-projecten (deel 1)",
         "tijd": "86",
         "datum": "2019-09-23",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst",
+            "Geschiedenis"
+        ]
     },
     {
         "id": "117",
@@ -1031,7 +1442,10 @@
         "datum": "2019-09-30",
         "categorie": "reportage",
         "latitude": "51.650856",
-        "longitude": "5.045004"
+        "longitude": "5.045004",
+        "onderwerpen": [
+            "De Zes Zwanen"
+        ]
     },
     {
         "id": "118",
@@ -1039,7 +1453,13 @@
         "titel": "Tussen de bielzen en de zitkuil",
         "tijd": "121",
         "datum": "2019-10-07",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Zes Zwanen",
+            "Bob",
+            "Max & Moritz",
+            "Fabula"
+        ]
     },
     {
         "id": "119",
@@ -1050,6 +1470,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Rick van Riel"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -1058,7 +1481,14 @@
         "titel": "Winterballen",
         "tijd": "96",
         "datum": "2019-10-21",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "De Zes Zwanen",
+            "Max & Moritz",
+            "Fabula",
+            "Polles Keuken"
+        ]
     },
     {
         "id": "121",
@@ -1066,7 +1496,14 @@
         "titel": "Niet-gerealiseerde Efteling-projecten (deel 2)",
         "tijd": "68",
         "datum": "2019-10-28",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Python",
+            "Pardoes"
+        ],
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "122",
@@ -1074,7 +1511,14 @@
         "titel": "Max + Music",
         "tijd": "114",
         "datum": "2019-11-04",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Fabula",
+            "Polles Keuken",
+            "Winter Efteling",
+            "PandaDroom"
+        ]
     },
     {
         "id": "123",
@@ -1085,6 +1529,9 @@
         "categorie": "interview",
         "gasten": [
             "Wyke Smit"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -1093,7 +1540,14 @@
         "titel": "Polles Worsten Imperium",
         "tijd": "110",
         "datum": "2019-11-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Max & Moritz",
+            "Polles Keuken",
+            "Fabula",
+            "Symbolica"
+        ]
     },
     {
         "id": "125",
@@ -1101,7 +1555,10 @@
         "titel": "Niet-gerealiseerde Efteling-projecten (deel 3)",
         "tijd": "67",
         "datum": "2019-11-25",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst"
+        ]
     },
     {
         "id": "126",
@@ -1109,7 +1566,13 @@
         "titel": "De Uithongerige Machinist",
         "tijd": "105",
         "datum": "2019-12-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Negen Pleinen Festijn",
+            "Max & Moritz",
+            "Winter Efteling",
+            "Baron 1898"
+        ]
     },
     {
         "id": "127",
@@ -1119,7 +1582,11 @@
         "datum": "2019-12-09",
         "categorie": "reportage",
         "latitude": "51.648688",
-        "longitude": "5.046600"
+        "longitude": "5.046600",
+        "onderwerpen": [
+            "Fabula",
+            "PandaDroom"
+        ]
     },
     {
         "id": "128",
@@ -1127,7 +1594,14 @@
         "titel": "Herauten Horror",
         "tijd": "101",
         "datum": "2019-12-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Fabula",
+            "Max & Moritz",
+            "Symbolica",
+            "Winter Efteling",
+            "Vrouw Holle"
+        ]
     },
     {
         "id": "129",
@@ -1135,7 +1609,11 @@
         "titel": "Onze favoriete karakters in de Efteling",
         "tijd": "58",
         "datum": "2019-12-23",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Techniek en onderhoud"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "130",
@@ -1143,7 +1621,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "60",
         "datum": "2019-12-25",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "131",
@@ -1156,6 +1635,9 @@
         "longitude": "5.049205",
         "gasten": [
             "Tristan Sekeris"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -1167,6 +1649,12 @@
         "categorie": "achtergrond",
         "gasten": [
             "Boukje Koop"
+        ],
+        "onderwerpen": [
+            "Efteling Hotel"
+        ],
+        "themas": [
+            "Overnachten"
         ]
     },
     {
@@ -1175,7 +1663,14 @@
         "titel": "Aldimatronics",
         "tijd": "127",
         "datum": "2020-01-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Symbolica",
+            "Gondoletta",
+            "Winter Efteling",
+            "Fabula"
+        ]
     },
     {
         "id": "134",
@@ -1186,6 +1681,12 @@
         "categorie": "achtergrond",
         "gasten": [
             "Carlo van Schijndel"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -1194,7 +1695,13 @@
         "titel": "Weet je wat er ook viral gaat?",
         "tijd": "77",
         "datum": "2020-01-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Max & Moritz",
+            "Huis van de Vijf Zintuigen",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "136",
@@ -1204,7 +1711,11 @@
         "datum": "2020-01-27",
         "categorie": "achtergrond",
         "latitude": "51.646687",
-        "longitude": "5.039970"
+        "longitude": "5.039970",
+        "onderwerpen": [
+            "Efteling Bosrijk",
+            "Efteling Loonsche Land"
+        ]
     },
     {
         "id": "137",
@@ -1215,7 +1726,16 @@
         "categorie": "interview",
         "gasten": [
             "Erik van den Brand"
-        ]
+        ],
+        "onderwerpen": [
+            "Droomvlucht",
+            "PandaDroom",
+            "De Vliegende Hollander"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "138",
@@ -1223,7 +1743,11 @@
         "titel": "Teer-aan-m’n-schoen",
         "tijd": "123",
         "datum": "2020-02-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Polles Keuken",
+            "Max & Moritz"
+        ]
     },
     {
         "id": "139",
@@ -1233,7 +1757,11 @@
         "datum": "2020-02-17",
         "categorie": "achtergrond",
         "latitude": "51.645490",
-        "longitude": "5.047561"
+        "longitude": "5.047561",
+        "onderwerpen": [
+            "Efteling Loonsche Land",
+            "Efteling Bosrijk"
+        ]
     },
     {
         "id": "140",
@@ -1241,7 +1769,10 @@
         "titel": "Een Halve Maen weg zitten peuzelen",
         "tijd": "102",
         "datum": "2020-02-24",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "141",
@@ -1252,7 +1783,8 @@
         "categorie": "interview",
         "gasten": [
             "Cees Kikstra"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "142",
@@ -1260,7 +1792,14 @@
         "titel": "Hoeveelste was je nu geworden?",
         "tijd": "123",
         "datum": "2020-03-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Huis van de Vijf Zintuigen",
+            "Jokie",
+            "Efteling Hotel",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "143",
@@ -1270,7 +1809,10 @@
         "datum": "2020-03-10",
         "categorie": "reportage",
         "latitude": "51.648073",
-        "longitude": "5.047392"
+        "longitude": "5.047392",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "144",
@@ -1281,6 +1823,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Rebecca van der Weijde"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -1289,7 +1834,11 @@
         "titel": "Coronaval Festival",
         "tijd": "101",
         "datum": "2020-03-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Huis van de Vijf Zintuigen"
+        ]
     },
     {
         "id": "146",
@@ -1303,6 +1852,9 @@
         "gasten": [
             "Walter Kessels",
             "Ans van Zon"
+        ],
+        "onderwerpen": [
+            "Efteling Golfpark"
         ]
     },
     {
@@ -1311,7 +1863,8 @@
         "titel": "Jullie favoriete karakters in de Efteling",
         "tijd": "31",
         "datum": "2020-04-01",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "148",
@@ -1319,7 +1872,10 @@
         "titel": "Storm in plaswater",
         "tijd": "123",
         "datum": "2020-04-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "149",
@@ -1335,7 +1891,13 @@
         "titel": "Anderhalve meter ijs",
         "tijd": "130",
         "datum": "2020-04-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Sprookjesbos",
+            "Max & Moritz",
+            "Gemeente Loon op Zand",
+            "Anton Pieck"
+        ]
     },
     {
         "id": "151",
@@ -1351,7 +1913,10 @@
         "titel": "Corny Island",
         "tijd": "79",
         "datum": "2020-05-04",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "153",
@@ -1359,7 +1924,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "57",
         "datum": "2020-05-11",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "154",
@@ -1367,7 +1933,12 @@
         "titel": "TjoepTjoep",
         "tijd": "141",
         "datum": "2020-05-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Efteling Loonsche Land",
+            "Raveleijn"
+        ]
     },
     {
         "id": "155",
@@ -1378,6 +1949,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Erwin Taets"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -1386,7 +1960,11 @@
         "titel": "De Grote Heropeningsshow",
         "tijd": "166",
         "datum": "2020-06-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Efteling Bosrijk"
+        ]
     },
     {
         "id": "157",
@@ -1394,7 +1972,10 @@
         "titel": "Ouder en wijzer?",
         "tijd": "60",
         "datum": "2020-06-08",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "158",
@@ -1402,7 +1983,11 @@
         "titel": "Verstopte bestemmingen",
         "tijd": "138",
         "datum": "2020-06-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Monsieur Cannibale"
+        ]
     },
     {
         "id": "159",
@@ -1412,7 +1997,10 @@
         "datum": "2020-06-22",
         "categorie": "reportage",
         "latitude": "51.648073",
-        "longitude": "5.047392"
+        "longitude": "5.047392",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "160",
@@ -1420,7 +2008,10 @@
         "titel": "De vlieg is nog aan het winnen",
         "tijd": "117",
         "datum": "2020-06-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz"
+        ]
     },
     {
         "id": "161",
@@ -1428,7 +2019,12 @@
         "titel": "Reacties van luisteraars",
         "tijd": "70",
         "datum": "2020-07-06",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Lavenlaar",
+            "Efteling Bosrijk"
+        ],
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "162",
@@ -1436,7 +2032,13 @@
         "titel": "IJskoffie klinkt spannender dan Drenthe",
         "tijd": "105",
         "datum": "2020-07-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Jokie",
+            "Anton Pieck",
+            "Raveleijn"
+        ]
     },
     {
         "id": "163",
@@ -1448,6 +2050,12 @@
         "gasten": [
             "Danny van der Weel",
             "Niels Damen"
+        ],
+        "onderwerpen": [
+            "Efteling Golfpark"
+        ],
+        "themas": [
+            "Plannen en toekomst"
         ]
     },
     {
@@ -1456,7 +2064,12 @@
         "titel": "Volgens mij was de LSD in de aanbieding",
         "tijd": "103",
         "datum": "2020-07-27",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Sprookjesboom",
+            "Raveleijn"
+        ]
     },
     {
         "id": "165",
@@ -1464,7 +2077,10 @@
         "titel": "Jullie Pieckblauwe luchten",
         "tijd": "77",
         "datum": "2020-08-03",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Verhalen en sprookjes"
+        ]
     },
     {
         "id": "166",
@@ -1472,7 +2088,11 @@
         "titel": "Wat is écht Eftelings?",
         "tijd": "81",
         "datum": "2020-08-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Fabula",
+            "Max & Moritz"
+        ]
     },
     {
         "id": "167",
@@ -1482,7 +2102,10 @@
         "datum": "2020-08-17",
         "categorie": "achtergrond",
         "latitude": "51.650909",
-        "longitude": "5.048781"
+        "longitude": "5.048781",
+        "onderwerpen": [
+            "Diorama"
+        ]
     },
     {
         "id": "168",
@@ -1490,7 +2113,13 @@
         "titel": "De geschiedenis van de Stoomcarrousel",
         "tijd": "75",
         "datum": "2020-08-24",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Stoomcarrousel"
+        ],
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "169",
@@ -1498,7 +2127,12 @@
         "titel": "De raad der Dumbasses",
         "tijd": "139",
         "datum": "2020-08-31",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Max & Moritz",
+            "Aquanura",
+            "Anton Pieck"
+        ]
     },
     {
         "id": "170",
@@ -1506,7 +2140,15 @@
         "titel": "Afscheid van Bart de Boer",
         "tijd": "44",
         "datum": "2020-09-03",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Joris en de Draak",
+            "Raveleijn",
+            "Aquanura"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
+        ]
     },
     {
         "id": "171",
@@ -1517,6 +2159,9 @@
         "categorie": "interview",
         "gasten": [
             "Bram Elstak"
+        ],
+        "onderwerpen": [
+            "Draak Lichtgeraakt"
         ]
     },
     {
@@ -1539,6 +2184,12 @@
         "gasten": [
             "Francine Oonk",
             "Pieter Aurik"
+        ],
+        "onderwerpen": [
+            "Anton Pieck"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
         ]
     },
     {
@@ -1547,7 +2198,13 @@
         "titel": "De Fata Morgana fata morgana",
         "tijd": "129",
         "datum": "2020-09-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Grand Circus Balancé",
+            "Efteling Golfpark",
+            "Max & Moritz",
+            "Aquanura"
+        ]
     },
     {
         "id": "175",
@@ -1555,7 +2212,11 @@
         "titel": "De Glazen Bol",
         "tijd": "71",
         "datum": "2020-10-05",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Plannen en toekomst"
+        ],
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "176",
@@ -1565,7 +2226,13 @@
         "datum": "2020-10-09",
         "categorie": "reportage",
         "latitude": "51.648282",
-        "longitude": "5.044406"
+        "longitude": "5.044406",
+        "onderwerpen": [
+            "Aquanura"
+        ],
+        "themas": [
+            "Entertainment en shows"
+        ]
     },
     {
         "id": "177",
@@ -1573,7 +2240,13 @@
         "titel": "IJspegels in je bakkes",
         "tijd": "103",
         "datum": "2020-10-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Aquanura",
+            "Winter Efteling",
+            "Symbolica",
+            "Raveleijn"
+        ]
     },
     {
         "id": "178",
@@ -1581,7 +2254,11 @@
         "titel": "Nieuwsflitsbonusaflevering",
         "tijd": "35",
         "datum": "2020-10-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Polka Marina",
+            "Speelbos Nest"
+        ]
     },
     {
         "id": "179",
@@ -1594,6 +2271,12 @@
         "longitude": "5.048800",
         "gasten": [
             "Ivo Südmeier"
+        ],
+        "onderwerpen": [
+            "Efteling Loonsche Land"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -1607,6 +2290,14 @@
         "longitude": "5.054457",
         "gasten": [
             "Sven Olree"
+        ],
+        "onderwerpen": [
+            "Efteling Hotel",
+            "Efteling Bosrijk",
+            "Efteling Loonsche Land"
+        ],
+        "themas": [
+            "Overnachten"
         ]
     },
     {
@@ -1615,7 +2306,14 @@
         "titel": "Heb je last van stemproblemen?",
         "tijd": "163",
         "datum": "2020-11-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Polka Marina",
+            "Speelbos Nest",
+            "Aquanura",
+            "Efteling Golfpark",
+            "Jokie"
+        ]
     },
     {
         "id": "182",
@@ -1626,7 +2324,11 @@
         "categorie": "achtergrond",
         "gasten": [
             "Roel van Tilborg"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "183",
@@ -1634,7 +2336,13 @@
         "titel": "Kernsplijting in de fontein",
         "tijd": "101",
         "datum": "2020-11-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Speelbos Nest",
+            "Efteling Loonsche Land",
+            "Anton Pieck"
+        ]
     },
     {
         "id": "184",
@@ -1648,6 +2356,12 @@
         "gasten": [
             "Danny van der Weel",
             "Nick Stuy"
+        ],
+        "onderwerpen": [
+            "Pagode"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -1659,7 +2373,12 @@
         "categorie": "interview",
         "gasten": [
             "Ronald van der Zijl"
-        ]
+        ],
+        "onderwerpen": [
+            "Sprookjesbos",
+            "Winter Efteling"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "186",
@@ -1667,7 +2386,10 @@
         "titel": "Genoeg lichtpuntjes om naar uit te kijken",
         "tijd": "125",
         "datum": "2020-11-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling"
+        ]
     },
     {
         "id": "187",
@@ -1677,7 +2399,10 @@
         "datum": "2020-12-01",
         "categorie": "achtergrond",
         "latitude": "51.648205",
-        "longitude": "5.053512"
+        "longitude": "5.053512",
+        "onderwerpen": [
+            "Polka Marina"
+        ]
     },
     {
         "id": "188",
@@ -1688,7 +2413,11 @@
         "categorie": "achtergrond",
         "gasten": [
             "Roel van Tilborg"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "189",
@@ -1696,7 +2425,14 @@
         "titel": "Ze lijken familie van Spider-Man",
         "tijd": "128",
         "datum": "2020-12-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "Max & Moritz",
+            "Efteling Hotel",
+            "Winter Efteling",
+            "Fata Morgana"
+        ]
     },
     {
         "id": "190",
@@ -1717,7 +2453,10 @@
         "titel": "Als warme muizen over de toonbank",
         "tijd": "96",
         "datum": "2020-12-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Polka Marina"
+        ]
     },
     {
         "id": "192",
@@ -1725,7 +2464,10 @@
         "titel": "Een plattegrond uit 1978",
         "tijd": "62",
         "datum": "2021-01-04",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "193",
@@ -1749,7 +2491,11 @@
         "titel": "De wolkenkrabber van Vrouw Holle",
         "tijd": "108",
         "datum": "2021-01-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Speelbos Nest",
+            "Efteling Golfpark"
+        ]
     },
     {
         "id": "196",
@@ -1760,6 +2506,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Bjorn Bouwens"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -1768,7 +2517,11 @@
         "titel": "Jij bent de nuchtere",
         "tijd": "113",
         "datum": "2021-02-08",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Speelbos Nest",
+            "Efteling Hotel"
+        ]
     },
     {
         "id": "198",
@@ -1779,7 +2532,11 @@
         "categorie": "interview",
         "gasten": [
             "Reinoud van Assendelft de Coningh"
-        ]
+        ],
+        "onderwerpen": [
+            "Droomvlucht"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "199",
@@ -1790,6 +2547,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Mark Dekkers"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -1803,6 +2563,9 @@
             "Sander de Bruijn",
             "Jeroen Verheij",
             "Ronald Donkers"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
         ]
     },
     {
@@ -1833,7 +2596,8 @@
         "categorie": "interview",
         "gasten": [
             "Pieter Cornelis"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "204",
@@ -1841,7 +2605,14 @@
         "titel": "Opa Tim",
         "tijd": "91",
         "datum": "2021-03-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Speelbos Nest",
+            "Efteling Hotel",
+            "Monsieur Cannibale",
+            "Piraña",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "205",
@@ -1854,6 +2625,9 @@
         "longitude": "5.031781",
         "gasten": [
             "Joris Slooten"
+        ],
+        "onderwerpen": [
+            "Efteling Golfpark"
         ]
     },
     {
@@ -1866,6 +2640,12 @@
         "gasten": [
             "Steven van Gils",
             "Marwin van de Hoeve"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
+        ],
+        "themas": [
+            "Geschiedenis"
         ]
     },
     {
@@ -1874,7 +2654,10 @@
         "titel": "Vertel dat maar aan de grootmoeder van Roodkapje",
         "tijd": "102",
         "datum": "2021-03-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "208",
@@ -1887,6 +2670,9 @@
             "Jaap den Bleker",
             "Stan Dingemans",
             "Eric Brekelmans"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -1895,7 +2681,10 @@
         "titel": "Een Sprookjesboom gaan slaan",
         "tijd": "124",
         "datum": "2021-04-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Speelbos Nest"
+        ]
     },
     {
         "id": "210",
@@ -1906,6 +2695,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Bjorn Bouwens"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -1917,7 +2709,12 @@
         "categorie": "interview",
         "gasten": [
             "Jack Rijnen"
-        ]
+        ],
+        "onderwerpen": [
+            "Efteling Golfpark",
+            "Lavenlaar"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "212",
@@ -1925,7 +2722,11 @@
         "titel": "Het centrum van m’n hele leven",
         "tijd": "130",
         "datum": "2021-05-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "Efteling Hotel"
+        ]
     },
     {
         "id": "213",
@@ -1933,7 +2734,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "70",
         "datum": "2021-05-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "214",
@@ -1943,7 +2745,11 @@
         "datum": "2021-05-17",
         "categorie": "reportage",
         "latitude": "51.648425",
-        "longitude": "5.043599"
+        "longitude": "5.043599",
+        "themas": [
+            "Entertainment en shows",
+            "Personeel en achter de schermen"
+        ]
     },
     {
         "id": "215",
@@ -1951,7 +2757,11 @@
         "titel": "De Nog Grotere Heropeningsshow",
         "tijd": "172",
         "datum": "2021-05-24",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "Speelbos Nest"
+        ]
     },
     {
         "id": "216",
@@ -1962,6 +2772,13 @@
         "categorie": "achtergrond",
         "gasten": [
             "Sven Olree"
+        ],
+        "onderwerpen": [
+            "Efteling Hotel"
+        ],
+        "themas": [
+            "Overnachten",
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -1970,7 +2787,8 @@
         "titel": "Onze favoriete darkrides",
         "tijd": "114",
         "datum": "2021-05-31",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "218",
@@ -1980,7 +2798,10 @@
         "datum": "2021-06-03",
         "categorie": "reportage",
         "latitude": "51.647854",
-        "longitude": "5.052708"
+        "longitude": "5.052708",
+        "onderwerpen": [
+            "Speelbos Nest"
+        ]
     },
     {
         "id": "219",
@@ -1988,7 +2809,12 @@
         "titel": "We gaan naar Strookrijk toe!",
         "tijd": "142",
         "datum": "2021-06-07",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Speelbos Nest",
+            "Bäckerei Krümel",
+            "Raveleijn"
+        ]
     },
     {
         "id": "220",
@@ -1999,7 +2825,13 @@
         "categorie": "interview",
         "gasten": [
             "Lex Lemmens"
-        ]
+        ],
+        "onderwerpen": [
+            "Spookslot",
+            "Python",
+            "Carnaval Festival"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "221",
@@ -2007,7 +2839,14 @@
         "titel": "Bedrijvige gezelligheid",
         "tijd": "129",
         "datum": "2021-06-21",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Monsieur Cannibale",
+            "Speelbos Nest",
+            "Bäckerei Krümel",
+            "Jokie",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "222",
@@ -2029,7 +2868,14 @@
         "titel": "Een miezer van mayonaise",
         "tijd": "165",
         "datum": "2021-07-05",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Sirocco",
+            "Archipel",
+            "Bäckerei Krümel",
+            "Monsieur Cannibale"
+        ]
     },
     {
         "id": "224",
@@ -2040,7 +2886,13 @@
         "categorie": "interview",
         "gasten": [
             "Lex Lemmens"
-        ]
+        ],
+        "onderwerpen": [
+            "Fata Morgana",
+            "Droomvlucht",
+            "Vogel Rok"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "225",
@@ -2048,7 +2900,11 @@
         "titel": "Botox kuurtje gone wrong",
         "tijd": "120",
         "datum": "2021-07-19",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "Dwarrelplein"
+        ]
     },
     {
         "id": "226",
@@ -2059,7 +2915,12 @@
         "categorie": "interview",
         "gasten": [
             "Hanne van Aart"
-        ]
+        ],
+        "onderwerpen": [
+            "Gemeente Loon op Zand",
+            "Kaatsheuvel"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "227",
@@ -2070,6 +2931,11 @@
         "categorie": "interview",
         "gasten": [
             "Sander de Bruijn"
+        ],
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Sirocco",
+            "Monsieur Cannibale"
         ]
     },
     {
@@ -2078,7 +2944,13 @@
         "titel": "Staafjesparadijs",
         "tijd": "86",
         "datum": "2021-08-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Lavenlaar",
+            "Monsieur Cannibale"
+        ]
     },
     {
         "id": "229",
@@ -2100,7 +2972,11 @@
         "categorie": "achtergrond",
         "gasten": [
             "Roel van Tilborg"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "231",
@@ -2112,6 +2988,9 @@
         "gasten": [
             "Wyke Smit",
             "Ivo Südmeier"
+        ],
+        "themas": [
+            "Plannen en toekomst"
         ]
     },
     {
@@ -2123,7 +3002,11 @@
         "categorie": "interview",
         "gasten": [
             "Pieter Cornelis"
-        ]
+        ],
+        "themas": [
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "233",
@@ -2134,7 +3017,15 @@
         "categorie": "interview",
         "gasten": [
             "Michel den Dulk"
-        ]
+        ],
+        "onderwerpen": [
+            "Anton Pieckplein",
+            "Het Meisje met de Zwavelstokjes"
+        ],
+        "themas": [
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "234",
@@ -2142,7 +3033,14 @@
         "titel": "Draconiconnieomhoogkomen",
         "tijd": "163",
         "datum": "2021-09-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Monsieur Cannibale",
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Lavenlaar",
+            "Speelbos Nest"
+        ]
     },
     {
         "id": "235",
@@ -2153,6 +3051,10 @@
         "categorie": "interview",
         "gasten": [
             "René Merkelbach"
+        ],
+        "themas": [
+            "Muziek",
+            "Entertainment en shows"
         ]
     },
     {
@@ -2161,7 +3063,14 @@
         "titel": "In levende lijven zien dat het je niks interesseert",
         "tijd": "109",
         "datum": "2021-09-27",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Droomvlucht",
+            "Huis van de Vijf Zintuigen",
+            "Fata Morgana"
+        ]
     },
     {
         "id": "237",
@@ -2169,7 +3078,8 @@
         "titel": "De Glazen bol 2021",
         "tijd": "82",
         "datum": "2021-10-04",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "238",
@@ -2177,7 +3087,14 @@
         "titel": "Bij Walibi zouden ze zeggen “Festivalisation”",
         "tijd": "125",
         "datum": "2021-10-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "De Wereld van Sindbad",
+            "Huis van de Vijf Zintuigen",
+            "Fata Morgana",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "239",
@@ -2185,7 +3102,11 @@
         "titel": "Dat ik een pretzel in m’n bek steken mag",
         "tijd": "98",
         "datum": "2021-10-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel"
+        ]
     },
     {
         "id": "240",
@@ -2197,7 +3118,13 @@
         "gasten": [
             "Dennis Bots",
             "Bjorn Bouwens"
-        ]
+        ],
+        "onderwerpen": [
+            "Sprookjesboom",
+            "Het Meisje met de Zwavelstokjes",
+            "De Vliegende Hollander"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "241",
@@ -2216,7 +3143,12 @@
         "titel": "Coronatest met de Kango",
         "tijd": "133",
         "datum": "2021-11-08",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "De Wereld van Sindbad",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "243",
@@ -2226,7 +3158,10 @@
         "datum": "2021-11-15",
         "categorie": "achtergrond",
         "latitude": "51.653120",
-        "longitude": "5.048905"
+        "longitude": "5.048905",
+        "onderwerpen": [
+            "Lavenlaar"
+        ]
     },
     {
         "id": "244",
@@ -2234,7 +3169,13 @@
         "titel": "Mijn hart van steen",
         "tijd": "143",
         "datum": "2021-11-22",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Winter Efteling",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "245",
@@ -2242,7 +3183,11 @@
         "titel": "Onze favoriete beeldjes in de Efteling",
         "tijd": "62",
         "datum": "2021-11-29",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Ontwerp en thematisering"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "246",
@@ -2250,7 +3195,14 @@
         "titel": "Het heelal mét tuinslang",
         "tijd": "142",
         "datum": "2021-12-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Dwarrelplein",
+            "Spookslot",
+            "Winter Efteling",
+            "Bäckerei Krümel"
+        ]
     },
     {
         "id": "247",
@@ -2260,7 +3212,11 @@
         "datum": "2021-12-08",
         "categorie": "reportage",
         "latitude": "51.647657",
-        "longitude": "5.046968"
+        "longitude": "5.046968",
+        "onderwerpen": [
+            "Bäckerei Krümel",
+            "Max & Moritz"
+        ]
     },
     {
         "id": "248",
@@ -2271,7 +3227,11 @@
         "categorie": "interview",
         "gasten": [
             "Frans Goenee"
-        ]
+        ],
+        "themas": [
+            "Eten, drinken en winkels"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "249",
@@ -2279,7 +3239,14 @@
         "titel": "Broodmager",
         "tijd": "131",
         "datum": "2021-12-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Dwarrelplein",
+            "Winter Efteling",
+            "Sirocco"
+        ]
     },
     {
         "id": "250",
@@ -2289,7 +3256,10 @@
         "datum": "2021-12-27",
         "categorie": "reportage",
         "latitude": "51.653261",
-        "longitude": "5.051418"
+        "longitude": "5.051418",
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "251",
@@ -2301,6 +3271,10 @@
         "gasten": [
             "Marwin van de Hoeve",
             "Sander Roeling"
+        ],
+        "onderwerpen": [
+            "Fata Morgana",
+            "Huis van de Vijf Zintuigen"
         ]
     },
     {
@@ -2309,7 +3283,11 @@
         "titel": "Aquanura met een Zachte G verbieden",
         "tijd": "123",
         "datum": "2022-01-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Dwarrelplein",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "253",
@@ -2317,7 +3295,8 @@
         "titel": "Onze favoriete infill attracties",
         "tijd": "75",
         "datum": "2022-01-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "254",
@@ -2325,7 +3304,12 @@
         "titel": "Eclecticisme",
         "tijd": "101",
         "datum": "2022-01-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Dwarrelplein",
+            "Sirocco"
+        ]
     },
     {
         "id": "255",
@@ -2337,6 +3321,9 @@
         "gasten": [
             "Friso Geerlings",
             "Thijs Kinkhorst"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -2345,7 +3332,14 @@
         "titel": "Een kuub haarspeldjes",
         "tijd": "163",
         "datum": "2022-01-31",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot",
+            "Dwarrelplein",
+            "De Wereld van Sindbad",
+            "Bäckerei Krümel",
+            "Sirocco"
+        ]
     },
     {
         "id": "257",
@@ -2353,7 +3347,12 @@
         "titel": "De Wereld van Sindbad",
         "tijd": "49",
         "datum": "2022-02-03",
-        "categorie": "reportage"
+        "categorie": "reportage",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Monsieur Cannibale",
+            "Sirocco"
+        ]
     },
     {
         "id": "258",
@@ -2364,6 +3363,12 @@
         "categorie": "interview",
         "gasten": [
             "Ton Merkx"
+        ],
+        "onderwerpen": [
+            "Fata Morgana"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -2372,7 +3377,12 @@
         "titel": "Alsof je bier in een vet glas schenkt",
         "tijd": "165",
         "datum": "2022-02-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Spookslot",
+            "Café-Restaurant"
+        ]
     },
     {
         "id": "260",
@@ -2384,6 +3394,13 @@
         "gasten": [
             "Kees Grootswagers",
             "Mari van Heumen"
+        ],
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "Gemeente Loon op Zand"
+        ],
+        "themas": [
+            "Geschiedenis"
         ]
     },
     {
@@ -2392,7 +3409,10 @@
         "titel": "Bermpje",
         "tijd": "123",
         "datum": "2022-02-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot"
+        ]
     },
     {
         "id": "262",
@@ -2416,7 +3436,8 @@
         "categorie": "interview",
         "gasten": [
             "Frans Goenee"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "264",
@@ -2424,7 +3445,11 @@
         "titel": "VHS band op een brakke LCD-televisie",
         "tijd": "122",
         "datum": "2022-03-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "265",
@@ -2435,7 +3460,11 @@
         "categorie": "interview",
         "gasten": [
             "Jerik van Nuenen"
-        ]
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "266",
@@ -2443,7 +3472,14 @@
         "titel": "Bond voor de Vliegende Hollander",
         "tijd": "120",
         "datum": "2022-03-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot",
+            "Dwarrelplein",
+            "Efteling Wonderland",
+            "Raveleijn",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "267",
@@ -2453,7 +3489,10 @@
         "datum": "2022-03-30",
         "categorie": "reportage",
         "latitude": "51.651630",
-        "longitude": "5.050506"
+        "longitude": "5.050506",
+        "onderwerpen": [
+            "Efteling Wonderland"
+        ]
     },
     {
         "id": "268",
@@ -2464,6 +3503,10 @@
         "categorie": "interview",
         "gasten": [
             "Ton Merkx"
+        ],
+        "themas": [
+            "Techniek en onderhoud",
+            "Andere parken"
         ]
     },
     {
@@ -2474,7 +3517,13 @@
         "datum": "2022-04-06",
         "categorie": "reportage",
         "latitude": "51.650433",
-        "longitude": "5.050711"
+        "longitude": "5.050711",
+        "onderwerpen": [
+            "Pagode"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "270",
@@ -2482,7 +3531,14 @@
         "titel": "BN’er-kenner",
         "tijd": "126",
         "datum": "2022-04-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Dwarrelplein",
+            "Efteling Wonderland",
+            "Spookslot",
+            "Raveleijn"
+        ]
     },
     {
         "id": "271",
@@ -2490,7 +3546,14 @@
         "titel": "Ik gun jou mijn eitjes",
         "tijd": "118",
         "datum": "2022-04-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Vrouw Holle",
+            "Efteling Wonderland",
+            "Spookslot"
+        ]
     },
     {
         "id": "272",
@@ -2503,6 +3566,9 @@
         "longitude": "5.039565",
         "gasten": [
             "Gert-Jan van Empel"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -2527,7 +3593,13 @@
         "titel": "There’s a rat in my ketting",
         "tijd": "173",
         "datum": "2022-05-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Café-Restaurant",
+            "Vrouw Holle",
+            "Efteling Wonderland"
+        ]
     },
     {
         "id": "276",
@@ -2535,7 +3607,11 @@
         "titel": "We hebben ze voor het toiletblok gezet",
         "tijd": "132",
         "datum": "2022-05-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Spookslot"
+        ]
     },
     {
         "id": "277",
@@ -2546,7 +3622,12 @@
         "categorie": "interview",
         "gasten": [
             "Cees Sprangers"
-        ]
+        ],
+        "themas": [
+            "Techniek en onderhoud",
+            "Personeel en achter de schermen"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "278",
@@ -2554,7 +3635,13 @@
         "titel": "Lichtmasten met een identiteitscrisis",
         "tijd": "124",
         "datum": "2022-06-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Archipel",
+            "Spookslot"
+        ]
     },
     {
         "id": "279",
@@ -2562,7 +3649,8 @@
         "titel": "Onze favoriete plekken in de Efteling in het donker",
         "tijd": "57",
         "datum": "2022-06-13",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "280",
@@ -2570,7 +3658,13 @@
         "titel": "Nog hypedter",
         "tijd": "151",
         "datum": "2022-06-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Spookslot",
+            "Raveleijn",
+            "Café-Restaurant"
+        ]
     },
     {
         "id": "281",
@@ -2578,7 +3672,8 @@
         "titel": "Onze favoriete Efteling-attracties",
         "tijd": "96",
         "datum": "2022-06-27",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "282",
@@ -2592,6 +3687,13 @@
         "gasten": [
             "Jonas Rietbergen",
             "Jeroen Verheij"
+        ],
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "Bäckerei Krümel"
+        ],
+        "themas": [
+            "Entertainment en shows"
         ]
     },
     {
@@ -2600,7 +3702,13 @@
         "titel": "Lekker zwemmen in de sprinklerkelder",
         "tijd": "149",
         "datum": "2022-07-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Spookslot"
+        ]
     },
     {
         "id": "284",
@@ -2611,7 +3719,11 @@
         "categorie": "achtergrond",
         "gasten": [
             "Roel van Tilborg"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "285",
@@ -2622,6 +3734,11 @@
         "categorie": "achtergrond",
         "gasten": [
             "Sven Olree"
+        ],
+        "onderwerpen": [
+            "Efteling Loonsche Land",
+            "Efteling Bosrijk",
+            "Efteling Hotel"
         ]
     },
     {
@@ -2630,7 +3747,14 @@
         "titel": "Plassen op het kerkhof",
         "tijd": "139",
         "datum": "2022-08-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Vrouw Holle",
+            "Zomer Efteling"
+        ]
     },
     {
         "id": "287",
@@ -2641,7 +3765,8 @@
         "categorie": "interview",
         "gasten": [
             "Anja Klis"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "288",
@@ -2649,7 +3774,12 @@
         "titel": "Onze favoriete bordjes in de Efteling",
         "tijd": "82",
         "datum": "2022-08-15",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Ontwerp en thematisering",
+            "Geschiedenis"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "289",
@@ -2657,7 +3787,10 @@
         "titel": "De speeltuinen in de Efteling",
         "tijd": "111",
         "datum": "2022-08-22",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "290",
@@ -2668,7 +3801,12 @@
         "categorie": "interview",
         "gasten": [
             "Koos de Graaf"
-        ]
+        ],
+        "onderwerpen": [
+            "Fata Morgana",
+            "Huis van de Vijf Zintuigen"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "291",
@@ -2678,7 +3816,13 @@
         "datum": "2022-09-05",
         "categorie": "achtergrond",
         "latitude": "51.650926",
-        "longitude": "5.042896"
+        "longitude": "5.042896",
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
+        ],
+        "themas": [
+            "Geschiedenis"
+        ]
     },
     {
         "id": "292",
@@ -2688,7 +3832,10 @@
         "datum": "2022-09-07",
         "categorie": "reportage",
         "latitude": "51.649019",
-        "longitude": "5.048274"
+        "longitude": "5.048274",
+        "onderwerpen": [
+            "Spookslot"
+        ]
     },
     {
         "id": "293",
@@ -2696,7 +3843,14 @@
         "titel": "Een soort van Scooby-Doo aflevering",
         "tijd": "176",
         "datum": "2022-09-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot",
+            "Danse Macabre",
+            "Zomer Efteling",
+            "Efteling Grand Hotel",
+            "Vrouw Holle"
+        ]
     },
     {
         "id": "294",
@@ -2708,6 +3862,9 @@
         "gasten": [
             "Martin Simons",
             "Patrick van den Nieuwenhuizen"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
         ]
     },
     {
@@ -2716,7 +3873,10 @@
         "titel": "Blausibel",
         "tijd": "128",
         "datum": "2022-09-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot"
+        ]
     },
     {
         "id": "296",
@@ -2724,7 +3884,8 @@
         "titel": "De Glazen Bol 2022",
         "tijd": "70",
         "datum": "2022-10-03",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "297",
@@ -2735,6 +3896,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Bjorn Bouwens"
+        ],
+        "onderwerpen": [
+            "Sprookjesbos"
         ]
     },
     {
@@ -2743,7 +3907,13 @@
         "titel": "Gewoon de CO2-blusser erop",
         "tijd": "149",
         "datum": "2022-10-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Vrouw Holle",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "299",
@@ -2751,7 +3921,14 @@
         "titel": "De oudste gebouwen in de Efteling",
         "tijd": "58",
         "datum": "2022-10-24",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Vrouw Holle",
+            "Spookslot"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
+        ]
     },
     {
         "id": "300",
@@ -2759,7 +3936,8 @@
         "titel": "Feestelijke reacties van luisteraars",
         "tijd": "114",
         "datum": "2022-10-31",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "301",
@@ -2772,6 +3950,9 @@
         "longitude": "5.079455",
         "gasten": [
             "Hebe Verstappen"
+        ],
+        "onderwerpen": [
+            "Anton Pieck"
         ]
     },
     {
@@ -2780,7 +3961,14 @@
         "titel": "Verticale verrassing",
         "tijd": "172",
         "datum": "2022-11-07",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Winter Efteling",
+            "Efteling Grand Hotel",
+            "Spookslot",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "303",
@@ -2791,7 +3979,8 @@
         "categorie": "interview",
         "gasten": [
             "Sander Kesseler"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "304",
@@ -2799,7 +3988,12 @@
         "titel": "Een rondje proefroken",
         "tijd": "137",
         "datum": "2022-11-21",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Spookslot"
+        ]
     },
     {
         "id": "305",
@@ -2810,6 +4004,9 @@
         "categorie": "interview",
         "gasten": [
             "Moniek Hover"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
         ]
     },
     {
@@ -2818,7 +4015,12 @@
         "titel": "Een kwakje spuitbeton",
         "tijd": "122",
         "datum": "2022-12-05",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "307",
@@ -2837,7 +4039,13 @@
         "titel": "CARO en Sky Radio",
         "tijd": "112",
         "datum": "2022-12-19",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Droomvlucht"
+        ]
     },
     {
         "id": "309",
@@ -2848,7 +4056,8 @@
         "categorie": "interview",
         "gasten": [
             "Tim Nusselein"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "310",
@@ -2856,7 +4065,12 @@
         "titel": "Hoodie Woodie",
         "tijd": "141",
         "datum": "2023-01-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Joris en de Draak",
+            "Carnaval Festival"
+        ]
     },
     {
         "id": "311",
@@ -2867,7 +4081,8 @@
         "categorie": "interview",
         "gasten": [
             "Sebastiaan Smits"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "312",
@@ -2875,7 +4090,13 @@
         "titel": "Beunmeester Big",
         "tijd": "126",
         "datum": "2023-01-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Efteling Hotel",
+            "Café-Restaurant",
+            "Grand Circus Balancé"
+        ]
     },
     {
         "id": "313",
@@ -2886,7 +4107,11 @@
         "categorie": "interview",
         "gasten": [
             "Bertus Kemmeren"
-        ]
+        ],
+        "onderwerpen": [
+            "Efteling Museum"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "314",
@@ -2897,7 +4122,11 @@
         "categorie": "interview",
         "gasten": [
             "Jordan Middleton"
-        ]
+        ],
+        "themas": [
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "315",
@@ -2905,7 +4134,11 @@
         "titel": "Direct na de dummies",
         "tijd": "116",
         "datum": "2023-01-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Café-Restaurant"
+        ]
     },
     {
         "id": "316",
@@ -2918,6 +4151,9 @@
         "longitude": "5.045275",
         "gasten": [
             "Vicky Meeuwsen"
+        ],
+        "onderwerpen": [
+            "Stoomtrein"
         ]
     },
     {
@@ -2932,6 +4168,9 @@
         "gasten": [
             "Ronald Donkers",
             "Patrick van den Nieuwenhuizen"
+        ],
+        "onderwerpen": [
+            "Spookslot"
         ]
     },
     {
@@ -2940,7 +4179,14 @@
         "titel": "Anarchie op de Europalaan",
         "tijd": "131",
         "datum": "2023-02-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Café-Restaurant",
+            "De Vliegende Hollander"
+        ]
     },
     {
         "id": "319",
@@ -2953,6 +4199,13 @@
         "longitude": "5.040829",
         "gasten": [
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "De Wereld van Sindbad",
+            "Sirocco"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -2974,7 +4227,12 @@
         "titel": "Mijn eerste hoop zal niet de laatste zijn",
         "tijd": "147",
         "datum": "2023-03-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Droomvlucht",
+            "Café-Restaurant",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "322",
@@ -2989,6 +4247,9 @@
             "Annerieke Glaser",
             "Jasper van Rosmalen",
             "Jerom Fischer"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -2997,7 +4258,10 @@
         "titel": "We hebben goeie hoop",
         "tijd": "130",
         "datum": "2023-03-27",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Spookslot"
+        ]
     },
     {
         "id": "324",
@@ -3008,6 +4272,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Loet Smits"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -3016,7 +4283,13 @@
         "titel": "De Efteling achter de schermen",
         "tijd": "101",
         "datum": "2023-04-10",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Café-Restaurant"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
+        ]
     },
     {
         "id": "326",
@@ -3024,7 +4297,14 @@
         "titel": "Wishful sinking",
         "tijd": "138",
         "datum": "2023-04-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Café-Restaurant",
+            "De Vliegende Hollander",
+            "Anton Pieckplein",
+            "Efteling Hotel",
+            "Fata Morgana"
+        ]
     },
     {
         "id": "327",
@@ -3034,7 +4314,12 @@
         "datum": "2023-04-20",
         "categorie": "reportage",
         "latitude": "51.652399",
-        "longitude": "5.049865"
+        "longitude": "5.049865",
+        "onderwerpen": [
+            "Anton Pieckplein",
+            "Anton Pieck",
+            "Efteling Museum"
+        ]
     },
     {
         "id": "328",
@@ -3045,6 +4330,9 @@
         "categorie": "interview",
         "gasten": [
             "Moniek Hover"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
         ]
     },
     {
@@ -3059,7 +4347,11 @@
         "gasten": [
             "Paul Beck",
             "Agertha Beck"
-        ]
+        ],
+        "onderwerpen": [
+            "Kaatsheuvel"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "330",
@@ -3067,7 +4359,11 @@
         "titel": "Ode aan het Spookslot",
         "tijd": "101",
         "datum": "2023-05-08",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Spookslot",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "331",
@@ -3075,7 +4371,13 @@
         "titel": "Tot zover het toiletblok",
         "tijd": "149",
         "datum": "2023-05-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Anton Pieckplein",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Kabouterdorp"
+        ]
     },
     {
         "id": "332",
@@ -3088,6 +4390,9 @@
         "longitude": "5.051402",
         "gasten": [
             "Carla de Kroon"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -3096,7 +4401,10 @@
         "titel": "Koffie-abonnement",
         "tijd": "141",
         "datum": "2023-05-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre"
+        ]
     },
     {
         "id": "334",
@@ -3107,7 +4415,8 @@
         "categorie": "interview",
         "gasten": [
             "Goof Lukken"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "335",
@@ -3115,7 +4424,13 @@
         "titel": "On fire op de Laetste Hoop",
         "tijd": "88",
         "datum": "2023-06-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Huyverwoud",
+            "Danse Macabre",
+            "Sprookjesbos",
+            "Raveleijn"
+        ]
     },
     {
         "id": "336",
@@ -3127,7 +4442,11 @@
         "gasten": [
             "Roel van Tilborg",
             "Bas van Tilborg"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "337",
@@ -3135,7 +4454,13 @@
         "titel": "Extra zompige pannenkoeken",
         "tijd": "97",
         "datum": "2023-06-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Huyverwoud",
+            "Efteling Grand Hotel",
+            "Zomer Efteling",
+            "Huis van de Vijf Zintuigen"
+        ]
     },
     {
         "id": "338",
@@ -3146,6 +4471,9 @@
         "categorie": "interview",
         "gasten": [
             "Bram van Binnendijk"
+        ],
+        "onderwerpen": [
+            "Anton Pieck"
         ]
     },
     {
@@ -3156,7 +4484,13 @@
         "datum": "2023-07-05",
         "categorie": "reportage",
         "latitude": "51.651122",
-        "longitude": "5.048912"
+        "longitude": "5.048912",
+        "onderwerpen": [
+            "Stoomcarrousel"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "340",
@@ -3164,7 +4498,13 @@
         "titel": "Friethoest",
         "tijd": "151",
         "datum": "2023-07-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Jokie",
+            "Danse Macabre",
+            "Kaatsheuvel"
+        ]
     },
     {
         "id": "341",
@@ -3183,7 +4523,11 @@
         "categorie": "interview",
         "gasten": [
             "Domien Verschuuren"
-        ]
+        ],
+        "onderwerpen": [
+            "Bäckerei Krümel"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "343",
@@ -3195,7 +4539,11 @@
         "gasten": [
             "Danny van der Weel",
             "Nick Stuy"
-        ]
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "344",
@@ -3206,7 +4554,8 @@
         "categorie": "interview",
         "gasten": [
             "Job van Tol"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "345",
@@ -3217,7 +4566,12 @@
         "categorie": "achtergrond",
         "gasten": [
             "Maurice de Zeeuw"
-        ]
+        ],
+        "themas": [
+            "Techniek en onderhoud",
+            "Verhalen en sprookjes"
+        ],
+        "reeks": "Onze favoriete"
     },
     {
         "id": "346",
@@ -3228,6 +4582,12 @@
         "categorie": "achtergrond",
         "gasten": [
             "Wessel Wit"
+        ],
+        "onderwerpen": [
+            "Grand Circus Balancé"
+        ],
+        "themas": [
+            "Plannen en toekomst"
         ]
     },
     {
@@ -3236,7 +4596,13 @@
         "titel": "Sneeuw in Droomvlucht",
         "tijd": "161",
         "datum": "2023-08-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Baron 1898"
+        ]
     },
     {
         "id": "348",
@@ -3247,6 +4613,11 @@
         "categorie": "interview",
         "gasten": [
             "Mark Jansen"
+        ],
+        "themas": [
+            "Techniek en onderhoud",
+            "Ontwerp en thematisering",
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -3255,7 +4626,14 @@
         "titel": "Strijden tegen draken van vliegjes",
         "tijd": "110",
         "datum": "2023-09-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "Spookslot"
+        ]
     },
     {
         "id": "350",
@@ -3266,7 +4644,8 @@
         "categorie": "interview",
         "gasten": [
             "Arijan van Bavel"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "351",
@@ -3274,7 +4653,12 @@
         "titel": "Pieckwashing",
         "tijd": "104",
         "datum": "2023-09-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Doornroosje"
+        ]
     },
     {
         "id": "352",
@@ -3284,7 +4668,10 @@
         "datum": "2023-09-29",
         "categorie": "reportage",
         "latitude": "51.652861",
-        "longitude": "5.046311"
+        "longitude": "5.046311",
+        "onderwerpen": [
+            "Raveleijn"
+        ]
     },
     {
         "id": "353",
@@ -3292,7 +4679,8 @@
         "titel": "De Glazen Bol 2023",
         "tijd": "91",
         "datum": "2023-10-02",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "354",
@@ -3300,7 +4688,12 @@
         "titel": "Nek aan nek met een klittenbandje",
         "tijd": "88",
         "datum": "2023-10-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Doornroosje",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "355",
@@ -3311,7 +4704,11 @@
         "categorie": "interview",
         "gasten": [
             "Xander de Rycke"
-        ]
+        ],
+        "onderwerpen": [
+            "Spookslot"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "356",
@@ -3319,7 +4716,14 @@
         "titel": "Popcornverkooppunttekort",
         "tijd": "125",
         "datum": "2023-10-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Huyverwoud",
+            "Doornroosje",
+            "Winter Efteling",
+            "Joris en de Draak",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "357",
@@ -3331,6 +4735,9 @@
         "gasten": [
             "Dennis Pestman",
             "Carlo van Schijndel"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -3339,7 +4746,11 @@
         "titel": "Een strobaal afdoen met een doekje",
         "tijd": "114",
         "datum": "2023-11-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "359",
@@ -3350,7 +4761,11 @@
         "categorie": "interview",
         "gasten": [
             "Willem Sikkers"
-        ]
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "360",
@@ -3358,7 +4773,13 @@
         "titel": "Champignons buiten knikkeren",
         "tijd": "116",
         "datum": "2023-11-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Piraña",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "361",
@@ -3372,6 +4793,13 @@
             "Melvin Blootshoofd",
             "Sander Roeling",
             "Carlo van Schijndel"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen",
+            "Spookslot"
+        ],
+        "themas": [
+            "Personeel en achter de schermen"
         ]
     },
     {
@@ -3380,7 +4808,10 @@
         "titel": "Gas(t)beleving",
         "tijd": "104",
         "datum": "2023-12-04",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling"
+        ]
     },
     {
         "id": "363",
@@ -3394,6 +4825,12 @@
         "gasten": [
             "Mark Elings",
             "Koen Hellings"
+        ],
+        "onderwerpen": [
+            "Doornroosje"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -3402,7 +4839,12 @@
         "titel": "Als Shrek thuiskomen",
         "tijd": "111",
         "datum": "2023-12-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Hans & Grietje"
+        ]
     },
     {
         "id": "365",
@@ -3421,7 +4863,11 @@
         "titel": "Struikelblokken",
         "tijd": "112",
         "datum": "2024-01-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "367",
@@ -3432,7 +4878,8 @@
         "categorie": "interview",
         "gasten": [
             "Marjolein Mens"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "368",
@@ -3442,7 +4889,14 @@
         "datum": "2024-01-11",
         "categorie": "reportage",
         "latitude": "51.653306",
-        "longitude": "5.054457"
+        "longitude": "5.054457",
+        "onderwerpen": [
+            "Efteling Hotel",
+            "Droomvlucht"
+        ],
+        "themas": [
+            "Overnachten"
+        ]
     },
     {
         "id": "369",
@@ -3450,7 +4904,14 @@
         "titel": "Suske & Wiske en de Varende Vissen",
         "tijd": "117",
         "datum": "2024-01-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Huis van de Vijf Zintuigen",
+            "Winter Efteling",
+            "De Prinses op de Erwt",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "370",
@@ -3463,6 +4924,13 @@
         "longitude": "5.040829",
         "gasten": [
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "Baron 1898",
+            "Kaatsheuvel"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -3471,7 +4939,12 @@
         "titel": "Pieckvermogen",
         "tijd": "119",
         "datum": "2024-01-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "372",
@@ -3481,7 +4954,10 @@
         "datum": "2024-02-02",
         "categorie": "reportage",
         "latitude": "51.648746",
-        "longitude": "5.048502"
+        "longitude": "5.048502",
+        "onderwerpen": [
+            "Danse Macabre"
+        ]
     },
     {
         "id": "373",
@@ -3493,7 +4969,8 @@
         "gasten": [
             "Bart van Iersel",
             "Niels Kooyman"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "374",
@@ -3514,7 +4991,13 @@
         "titel": "Witheet",
         "tijd": "128",
         "datum": "2024-02-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Huyverwoud",
+            "Efteling Bosrijk",
+            "Spookslot"
+        ]
     },
     {
         "id": "376",
@@ -3525,7 +5008,11 @@
         "categorie": "interview",
         "gasten": [
             "Steven Grant"
-        ]
+        ],
+        "themas": [
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "377",
@@ -3533,7 +5020,11 @@
         "titel": "Meej glans van de schaans",
         "tijd": "124",
         "datum": "2024-02-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "378",
@@ -3549,7 +5040,12 @@
         "titel": "Smaakexplosie",
         "tijd": "109",
         "datum": "2024-03-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Doornroosje"
+        ]
     },
     {
         "id": "380",
@@ -3561,6 +5057,9 @@
         "gasten": [
             "Roel van Tilborg",
             "Yves Kortleven"
+        ],
+        "onderwerpen": [
+            "Winter Efteling"
         ]
     },
     {
@@ -3569,7 +5068,12 @@
         "titel": "Oranje knoeperts",
         "tijd": "111",
         "datum": "2024-03-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Doornroosje",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "382",
@@ -3591,6 +5095,9 @@
         "categorie": "interview",
         "gasten": [
             "Hein Oomen"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -3605,6 +5112,13 @@
         "gasten": [
             "Mark Elings",
             "Koen Hellings"
+        ],
+        "onderwerpen": [
+            "Hans & Grietje",
+            "Doornroosje"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -3613,7 +5127,12 @@
         "titel": "Sink Nicolaasplaets",
         "tijd": "129",
         "datum": "2024-04-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Doornroosje",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "386",
@@ -3624,7 +5143,14 @@
         "categorie": "interview",
         "gasten": [
             "Wieteke van Dort"
-        ]
+        ],
+        "onderwerpen": [
+            "Ton van de Ven"
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "387",
@@ -3632,7 +5158,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "85",
         "datum": "2024-04-29",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "388",
@@ -3643,7 +5170,14 @@
         "categorie": "interview",
         "gasten": [
             "Alma Nieto"
-        ]
+        ],
+        "onderwerpen": [
+            "Droomvlucht"
+        ],
+        "themas": [
+            "Entertainment en shows"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "389",
@@ -3654,6 +5188,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Marwin van de Hoeve"
+        ],
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen"
         ]
     },
     {
@@ -3670,7 +5207,12 @@
         "titel": "Bilsensoren",
         "tijd": "191",
         "datum": "2024-05-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Stoomtrein",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "392",
@@ -3681,7 +5223,11 @@
         "categorie": "interview",
         "gasten": [
             "Otto Grevink"
-        ]
+        ],
+        "themas": [
+            "Verhalen en sprookjes"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "393",
@@ -3689,7 +5235,13 @@
         "titel": "Chique steriel",
         "tijd": "127",
         "datum": "2024-06-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Efteling Hotel",
+            "Huyverwoud",
+            "Piraña"
+        ]
     },
     {
         "id": "394",
@@ -3709,7 +5261,11 @@
         "titel": "Het Witwasvrouwtje",
         "tijd": "126",
         "datum": "2024-06-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "396",
@@ -3719,7 +5275,10 @@
         "datum": "2024-06-24",
         "categorie": "reportage",
         "latitude": "51.646629",
-        "longitude": "5.040407"
+        "longitude": "5.040407",
+        "onderwerpen": [
+            "Efteling Bosrijk"
+        ]
     },
     {
         "id": "397",
@@ -3727,7 +5286,13 @@
         "titel": "Pinakelpijn",
         "tijd": "114",
         "datum": "2024-06-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "De Prinses op de Erwt",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "398",
@@ -3739,7 +5304,11 @@
         "gasten": [
             "Roel van Tilborg",
             "Martijn van der Werf"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "399",
@@ -3747,7 +5316,14 @@
         "titel": "Persvak",
         "tijd": "152",
         "datum": "2024-07-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Kaatsheuvel",
+            "Piraña",
+            "Zomer Efteling",
+            "Droomvlucht",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "400",
@@ -3775,6 +5351,9 @@
             "Sander de Vaan",
             "Erwin van Veldhoven",
             "Jordi van Veldhoven"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -3786,7 +5365,8 @@
         "categorie": "interview",
         "gasten": [
             "Adri van Esch"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "403",
@@ -3797,6 +5377,9 @@
         "categorie": "interview",
         "gasten": [
             "Rick van Miert"
+        ],
+        "themas": [
+            "Toegankelijkheid"
         ]
     },
     {
@@ -3805,7 +5388,14 @@
         "titel": "Schriel katje",
         "tijd": "159",
         "datum": "2024-08-19",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Aquanura",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Droomvlucht"
+        ]
     },
     {
         "id": "405",
@@ -3816,7 +5406,8 @@
         "categorie": "interview",
         "gasten": [
             "Tom Rijpert"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "406",
@@ -3824,7 +5415,12 @@
         "titel": "Een beetje WD40 erin",
         "tijd": "114",
         "datum": "2024-09-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "407",
@@ -3836,6 +5432,11 @@
         "gasten": [
             "Mark Versteden",
             "Roeland Van de Walle"
+        ],
+        "onderwerpen": [
+            "Pagode",
+            "Efteling Hotel",
+            "Raveleijn"
         ]
     },
     {
@@ -3844,7 +5445,12 @@
         "titel": "In den Swarte Long",
         "tijd": "114",
         "datum": "2024-09-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Fata Morgana"
+        ]
     },
     {
         "id": "409",
@@ -3855,7 +5461,13 @@
         "categorie": "interview",
         "gasten": [
             "Jaap den Bleker"
-        ]
+        ],
+        "onderwerpen": [
+            "Joris en de Draak",
+            "Aquanura",
+            "Baron 1898"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "410",
@@ -3863,7 +5475,14 @@
         "titel": "Mâitresse Mystique",
         "tijd": "132",
         "datum": "2024-09-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "Raveleijn",
+            "Villa Pardoes WinterRun",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "411",
@@ -3877,6 +5496,12 @@
         "gasten": [
             "Mark Elings",
             "Koen Hellings"
+        ],
+        "onderwerpen": [
+            "Hans & Grietje"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -3885,7 +5510,8 @@
         "titel": "De Glazen Bol 2024",
         "tijd": "72",
         "datum": "2024-10-06",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "413",
@@ -3893,7 +5519,14 @@
         "titel": "Zwavelsmaak",
         "tijd": "129",
         "datum": "2024-10-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Huyverwoud",
+            "Efteling Grand Hotel",
+            "De Prinses op de Erwt",
+            "Carnaval Festival"
+        ]
     },
     {
         "id": "414",
@@ -3916,6 +5549,9 @@
         "gasten": [
             "Rebecca van der Weijde",
             "Ben Mathot"
+        ],
+        "onderwerpen": [
+            "Danse Macabre"
         ]
     },
     {
@@ -3926,7 +5562,11 @@
         "datum": "2024-10-31",
         "categorie": "reportage",
         "latitude": "51.648498",
-        "longitude": "5.048754"
+        "longitude": "5.048754",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Huyverwoud"
+        ]
     },
     {
         "id": "417",
@@ -3934,7 +5574,14 @@
         "titel": "Op een gitzwarte wolk",
         "tijd": "123",
         "datum": "2024-11-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "De Prinses op de Erwt",
+            "Aquanura",
+            "Hans & Grietje"
+        ]
     },
     {
         "id": "418",
@@ -3945,6 +5592,9 @@
         "categorie": "interview",
         "gasten": [
             "Paul van Loon"
+        ],
+        "onderwerpen": [
+            "Danse Macabre"
         ]
     },
     {
@@ -3956,6 +5606,9 @@
         "categorie": "interview",
         "gasten": [
             "Coen Janssen"
+        ],
+        "onderwerpen": [
+            "Danse Macabre"
         ]
     },
     {
@@ -3964,7 +5617,13 @@
         "titel": "Op z’n nokkenschijfs",
         "tijd": "120",
         "datum": "2024-11-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Danse Macabre",
+            "Efteling Grand Hotel",
+            "De Prinses op de Erwt"
+        ]
     },
     {
         "id": "421",
@@ -3976,7 +5635,8 @@
         "gasten": [
             "Marc Taminiau",
             "Marjan Taminiau"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "422",
@@ -3984,7 +5644,13 @@
         "titel": "Hele bijzondere Delights",
         "tijd": "114",
         "datum": "2024-12-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Efteling Wonder Hotel",
+            "Efteling Grand Hotel",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "423",
@@ -3998,6 +5664,9 @@
         "gasten": [
             "Peter Koppelmans",
             "Yvette Nieboer"
+        ],
+        "themas": [
+            "Andere parken"
         ]
     },
     {
@@ -4008,7 +5677,10 @@
         "datum": "2024-12-12",
         "categorie": "reportage",
         "latitude": "51.648225",
-        "longitude": "5.045975"
+        "longitude": "5.045975",
+        "onderwerpen": [
+            "Aquanura"
+        ]
     },
     {
         "id": "425",
@@ -4016,7 +5688,11 @@
         "titel": "Top gevels",
         "tijd": "99",
         "datum": "2024-12-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Villa Pardoes WinterRun",
+            "De Vliegende Hollander"
+        ]
     },
     {
         "id": "426",
@@ -4024,7 +5700,10 @@
         "titel": "De Villa Pardoes WinterRun 2024",
         "tijd": "30",
         "datum": "2024-12-18",
-        "categorie": "reportage"
+        "categorie": "reportage",
+        "onderwerpen": [
+            "Villa Pardoes WinterRun"
+        ]
     },
     {
         "id": "427",
@@ -4037,6 +5716,9 @@
         "longitude": "5.249012",
         "gasten": [
             "Martin Conrads"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -4045,7 +5727,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "78",
         "datum": "2024-12-30",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "429",
@@ -4053,7 +5736,11 @@
         "titel": "Grote groene knoeperd",
         "tijd": "169",
         "datum": "2025-01-06",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Aquanura"
+        ]
     },
     {
         "id": "430",
@@ -4061,7 +5748,10 @@
         "titel": "Wachten in de Efteling",
         "tijd": "138",
         "datum": "2025-01-13",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "themas": [
+            "Bezoekerstips"
+        ]
     },
     {
         "id": "431",
@@ -4069,7 +5759,13 @@
         "titel": "Pinnekes",
         "tijd": "107",
         "datum": "2025-01-20",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Hotel",
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "432",
@@ -4081,7 +5777,8 @@
         "gasten": [
             "Marc Taminiau",
             "Marjan Taminiau"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "433",
@@ -4089,7 +5786,11 @@
         "titel": "Familie Vermeer-gevoel",
         "tijd": "134",
         "datum": "2025-02-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "434",
@@ -4103,6 +5804,9 @@
         "gasten": [
             "Stan Dingemans",
             "Michelle Jansen"
+        ],
+        "onderwerpen": [
+            "Danse Macabre"
         ]
     },
     {
@@ -4111,7 +5815,12 @@
         "titel": "Erwtensoepspetters",
         "tijd": "121",
         "datum": "2025-02-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "436",
@@ -4122,7 +5831,8 @@
         "categorie": "interview",
         "gasten": [
             "Bernadette van der Velden"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "437",
@@ -4130,7 +5840,13 @@
         "titel": "Het verdwaalplein",
         "tijd": "120",
         "datum": "2025-03-03",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Vliegende Hollander",
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "Efteling Wonder Hotel"
+        ]
     },
     {
         "id": "438",
@@ -4143,6 +5859,9 @@
         "longitude": "5.049709",
         "gasten": [
             "Patrick van den Nieuwenhuizen"
+        ],
+        "onderwerpen": [
+            "Efteling Museum"
         ]
     },
     {
@@ -4153,7 +5872,13 @@
         "datum": "2025-03-11",
         "categorie": "reportage",
         "latitude": "51.649253",
-        "longitude": "5.045128"
+        "longitude": "5.045128",
+        "onderwerpen": [
+            "Efteling Grand Hotel"
+        ],
+        "themas": [
+            "Overnachten"
+        ]
     },
     {
         "id": "440",
@@ -4161,7 +5886,13 @@
         "titel": "Heks over vleermuis",
         "tijd": "104",
         "datum": "2025-03-17",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "De Prinses op de Erwt",
+            "Efteling Wonder Hotel"
+        ]
     },
     {
         "id": "441",
@@ -4172,7 +5903,11 @@
         "categorie": "interview",
         "gasten": [
             "Robert-Jaap Jansen"
-        ]
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "442",
@@ -4180,7 +5915,14 @@
         "titel": "Reus met spillebeentjes",
         "tijd": "130",
         "datum": "2025-03-31",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "De Prinses op de Erwt",
+            "Efteling Wonder Hotel",
+            "Europalaan"
+        ]
     },
     {
         "id": "443",
@@ -4191,7 +5933,12 @@
         "categorie": "interview",
         "gasten": [
             "Coen Schelfhorst"
-        ]
+        ],
+        "onderwerpen": [
+            "Efteling Golfpark",
+            "Efteling Bosrijk"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "444",
@@ -4199,7 +5946,14 @@
         "titel": "De groene draad",
         "tijd": "139",
         "datum": "2025-04-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Wonder Hotel",
+            "Efteling Bosrijk",
+            "Efteling Grand Hotel",
+            "Huis van de Vijf Zintuigen",
+            "De Prinses op de Erwt"
+        ]
     },
     {
         "id": "445",
@@ -4210,7 +5964,12 @@
         "categorie": "interview",
         "gasten": [
             "Ray Eddy"
-        ]
+        ],
+        "themas": [
+            "Entertainment en shows",
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "446",
@@ -4218,7 +5977,8 @@
         "titel": "Onze favoriete scènes in de Efteling",
         "tijd": "89",
         "datum": "2025-04-28",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Onze favoriete"
     },
     {
         "id": "447",
@@ -4232,6 +5992,9 @@
         "gasten": [
             "Jorg Verbart",
             "Dimphy Arons"
+        ],
+        "onderwerpen": [
+            "Polles Keuken"
         ]
     },
     {
@@ -4242,7 +6005,14 @@
         "datum": "2025-05-08",
         "categorie": "reportage",
         "latitude": "51.652139",
-        "longitude": "5.046906"
+        "longitude": "5.046906",
+        "onderwerpen": [
+            "Stoomtrein"
+        ],
+        "themas": [
+            "Ontwerp en thematisering",
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "449",
@@ -4250,7 +6020,14 @@
         "titel": "Sprookjessprokkelaar van Temu",
         "tijd": "181",
         "datum": "2025-05-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Baron 1898",
+            "De Vliegende Hollander",
+            "Efteling Grand Hotel",
+            "De Prinses op de Erwt",
+            "Danse Macabre"
+        ]
     },
     {
         "id": "450",
@@ -4260,7 +6037,10 @@
         "datum": "2025-05-14",
         "categorie": "reportage",
         "latitude": "51.649876",
-        "longitude": "5.045477"
+        "longitude": "5.045477",
+        "onderwerpen": [
+            "De Prinses op de Erwt"
+        ]
     },
     {
         "id": "451",
@@ -4270,7 +6050,15 @@
         "datum": "2025-05-19",
         "categorie": "reportage",
         "latitude": "51.653306",
-        "longitude": "5.054457"
+        "longitude": "5.054457",
+        "onderwerpen": [
+            "Efteling Wonder Hotel",
+            "Efteling Hotel",
+            "Jokie"
+        ],
+        "themas": [
+            "Overnachten"
+        ]
     },
     {
         "id": "452",
@@ -4278,7 +6066,13 @@
         "titel": "De spookpoes in de kamer",
         "tijd": "159",
         "datum": "2025-05-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Danse Macabre",
+            "De Prinses op de Erwt",
+            "Efteling Wonder Hotel",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "453",
@@ -4290,6 +6084,9 @@
         "gasten": [
             "Thijs Kinkhorst",
             "Friso Geerlings"
+        ],
+        "themas": [
+            "Geschiedenis"
         ]
     },
     {
@@ -4298,7 +6095,12 @@
         "titel": "Uitgedroogde verschrompelde zombie",
         "tijd": "125",
         "datum": "2025-06-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Danse Macabre",
+            "Efteling Wonder Hotel"
+        ]
     },
     {
         "id": "455",
@@ -4309,7 +6111,13 @@
         "categorie": "interview",
         "gasten": [
             "Stefan van der Putten"
-        ]
+        ],
+        "onderwerpen": [
+            "Speelbos Nest",
+            "Droomvlucht",
+            "Danse Macabre"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "456",
@@ -4317,7 +6125,12 @@
         "titel": "One donkey show",
         "tijd": "138",
         "datum": "2025-06-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Efteling Grand Hotel",
+            "Sprookjesboom"
+        ]
     },
     {
         "id": "457",
@@ -4330,6 +6143,12 @@
         "longitude": "5.040829",
         "gasten": [
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "De Vliegende Hollander"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -4349,7 +6168,12 @@
         "titel": "Snuiven aan m'n pin",
         "tijd": "167",
         "datum": "2025-07-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Huis van de Vijf Zintuigen",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "460",
@@ -4361,7 +6185,11 @@
         "gasten": [
             "Roel van Tilborg",
             "Joris Teuwen"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "461",
@@ -4373,7 +6201,8 @@
         "gasten": [
             "Lars Janssen",
             "Bryan Geraards"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "462",
@@ -4384,6 +6213,9 @@
         "categorie": "interview",
         "gasten": [
             "Robert Eggenkamp"
+        ],
+        "themas": [
+            "Financiën en bedrijf"
         ]
     },
     {
@@ -4396,6 +6228,9 @@
         "gasten": [
             "Cynthia Pallandt",
             "Johanna van Langen"
+        ],
+        "themas": [
+            "Eten, drinken en winkels"
         ]
     },
     {
@@ -4404,7 +6239,14 @@
         "titel": "Plebstoiletten",
         "tijd": "175",
         "datum": "2025-08-18",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Zomer Efteling",
+            "Sprookjesbos",
+            "Baron 1898",
+            "Gemeente Loon op Zand"
+        ]
     },
     {
         "id": "465",
@@ -4414,7 +6256,13 @@
         "datum": "2025-08-25",
         "categorie": "reportage",
         "latitude": "51.649726",
-        "longitude": "5.044862"
+        "longitude": "5.044862",
+        "onderwerpen": [
+            "Efteling Grand Hotel"
+        ],
+        "themas": [
+            "Overnachten"
+        ]
     },
     {
         "id": "466",
@@ -4422,7 +6270,11 @@
         "titel": "Geurkaars met waterorgelgeur",
         "tijd": "125",
         "datum": "2025-09-01",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "467",
@@ -4434,6 +6286,13 @@
         "gasten": [
             "Jaap den Bleker",
             "Eric Brekelmans"
+        ],
+        "onderwerpen": [
+            "Aquanura"
+        ],
+        "themas": [
+            "Entertainment en shows",
+            "Ontwerp en thematisering"
         ]
     },
     {
@@ -4442,7 +6301,10 @@
         "titel": "Het Warme Winter Strand",
         "tijd": "97",
         "datum": "2025-09-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "469",
@@ -4453,6 +6315,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Tara Blommaart"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
         ]
     },
     {
@@ -4461,7 +6326,13 @@
         "titel": "Klaterwaterfans",
         "tijd": "130",
         "datum": "2025-09-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen",
+            "Villa Pardoes WinterRun",
+            "Joris en de Draak",
+            "Pardoes"
+        ]
     },
     {
         "id": "471",
@@ -4471,7 +6342,13 @@
         "datum": "2025-10-03",
         "categorie": "reportage",
         "latitude": "51.648216",
-        "longitude": "5.050568"
+        "longitude": "5.050568",
+        "onderwerpen": [
+            "Baron 1898"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ]
     },
     {
         "id": "472",
@@ -4479,7 +6356,8 @@
         "titel": "De Glazen Bol 2025",
         "tijd": "73",
         "datum": "2025-10-06",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "473",
@@ -4495,7 +6373,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "98",
         "datum": "2025-10-20",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "475",
@@ -4516,7 +6395,12 @@
         "titel": "Guirlandedistributiecentrum",
         "tijd": "138",
         "datum": "2025-10-27",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Villa Volta",
+            "Europalaan",
+            "Jokie"
+        ]
     },
     {
         "id": "477",
@@ -4530,7 +6414,14 @@
         "gasten": [
             "Wessel Wit",
             "Steven van Gils"
-        ]
+        ],
+        "onderwerpen": [
+            "Anton Pieck"
+        ],
+        "themas": [
+            "Fans, media en verzamelen"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "478",
@@ -4538,7 +6429,14 @@
         "titel": "Daar lekt het wel op",
         "tijd": "122",
         "datum": "2025-11-10",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Anton Pieck",
+            "Winter Efteling",
+            "Fabula",
+            "Danse Macabre",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "479",
@@ -4552,7 +6450,16 @@
         "gasten": [
             "Sander de Bruijn",
             "Ronald Donkers"
-        ]
+        ],
+        "onderwerpen": [
+            "Efteling Grand Hotel",
+            "Anton Pieck"
+        ],
+        "themas": [
+            "Ontwerp en thematisering",
+            "Overnachten"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "480",
@@ -4560,7 +6467,13 @@
         "titel": "Als ik veel bouillon op heb",
         "tijd": "148",
         "datum": "2025-11-24",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Huis van de Vijf Zintuigen",
+            "Baron 1898",
+            "Efteling Wonder Hotel"
+        ]
     },
     {
         "id": "481",
@@ -4570,7 +6483,14 @@
         "datum": "2025-12-01",
         "categorie": "reportage",
         "latitude": "51.651580",
-        "longitude": "5.050952"
+        "longitude": "5.050952",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Huis van de Vijf Zintuigen"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
+        ]
     },
     {
         "id": "482",
@@ -4578,7 +6498,14 @@
         "titel": "Onderuit schoefelen",
         "tijd": "182",
         "datum": "2025-12-08",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Chinese Nachtegaal",
+            "Sprookjesbibliotheek",
+            "Huis van de Vijf Zintuigen",
+            "Winter Efteling",
+            "Efteling Wonder Hotel"
+        ]
     },
     {
         "id": "483",
@@ -4589,7 +6516,8 @@
         "categorie": "interview",
         "gasten": [
             "Leroy Koevoets"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "484",
@@ -4597,7 +6525,14 @@
         "titel": "De Efteling komt naar je toe deze winter",
         "tijd": "124",
         "datum": "2025-12-22",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Villa Pardoes WinterRun",
+            "Joris en de Draak",
+            "De Chinese Nachtegaal",
+            "Danse Macabre",
+            "Winter Efteling"
+        ]
     },
     {
         "id": "485",
@@ -4616,6 +6551,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Bas Reuwer"
+        ],
+        "themas": [
+            "Bezoekerstips"
         ]
     },
     {
@@ -4626,7 +6564,13 @@
         "datum": "2026-01-06",
         "categorie": "reportage",
         "latitude": "51.652861",
-        "longitude": "5.046311"
+        "longitude": "5.046311",
+        "onderwerpen": [
+            "Raveleijn"
+        ],
+        "themas": [
+            "Entertainment en shows"
+        ]
     },
     {
         "id": "488",
@@ -4634,7 +6578,12 @@
         "titel": "Gevleugelde spreuk",
         "tijd": "154",
         "datum": "2026-01-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Efteling Wonder Hotel",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "489",
@@ -4645,7 +6594,8 @@
         "categorie": "interview",
         "gasten": [
             "Sven Olree"
-        ]
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "490",
@@ -4653,7 +6603,14 @@
         "titel": "Mini-Titanics",
         "tijd": "127",
         "datum": "2026-01-26",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Sprookjesbibliotheek",
+            "De Chinese Nachtegaal",
+            "Het Meisje met de Zwavelstokjes",
+            "LEM-terrein",
+            "Raveleijn"
+        ]
     },
     {
         "id": "491",
@@ -4664,6 +6621,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Roos Houtman"
+        ],
+        "themas": [
+            "Toegankelijkheid"
         ]
     },
     {
@@ -4672,7 +6632,10 @@
         "titel": "Bob-arrangement",
         "tijd": "143",
         "datum": "2026-02-09",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling"
+        ]
     },
     {
         "id": "493",
@@ -4684,6 +6647,9 @@
         "gasten": [
             "Manuël Schiesser",
             "Erwin Kompanje"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -4696,6 +6662,9 @@
         "gasten": [
             "Ellen Jongbloed",
             "Mark van Haasteren"
+        ],
+        "themas": [
+            "Entertainment en shows"
         ]
     },
     {
@@ -4704,7 +6673,12 @@
         "titel": "Een bus van rechts en een bus van links",
         "tijd": "150",
         "datum": "2026-03-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Sprookjesbos",
+            "Anton Pieck"
+        ]
     },
     {
         "id": "496",
@@ -4716,6 +6690,9 @@
         "gasten": [
             "Pierre van der Wijst",
             "Peter van der Schans"
+        ],
+        "themas": [
+            "Andere parken"
         ]
     },
     {
@@ -4726,7 +6703,10 @@
         "datum": "2026-03-16",
         "categorie": "reportage",
         "latitude": "51.651601",
-        "longitude": "5.047435"
+        "longitude": "5.047435",
+        "onderwerpen": [
+            "De Chinese Nachtegaal"
+        ]
     },
     {
         "id": "498",
@@ -4734,7 +6714,12 @@
         "titel": "Sedumdakcompensatie",
         "tijd": "141",
         "datum": "2026-03-23",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "De Chinese Nachtegaal",
+            "Raveleijn",
+            "Gondoletta"
+        ]
     },
     {
         "id": "499",
@@ -4752,7 +6737,12 @@
         "titel": "Werken in de Efteling",
         "tijd": "69",
         "datum": "2026-04-06",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "onderwerpen": [
+            "Huis van de Vijf Zintuigen",
+            "Anton Pieckplein",
+            "Lavenlaar"
+        ]
     },
     {
         "id": "501",
@@ -4760,7 +6750,12 @@
         "titel": "Suite Surprise",
         "tijd": "179",
         "datum": "2026-04-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "LEM-terrein",
+            "Raveleijn",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "502",
@@ -4772,6 +6767,9 @@
         "gasten": [
             "Richard de Witte",
             "Stefan Voogt"
+        ],
+        "themas": [
+            "Toegankelijkheid"
         ]
     },
     {
@@ -4785,6 +6783,12 @@
         "longitude": "5.040829",
         "gasten": [
             "René Merkelbach"
+        ],
+        "onderwerpen": [
+            "Raveleijn"
+        ],
+        "themas": [
+            "Muziek"
         ]
     },
     {
@@ -4796,6 +6800,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Calogero Dell’Aira"
+        ],
+        "onderwerpen": [
+            "Spookslot"
         ]
     },
     {
@@ -4804,7 +6811,13 @@
         "titel": "Een verhaal van kaal staal",
         "tijd": "191",
         "datum": "2026-05-11",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "LEM-terrein",
+            "Sprookjesbos",
+            "Raveleijn",
+            "Baron 1898"
+        ]
     },
     {
         "id": "506",
@@ -4815,7 +6828,8 @@
         "categorie": "interview",
         "gasten": [
             "Hylke Steggerda"
-        ]
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "507",
@@ -4823,7 +6837,12 @@
         "titel": "Niks zo permanent als een schapenhekje",
         "tijd": "132",
         "datum": "2026-05-25",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Sprookjesbos",
+            "LEM-terrein"
+        ]
     },
     {
         "id": "508",
@@ -4835,6 +6854,9 @@
         "gasten": [
             "Michael van Dort",
             "Roy van Gils"
+        ],
+        "themas": [
+            "Eten, drinken en winkels"
         ]
     },
     {
@@ -4846,7 +6868,11 @@
         "categorie": "interview",
         "gasten": [
             "Carissa Baker"
-        ]
+        ],
+        "themas": [
+            "Andere parken"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "510",
@@ -4854,7 +6880,11 @@
         "titel": "Almar z'n stash",
         "tijd": "202",
         "datum": "2026-06-15",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Sprookjesbos",
+            "Baron 1898"
+        ]
     },
     {
         "id": "511",
@@ -4864,7 +6894,13 @@
         "datum": "2026-06-22",
         "categorie": "reportage",
         "latitude": "51.647624",
-        "longitude": "5.050374"
+        "longitude": "5.050374",
+        "onderwerpen": [
+            "Baron 1898"
+        ],
+        "themas": [
+            "Ontwerp en thematisering"
+        ]
     },
     {
         "id": "512",
@@ -4872,7 +6908,12 @@
         "titel": "PAK",
         "tijd": "140",
         "datum": "2026-06-29",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "LEM-terrein",
+            "Raveleijn",
+            "Draak Lichtgeraakt"
+        ]
     },
     {
         "id": "513",
@@ -4883,7 +6924,11 @@
         "categorie": "interview",
         "gasten": [
             "Niels Wittkampf"
-        ]
+        ],
+        "themas": [
+            "Entertainment en shows"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "514",
@@ -4891,7 +6936,14 @@
         "titel": "Ilumina Transferia",
         "tijd": "179",
         "datum": "2026-07-13",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Missie Luminar",
+            "Zomer Efteling",
+            "Fata Morgana",
+            "Draak Lichtgeraakt",
+            "Pagode"
+        ]
     },
     {
         "id": "515",
@@ -4903,7 +6955,11 @@
         "gasten": [
             "Roel van Tilborg",
             "Joris Teuwen"
-        ]
+        ],
+        "themas": [
+            "Financiën en bedrijf"
+        ],
+        "reeks": "De financiën van de Efteling"
     },
     {
         "id": "516",
@@ -4922,7 +6978,8 @@
         "titel": "Reacties van luisteraars",
         "tijd": "73",
         "datum": "2026-08-03",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "Reacties van luisteraars"
     },
     {
         "id": "518",
@@ -4933,7 +6990,11 @@
         "categorie": "interview",
         "gasten": [
             "William van Beek"
-        ]
+        ],
+        "onderwerpen": [
+            "Sprookjesbos"
+        ],
+        "reeks": "Mijmeren met"
     },
     {
         "id": "519",
@@ -4949,7 +7010,14 @@
         "titel": "Zakske zooi",
         "tijd": "190",
         "datum": "2026-08-24",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Zomer Efteling",
+            "Raveleijn",
+            "Sprookjesbos",
+            "Missie Luminar",
+            "Efteling Grand Hotel"
+        ]
     },
     {
         "id": "521",
@@ -4961,6 +7029,13 @@
         "gasten": [
             "Philip Corsius",
             "Christel Goorden"
+        ],
+        "onderwerpen": [
+            "Raveleijn"
+        ],
+        "themas": [
+            "Entertainment en shows",
+            "Verhalen en sprookjes"
         ]
     },
     {
@@ -4973,6 +7048,9 @@
         "gasten": [
             "An de Cleyn",
             "Nicky Tabak"
+        ],
+        "themas": [
+            "Toegankelijkheid"
         ]
     },
     {
@@ -4981,7 +7059,12 @@
         "titel": "Signature puke ride",
         "tijd": "154",
         "datum": "2026-09-14",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Raveleijn",
+            "Missie Luminar",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "524",
@@ -4992,6 +7075,9 @@
         "categorie": "achtergrond",
         "gasten": [
             "Casper Boot"
+        ],
+        "themas": [
+            "Natuur en duurzaamheid"
         ]
     },
     {
@@ -5000,7 +7086,13 @@
         "titel": "Het schuurtje van de keizer",
         "tijd": "112",
         "datum": "2026-09-28",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Villa Pardoes WinterRun",
+            "Raveleijn",
+            "Missie Luminar",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "526",
@@ -5008,7 +7100,8 @@
         "titel": "Glazen Bol 2026",
         "tijd": "83",
         "datum": "2026-10-05",
-        "categorie": "achtergrond"
+        "categorie": "achtergrond",
+        "reeks": "De Glazen Bol"
     },
     {
         "id": "527",
@@ -5016,7 +7109,13 @@
         "titel": "Job schiet eens op!",
         "tijd": "134",
         "datum": "2026-10-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Raveleijn",
+            "LEM-terrein",
+            "Sprookjesbos"
+        ]
     },
     {
         "id": "528",
@@ -5038,6 +7137,9 @@
             "Danny van der Weel",
             "Luc van Laar",
             "Jurnan Schilder"
+        ],
+        "themas": [
+            "Entertainment en shows"
         ]
     },
     {
@@ -5050,6 +7152,9 @@
         "gasten": [
             "Emile Castelain",
             "Ronald Donkers"
+        ],
+        "onderwerpen": [
+            "Fata Morgana"
         ]
     },
     {
@@ -5058,7 +7163,13 @@
         "titel": "Zo glad als een spiegel",
         "tijd": "166",
         "datum": "2026-11-02",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Fata Morgana",
+            "Raveleijn",
+            "Missie Luminar",
+            "Sprookjesbibliotheek"
+        ]
     },
     {
         "id": "531",
@@ -5068,7 +7179,10 @@
         "datum": "2026-11-04",
         "categorie": "reportage",
         "latitude": "51.580747",
-        "longitude": "4.837265"
+        "longitude": "4.837265",
+        "onderwerpen": [
+            "Anton Pieck"
+        ]
     },
     {
         "id": "532",
@@ -5079,7 +7193,11 @@
         "categorie": "interview",
         "gasten": [
             "Patrick van de Sanden"
-        ]
+        ],
+        "themas": [
+            "Techniek en onderhoud"
+        ],
+        "reeks": "In gesprek met"
     },
     {
         "id": "533",
@@ -5087,7 +7205,14 @@
         "titel": "Flink op dreef",
         "tijd": "121",
         "datum": "2026-11-16",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Raveleijn",
+            "Sprookjesbibliotheek",
+            "Missie Luminar",
+            "Droomvlucht"
+        ]
     },
     {
         "id": "534",
@@ -5101,6 +7226,12 @@
         "gasten": [
             "Mark Elings",
             "Koen Hellings"
+        ],
+        "onderwerpen": [
+            "De Vliegende Fakir"
+        ],
+        "themas": [
+            "Techniek en onderhoud"
         ]
     },
     {
@@ -5112,6 +7243,10 @@
         "categorie": "achtergrond",
         "gasten": [
             "Laura Spruyt"
+        ],
+        "themas": [
+            "Geschiedenis",
+            "Andere parken"
         ]
     },
     {
@@ -5120,6 +7255,13 @@
         "titel": "Sprookjesboom met een gehoorapparaat",
         "tijd": "130",
         "datum": "2026-11-30",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Winter Efteling",
+            "Huis van de Vijf Zintuigen",
+            "Raveleijn",
+            "Missie Luminar",
+            "Sprookjesbos"
+        ]
     }
 ]

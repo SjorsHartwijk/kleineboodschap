@@ -1,537 +1,537 @@
-id,taal,titel,tijd,datum,categorie,latitude,longitude,gasten
+id,taal,titel,tijd,datum,categorie,latitude,longitude,gasten,onderwerpen,themas,reeks
 1,nl,Strookrijk,77,2017-12-30,achtergrond,51.649621,5.055513
-2,nl,Nieuwe rotsdeur in steengoede darkride,31,2018-01-02,nieuws
-3,nl,Interview met Efteling-icoon Mari van Heumen,81,2018-01-08,interview,,,Mari van Heumen
-4,nl,Dat souvenir interesseert me geen moer,65,2018-01-15,nieuws
-5,nl,Een storm in een glas Hertog Jan,55,2018-01-22,nieuws
-6,nl,Onze 10 favoriete plekken in het Efteling park,56,2018-01-29,achtergrond
-7,nl,Tips voor een dagje Efteling met kleine kinderen,73,2018-02-05,achtergrond
+2,nl,Nieuwe rotsdeur in steengoede darkride,31,2018-01-02,nieuws,,,,Bob; Symbolica
+3,nl,Interview met Efteling-icoon Mari van Heumen,81,2018-01-08,interview,,,Mari van Heumen,Kabouterdorp; Spookslot; Fata Morgana
+4,nl,Dat souvenir interesseert me geen moer,65,2018-01-15,nieuws,,,,Efteling Loonsche Land; Python
+5,nl,Een storm in een glas Hertog Jan,55,2018-01-22,nieuws,,,,De Vliegende Fakir; Python
+6,nl,Onze 10 favoriete plekken in het Efteling park,56,2018-01-29,achtergrond,,,,,,Onze favoriete
+7,nl,Tips voor een dagje Efteling met kleine kinderen,73,2018-02-05,achtergrond,,,,,Bezoekerstips,Tips voor
 8,nl,Ons Fons,94,2018-02-12,nieuws
 9,nl,Fotograferen in de Efteling met Kris van de Sande,56,2018-02-19,interview,,,Kris van de Sande
-10,nl,Koffiedik kijken,63,2018-02-26,nieuws
-11,nl,Symbolica 8 maanden na opening,63,2018-03-05,achtergrond,51.650076,5.050237
-12,nl,Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 1),74,2018-03-12,achtergrond
-13,nl,Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 2),47,2018-03-19,achtergrond
+10,nl,Koffiedik kijken,63,2018-02-26,nieuws,,,,Python
+11,nl,Symbolica 8 maanden na opening,63,2018-03-05,achtergrond,51.650076,5.050237,,Symbolica; Pardoes
+12,nl,Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 1),74,2018-03-12,achtergrond,,,,,Plannen en toekomst
+13,nl,Ontwerpbestemmingsplan Wereld van de Efteling 2030 (deel 2),47,2018-03-19,achtergrond,,,,,Plannen en toekomst
 14,nl,Het Vrolijkste nieuws in decennia,63,2018-03-26,nieuws
-15,nl,Heropening python,59,2018-03-31,reportage,51.646817,5.053528
+15,nl,Heropening python,59,2018-03-31,reportage,51.646817,5.053528,,Python
 16,nl,Er mist daar iets,70,2018-04-02,nieuws
-17,nl,Een kapbeitel overstemmen,75,2018-04-09,nieuws
-18,nl,Dromen over 2030,61,2018-04-16,achtergrond
-19,nl,Advocaat Wolf,62,2018-04-23,nieuws
-20,nl,Roversnest,60,2018-04-30,nieuws
-21,nl,'t Verdiende Loon,15,2018-05-02,achtergrond,51.645490,5.047561
+17,nl,Een kapbeitel overstemmen,75,2018-04-09,nieuws,,,,Bob
+18,nl,Dromen over 2030,61,2018-04-16,achtergrond,,,,,Plannen en toekomst
+19,nl,Advocaat Wolf,62,2018-04-23,nieuws,,,,Symbolica; Droomvlucht; Bob; PandaDroom
+20,nl,Roversnest,60,2018-04-30,nieuws,,,,Dwarrelplein; Kaatsheuvel
+21,nl,'t Verdiende Loon,15,2018-05-02,achtergrond,51.645490,5.047561,,Efteling Loonsche Land
 22,nl,Liefde voor de Efteling,60,2018-05-07,achtergrond
-23,nl,Reacties van luisteraars,36,2018-05-10,nieuws
+23,nl,Reacties van luisteraars,36,2018-05-10,nieuws,,,,,,Reacties van luisteraars
 24,nl,De Bezorgde Vegaburgers,98,2018-05-14,nieuws
-25,nl,Tips voor een regenachtige dag in de Efteling,42,2018-05-21,achtergrond
+25,nl,Tips voor een regenachtige dag in de Efteling,42,2018-05-21,achtergrond,,,,,Bezoekerstips,Tips voor
 26,nl,Fotografievragen voor Kris van de Sande,54,2018-05-28,interview,,,Kris van de Sande
-27,nl,Onze favoriete Eftelingmuziek,96,2018-06-04,achtergrond
-28,nl,Storytelling met Philip Corsius,53,2018-06-11,achtergrond,,,Philip Corsius
-29,nl,Genoveva? Witte gij da?,121,2018-06-18,nieuws
-30,nl,Dode beelden stinken zo,73,2018-06-25,nieuws
-31,nl,Onderhoud in de Efteling,62,2018-07-02,achtergrond
-32,nl,Een roze hazmat suit,67,2018-07-09,nieuws
-33,nl,Onze wensen voor de Efteling,67,2018-07-16,achtergrond
-34,nl,GuestHouse Hotel,71,2018-07-19,reportage,51.656997,5.040410
-35,nl,Die is het achtbaanspoor bijster,82,2018-07-23,nieuws
-36,nl,Opening van de Vrolijke Noot,47,2018-07-26,reportage,51.649490,5.044586
-37,nl,Tips voor een warme dag in de Efteling,55,2018-07-30,achtergrond
-38,nl,Die mot je nie,69,2018-08-06,nieuws
-39,nl,Komt het nieuwe Reizenrijk er zo uit te zien...?,47,2018-08-07,achtergrond
-40,nl,Eten en drinken in de Efteling,86,2018-08-13,achtergrond
+27,nl,Onze favoriete Eftelingmuziek,96,2018-06-04,achtergrond,,,,,Muziek,Onze favoriete
+28,nl,Storytelling met Philip Corsius,53,2018-06-11,achtergrond,,,Philip Corsius,,Verhalen en sprookjes
+29,nl,Genoveva? Witte gij da?,121,2018-06-18,nieuws,,,,Piraña
+30,nl,Dode beelden stinken zo,73,2018-06-25,nieuws,,,,Negen Pleinen Festijn; Europalaan
+31,nl,Onderhoud in de Efteling,62,2018-07-02,achtergrond,,,,,Techniek en onderhoud
+32,nl,Een roze hazmat suit,67,2018-07-09,nieuws,,,,Negen Pleinen Festijn; Symbolica; Bob
+33,nl,Onze wensen voor de Efteling,67,2018-07-16,achtergrond,,,,Café-Restaurant
+34,nl,GuestHouse Hotel,71,2018-07-19,reportage,51.656997,5.040410,,Kaatsheuvel,Overnachten
+35,nl,Die is het achtbaanspoor bijster,82,2018-07-23,nieuws,,,,Negen Pleinen Festijn; Stoomtrein
+36,nl,Opening van de Vrolijke Noot,47,2018-07-26,reportage,51.649490,5.044586,,Dwarrelplein
+37,nl,Tips voor een warme dag in de Efteling,55,2018-07-30,achtergrond,,,,,Bezoekerstips,Tips voor
+38,nl,Die mot je nie,69,2018-08-06,nieuws,,,,Negen Pleinen Festijn
+39,nl,Komt het nieuwe Reizenrijk er zo uit te zien...?,47,2018-08-07,achtergrond,,,,Efteling Bosrijk,Plannen en toekomst
+40,nl,Eten en drinken in de Efteling,86,2018-08-13,achtergrond,,,,,"Eten, drinken en winkels"
 41,nl,Avondboodschap,63,2018-08-16,reportage,51.651345,5.049205
-42,nl,Allez Tom Tom,86,2018-08-20,nieuws
-43,nl,Reacties van luisteraars,41,2018-08-22,achtergrond
+42,nl,Allez Tom Tom,86,2018-08-20,nieuws,,,,Symbolica
+43,nl,Reacties van luisteraars,41,2018-08-22,achtergrond,,,,,,Reacties van luisteraars
 44,nl,Gerestaureerde Jezus-afbeelding in een kerk,85,2018-08-27,nieuws
-45,nl,Ons favoriete entertainment in de Efteling,76,2018-09-03,achtergrond
-46,nl,Seizoenen in de Efteling,75,2018-09-10,achtergrond
-47,nl,Het bestemmingsplandemonium,155,2018-09-17,nieuws
-48,nl,Première CARO,57,2018-09-19,reportage,51.648425,5.043599
-49,nl,Onze favoriete parken buiten de Efteling,81,2018-09-24,achtergrond
-50,nl,Een flesje kinderchampagne,86,2018-10-01,nieuws
-51,nl,Fata Morgana tijdens onderhoud,30,2018-10-04,reportage,51.647095,5.045066
-52,nl,Storytelling hoofdstuk 2 met Philip Corsius,60,2018-10-08,achtergrond,,,Philip Corsius
-53,nl,Ik wil niet dat m’n bossen een lunapark worden,101,2018-10-15,nieuws
-54,nl,Reacties van luisteraars,66,2018-10-22,achtergrond
-55,nl,Gegarandeerd bingo,60,2018-10-29,nieuws
+45,nl,Ons favoriete entertainment in de Efteling,76,2018-09-03,achtergrond,,,,,Entertainment en shows
+46,nl,Seizoenen in de Efteling,75,2018-09-10,achtergrond,,,,Winter Efteling
+47,nl,Het bestemmingsplandemonium,155,2018-09-17,nieuws,,,,Fata Morgana; Kabouterdorp
+48,nl,Première CARO,57,2018-09-19,reportage,51.648425,5.043599,,,Entertainment en shows
+49,nl,Onze favoriete parken buiten de Efteling,81,2018-09-24,achtergrond,,,,,,Onze favoriete
+50,nl,Een flesje kinderchampagne,86,2018-10-01,nieuws,,,,De Zes Zwanen
+51,nl,Fata Morgana tijdens onderhoud,30,2018-10-04,reportage,51.647095,5.045066,,Fata Morgana,Techniek en onderhoud
+52,nl,Storytelling hoofdstuk 2 met Philip Corsius,60,2018-10-08,achtergrond,,,Philip Corsius,,Verhalen en sprookjes
+53,nl,Ik wil niet dat m’n bossen een lunapark worden,101,2018-10-15,nieuws,,,,Bob; Max & Moritz; Fata Morgana; Vogel Rok; De Zes Zwanen
+54,nl,Reacties van luisteraars,66,2018-10-22,achtergrond,,,,,,Reacties van luisteraars
+55,nl,Gegarandeerd bingo,60,2018-10-29,nieuws,,,,Kabouterdorp; Winter Efteling; Huis van de Vijf Zintuigen
 56,nl,Achtbanen top 6,81,2018-11-05,achtergrond,,,Pieter Leebooij
-57,nl,Die van Pardoes is groter,80,2018-11-12,nieuws
-58,nl,De toekomst van het Sprookjesbos,63,2018-11-19,achtergrond
-59,nl,Die benen hebben onderhoud nodig,108,2018-11-26,nieuws
-60,nl,"Wessel Wit over Looopings, Efteling en (fan)media",83,2018-12-03,interview,,,Wessel Wit
-61,nl,Animaltronics,106,2018-12-10,nieuws
-62,nl,Mario Dieltjes over het groen in de Efteling,59,2018-12-17,interview,,,Mario Dieltjes
-63,nl,Eftemal Kingdom,99,2018-12-24,nieuws
-64,nl,Tips voor een winters dagje Efteling,50,2018-12-31,achtergrond
-65,nl,Kabouterziektes,69,2019-01-07,nieuws
-66,nl,Reacties van luisteraars,42,2019-01-10,achtergrond
-67,nl,Marwin van de Hoeve over De Vijf Zintuigen,86,2019-01-14,interview,,,Marwin van de Hoeve
-68,nl,Sprookjesboom is door een Heras hekwerk heen gerend,93,2019-01-21,nieuws,,,Danny van der Weel
+57,nl,Die van Pardoes is groter,80,2018-11-12,nieuws,,,,Europalaan; Python; Winter Efteling
+58,nl,De toekomst van het Sprookjesbos,63,2018-11-19,achtergrond,,,,Sprookjesbos; Kaatsheuvel,Verhalen en sprookjes; Plannen en toekomst
+59,nl,Die benen hebben onderhoud nodig,108,2018-11-26,nieuws,,,,Winter Efteling; De Zes Zwanen; Vogel Rok; Europalaan
+60,nl,"Wessel Wit over Looopings, Efteling en (fan)media",83,2018-12-03,interview,,,Wessel Wit,,"Fans, media en verzamelen"
+61,nl,Animaltronics,106,2018-12-10,nieuws,,,,Kabouterdorp; Europalaan; Max & Moritz; De Zes Zwanen; Winter Efteling
+62,nl,Mario Dieltjes over het groen in de Efteling,59,2018-12-17,interview,,,Mario Dieltjes,Winter Efteling,Natuur en duurzaamheid
+63,nl,Eftemal Kingdom,99,2018-12-24,nieuws,,,,Huis van de Vijf Zintuigen; Efteling Hotel; Anton Pieck; Piraña
+64,nl,Tips voor een winters dagje Efteling,50,2018-12-31,achtergrond,,,,,Bezoekerstips,Tips voor
+65,nl,Kabouterziektes,69,2019-01-07,nieuws,,,,Winter Efteling; Vrouw Holle
+66,nl,Reacties van luisteraars,42,2019-01-10,achtergrond,,,,,,Reacties van luisteraars
+67,nl,Marwin van de Hoeve over De Vijf Zintuigen,86,2019-01-14,interview,,,Marwin van de Hoeve,Huis van de Vijf Zintuigen; Ton van de Ven
+68,nl,Sprookjesboom is door een Heras hekwerk heen gerend,93,2019-01-21,nieuws,,,Danny van der Weel,Huis van de Vijf Zintuigen
 69,nl,Evenementideeën voor de Efteling,57,2019-01-28,achtergrond
-70,nl,Carnaval Restyle,55,2019-01-29,nieuws
-71,nl,Fantasievliegers,73,2019-02-04,nieuws
-72,nl,Een Efteling-plattegrond uit 1991,73,2019-02-11,achtergrond
-73,nl,Sprookjesboombroccoli,99,2019-02-14,nieuws,,,Domien Verschuuren
-74,nl,Studiotour bij René Merkelbach,57,2019-02-18,achtergrond,51.654690,5.040829,René Merkelbach
-75,nl,Grote Pardoes-sloffen,102,2019-02-25,nieuws
-76,nl,De Vijf Zintuigen Efteling Pubquiz 2019,38,2019-02-27,reportage
+70,nl,Carnaval Restyle,55,2019-01-29,nieuws,,,,Carnaval Festival
+71,nl,Fantasievliegers,73,2019-02-04,nieuws,,,,Carnaval Festival; Kaatsheuvel; Gemeente Loon op Zand
+72,nl,Een Efteling-plattegrond uit 1991,73,2019-02-11,achtergrond,,,,Efteling Hotel
+73,nl,Sprookjesboombroccoli,99,2019-02-14,nieuws,,,Domien Verschuuren,Baron 1898
+74,nl,Studiotour bij René Merkelbach,57,2019-02-18,achtergrond,51.654690,5.040829,René Merkelbach,Kaatsheuvel; De Vliegende Hollander; Joris en de Draak
+75,nl,Grote Pardoes-sloffen,102,2019-02-25,nieuws,,,,Kaatsheuvel; De Zes Zwanen; De Vliegende Hollander
+76,nl,De Vijf Zintuigen Efteling Pubquiz 2019,38,2019-02-27,reportage,,,,Huis van de Vijf Zintuigen
 77,nl,Uitspraak Raad van State voorlopige voorziening,21,2019-03-01,nieuws
-78,nl,Wat kunnen de Efteling en andere parken van elkaar leren,84,2019-03-04,achtergrond,,,Danny van der Weel
-79,nl,Reacties van luisteraars,26,2019-03-07,achtergrond
-80,nl,Ik wil wel met jou in De Zweef,86,2019-03-11,nieuws
-81,nl,Onze top-7 sprookjes in het Sprookjesbos,59,2019-03-18,achtergrond
-82,nl,Een Doorn in het oog,105,2019-03-25,nieuws
-83,nl,Een ode aan Pandadroom en de schilderijen in het Carrouselpaleis,63,2019-04-01,achtergrond,51.651171,5.049103
-84,nl,Baron 1898,70,2019-04-08,achtergrond,51.648195,5.050852
-85,nl,Het wordt wel warm onder dat dekje,103,2019-04-15,nieuws
+78,nl,Wat kunnen de Efteling en andere parken van elkaar leren,84,2019-03-04,achtergrond,,,Danny van der Weel,,Andere parken
+79,nl,Reacties van luisteraars,26,2019-03-07,achtergrond,,,,Efteling Loonsche Land,Plannen en toekomst,Reacties van luisteraars
+80,nl,Ik wil wel met jou in De Zweef,86,2019-03-11,nieuws,,,,Kinderspoor; Efteling Bosrijk; De Zes Zwanen; Carnaval Festival; De Vliegende Hollander
+81,nl,Onze top-7 sprookjes in het Sprookjesbos,59,2019-03-18,achtergrond,,,,Sprookjesbos,Verhalen en sprookjes
+82,nl,Een Doorn in het oog,105,2019-03-25,nieuws,,,,Dwarrelplein; Fabula; PandaDroom; De Zes Zwanen; Efteling Bosrijk
+83,nl,Een ode aan Pandadroom en de schilderijen in het Carrouselpaleis,63,2019-04-01,achtergrond,51.651171,5.049103,,PandaDroom; Stoomcarrousel
+84,nl,Baron 1898,70,2019-04-08,achtergrond,51.648195,5.050852,,Baron 1898
+85,nl,Het wordt wel warm onder dat dekje,103,2019-04-15,nieuws,,,,De Zes Zwanen; Efteling Bosrijk; Carnaval Festival; De Oude Tufferbaan; Raveleijn
 86,nl,Een rondleiding over Parck Kaatsheuvel,17,2019-04-17,achtergrond,51.657755,5.067178
-87,nl,Efteling bordspellen,102,2019-04-22,achtergrond,,,Marwin van de Hoeve
-88,nl,De Efteling voor 1952 - Deel 1,103,2019-04-29,achtergrond
-89,nl,Die uitwerpselen zijn niet op schaal,116,2019-05-06,nieuws
-90,nl,De Efteling voor 1952 - Deel 2,85,2019-05-13,achtergrond
-91,nl,Goeie pijpenbuigers,100,2019-05-20,nieuws
-92,nl,Carnaval Festival heropening,43,2019-05-23,achtergrond,51.652337,5.052309,Wessel Wit
-93,nl,Reacties van luisteraars,58,2019-05-27,achtergrond
-94,nl,Ruud Bos documentaire making-of,66,2019-05-31,interview,,,Marwin van de Hoeve; Sander Roeling
-95,nl,Niet Efteling-Monkey Town,115,2019-06-03,nieuws
-96,nl,Tips voor een drukke dag in de Efteling,86,2019-06-10,achtergrond
-97,nl,Team Fata vs. Team Joris,102,2019-06-17,nieuws
-98,nl,Onze favoriete details in de Efteling,56,2019-06-24,achtergrond
-99,nl,Alsof ze curling aan het spelen waren,116,2019-07-01,nieuws
-100,nl,Kleine Boodschap 100,117,2019-07-08,interview,51.643455,5.041078,Robert-Jaap Jansen; René Merkelbach
-101,nl,Nieuwe wisseltentoonstelling in het Efteling Museum,22,2019-07-10,reportage,51.652104,5.049709
-102,nl,Wolf tegen Lam,98,2019-07-15,nieuws
-103,nl,Reacties van luisteraars,42,2019-07-18,achtergrond
+87,nl,Efteling bordspellen,102,2019-04-22,achtergrond,,,Marwin van de Hoeve,,"Fans, media en verzamelen"
+88,nl,De Efteling voor 1952 - Deel 1,103,2019-04-29,achtergrond,,,,Sprookjesbos,Geschiedenis
+89,nl,Die uitwerpselen zijn niet op schaal,116,2019-05-06,nieuws,,,,De Oude Tufferbaan; De Zes Zwanen; Efteling Bosrijk; Anton Pieck
+90,nl,De Efteling voor 1952 - Deel 2,85,2019-05-13,achtergrond,,,,,Geschiedenis
+91,nl,Goeie pijpenbuigers,100,2019-05-20,nieuws,,,,Fabula; PandaDroom; Vrouw Holle; Carnaval Festival; Huis van de Vijf Zintuigen
+92,nl,Carnaval Festival heropening,43,2019-05-23,achtergrond,51.652337,5.052309,Wessel Wit,Carnaval Festival
+93,nl,Reacties van luisteraars,58,2019-05-27,achtergrond,,,,,,Reacties van luisteraars
+94,nl,Ruud Bos documentaire making-of,66,2019-05-31,interview,,,Marwin van de Hoeve; Sander Roeling,Huis van de Vijf Zintuigen,Personeel en achter de schermen
+95,nl,Niet Efteling-Monkey Town,115,2019-06-03,nieuws,,,,Carnaval Festival; Efteling Golfpark; De Zes Zwanen; Negen Pleinen Festijn; Efteling Museum
+96,nl,Tips voor een drukke dag in de Efteling,86,2019-06-10,achtergrond,,,,,Bezoekerstips,Tips voor
+97,nl,Team Fata vs. Team Joris,102,2019-06-17,nieuws,,,,Max & Moritz; De Zes Zwanen
+98,nl,Onze favoriete details in de Efteling,56,2019-06-24,achtergrond,,,,,Ontwerp en thematisering,Onze favoriete
+99,nl,Alsof ze curling aan het spelen waren,116,2019-07-01,nieuws,,,,De Zes Zwanen; Max & Moritz; Negen Pleinen Festijn; Café-Restaurant
+100,nl,Kleine Boodschap 100,117,2019-07-08,interview,51.643455,5.041078,Robert-Jaap Jansen; René Merkelbach,Efteling Bosrijk; Symbolica
+101,nl,Nieuwe wisseltentoonstelling in het Efteling Museum,22,2019-07-10,reportage,51.652104,5.049709,,Efteling Museum
+102,nl,Wolf tegen Lam,98,2019-07-15,nieuws,,,,Negen Pleinen Festijn; Efteling Museum
+103,nl,Reacties van luisteraars,42,2019-07-18,achtergrond,,,,,,Reacties van luisteraars
 104,nl,Meer fotografie in de Efteling met Kris Van de Sande,47,2019-07-22,interview,,,Kris van de Sande
-105,nl,Jullie favoriete sprookjes (en reacties),28,2019-07-25,achtergrond
+105,nl,Jullie favoriete sprookjes (en reacties),28,2019-07-25,achtergrond,,,,Sprookjesbos,Verhalen en sprookjes,Onze favoriete
 106,nl,Een rondje door de Wereld van de Efteling,142,2019-07-29,achtergrond
-107,nl,Efteling-bieren,86,2019-08-05,achtergrond,,,Boukje Koop
-108,nl,"Twinkel, twinkel, yeah, yeah, yeah!",158,2019-08-12,nieuws
-109,nl,Hele kleine puntjes,52,2019-08-19,nieuws
-110,nl,Jullie favoriete details,34,2019-08-21,achtergrond
-111,nl,De mooiste gebouwen in de Efteling,67,2019-08-26,achtergrond
-112,nl,Watergate,86,2019-09-02,nieuws
-113,nl,Afscheid van de Bob,68,2019-09-04,reportage,51.648073,5.047392
-114,nl,De magie van Verticaal gaan,74,2019-09-09,achtergrond,,,Ralf Verhoef
-115,nl,Anton Koekblik,98,2019-09-16,nieuws
-116,nl,Niet-gerealiseerde Efteling-projecten (deel 1),86,2019-09-23,achtergrond
-117,nl,De opening van De zes Zwanen,74,2019-09-30,reportage,51.650856,5.045004
-118,nl,Tussen de bielzen en de zitkuil,121,2019-10-07,nieuws
-119,nl,Animatronics in de Efteling,78,2019-10-14,achtergrond,,,Rick van Riel
-120,nl,Winterballen,96,2019-10-21,nieuws
-121,nl,Niet-gerealiseerde Efteling-projecten (deel 2),68,2019-10-28,achtergrond
-122,nl,Max + Music,114,2019-11-04,nieuws
-123,nl,Efteling en duurzaamheid met Wyke Smit,65,2019-11-11,interview,,,Wyke Smit
-124,nl,Polles Worsten Imperium,110,2019-11-18,nieuws
-125,nl,Niet-gerealiseerde Efteling-projecten (deel 3),67,2019-11-25,achtergrond
-126,nl,De Uithongerige Machinist,105,2019-12-02,nieuws
-127,nl,De opening van Fabula,124,2019-12-09,reportage,51.648688,5.046600
-128,nl,Herauten Horror,101,2019-12-16,nieuws
-129,nl,Onze favoriete karakters in de Efteling,58,2019-12-23,achtergrond
-130,nl,Reacties van luisteraars,60,2019-12-25,achtergrond
-131,nl,Een ode aan het Waterorgel,87,2019-12-30,achtergrond,51.651345,5.049205,Tristan Sekeris
-132,nl,Hotel de Bottle,45,2020-01-01,achtergrond,,,Boukje Koop
-133,nl,Aldimatronics,127,2020-01-06,nieuws
-134,nl,De magie van het verzamelen,89,2020-01-13,achtergrond,,,Carlo van Schijndel
-135,nl,Weet je wat er ook viral gaat?,77,2020-01-20,nieuws
-136,nl,Bosrijk audio-tour,59,2020-01-27,achtergrond,51.646687,5.039970
-137,nl,In gesprek met Erik van den Brand,141,2020-02-03,interview,,,Erik van den Brand
-138,nl,Teer-aan-m’n-schoen,123,2020-02-10,nieuws
-139,nl,’t Loonsche Land audio-tour,49,2020-02-17,achtergrond,51.645490,5.047561
-140,nl,Een Halve Maen weg zitten peuzelen,102,2020-02-24,nieuws
-141,nl,In gesprek met Cees Kikstra,100,2020-03-02,interview,,,Cees Kikstra
-142,nl,Hoeveelste was je nu geworden?,123,2020-03-09,nieuws
-143,nl,Max + Moritz bouwplaats-tour,56,2020-03-10,reportage,51.648073,5.047392
-144,nl,Klassieke muziek in de Efteling,69,2020-03-16,achtergrond,,,Rebecca van der Weijde
-145,nl,Coronaval Festival,101,2020-03-23,nieuws
-146,nl,Het Efteling Golfpark,72,2020-03-30,achtergrond,51.639022,5.031781,Walter Kessels; Ans van Zon
-147,nl,Jullie favoriete karakters in de Efteling,31,2020-04-01,achtergrond
-148,nl,Storm in plaswater,123,2020-04-06,nieuws
+107,nl,Efteling-bieren,86,2019-08-05,achtergrond,,,Boukje Koop,Efteling Loonsche Land
+108,nl,"Twinkel, twinkel, yeah, yeah, yeah!",158,2019-08-12,nieuws,,,,Max & Moritz; De Zes Zwanen; Negen Pleinen Festijn; Grand Circus Balancé; Bob
+109,nl,Hele kleine puntjes,52,2019-08-19,nieuws,,,,Bob; Aquanura; Raveleijn
+110,nl,Jullie favoriete details,34,2019-08-21,achtergrond,,,,,Ontwerp en thematisering,Onze favoriete
+111,nl,De mooiste gebouwen in de Efteling,67,2019-08-26,achtergrond,,,,,Ontwerp en thematisering
+112,nl,Watergate,86,2019-09-02,nieuws,,,,Efteling Golfpark; De Zes Zwanen; Negen Pleinen Festijn
+113,nl,Afscheid van de Bob,68,2019-09-04,reportage,51.648073,5.047392,,Bob,"Fans, media en verzamelen"
+114,nl,De magie van Verticaal gaan,74,2019-09-09,achtergrond,,,Ralf Verhoef,,Andere parken
+115,nl,Anton Koekblik,98,2019-09-16,nieuws,,,,Bob; De Zes Zwanen; Polles Keuken
+116,nl,Niet-gerealiseerde Efteling-projecten (deel 1),86,2019-09-23,achtergrond,,,,,Plannen en toekomst; Geschiedenis
+117,nl,De opening van De zes Zwanen,74,2019-09-30,reportage,51.650856,5.045004,,De Zes Zwanen
+118,nl,Tussen de bielzen en de zitkuil,121,2019-10-07,nieuws,,,,De Zes Zwanen; Bob; Max & Moritz; Fabula
+119,nl,Animatronics in de Efteling,78,2019-10-14,achtergrond,,,Rick van Riel,,Techniek en onderhoud
+120,nl,Winterballen,96,2019-10-21,nieuws,,,,Kaatsheuvel; De Zes Zwanen; Max & Moritz; Fabula; Polles Keuken
+121,nl,Niet-gerealiseerde Efteling-projecten (deel 2),68,2019-10-28,achtergrond,,,,Python; Pardoes,Plannen en toekomst
+122,nl,Max + Music,114,2019-11-04,nieuws,,,,Max & Moritz; Fabula; Polles Keuken; Winter Efteling; PandaDroom
+123,nl,Efteling en duurzaamheid met Wyke Smit,65,2019-11-11,interview,,,Wyke Smit,,Natuur en duurzaamheid
+124,nl,Polles Worsten Imperium,110,2019-11-18,nieuws,,,,Winter Efteling; Max & Moritz; Polles Keuken; Fabula; Symbolica
+125,nl,Niet-gerealiseerde Efteling-projecten (deel 3),67,2019-11-25,achtergrond,,,,,Plannen en toekomst
+126,nl,De Uithongerige Machinist,105,2019-12-02,nieuws,,,,Negen Pleinen Festijn; Max & Moritz; Winter Efteling; Baron 1898
+127,nl,De opening van Fabula,124,2019-12-09,reportage,51.648688,5.046600,,Fabula; PandaDroom
+128,nl,Herauten Horror,101,2019-12-16,nieuws,,,,Fabula; Max & Moritz; Symbolica; Winter Efteling; Vrouw Holle
+129,nl,Onze favoriete karakters in de Efteling,58,2019-12-23,achtergrond,,,,,Techniek en onderhoud,Onze favoriete
+130,nl,Reacties van luisteraars,60,2019-12-25,achtergrond,,,,,,Reacties van luisteraars
+131,nl,Een ode aan het Waterorgel,87,2019-12-30,achtergrond,51.651345,5.049205,Tristan Sekeris,,Muziek
+132,nl,Hotel de Bottle,45,2020-01-01,achtergrond,,,Boukje Koop,Efteling Hotel,Overnachten
+133,nl,Aldimatronics,127,2020-01-06,nieuws,,,,Max & Moritz; Symbolica; Gondoletta; Winter Efteling; Fabula
+134,nl,De magie van het verzamelen,89,2020-01-13,achtergrond,,,Carlo van Schijndel,Huis van de Vijf Zintuigen,"Fans, media en verzamelen"
+135,nl,Weet je wat er ook viral gaat?,77,2020-01-20,nieuws,,,,Winter Efteling; Max & Moritz; Huis van de Vijf Zintuigen; Sprookjesbos
+136,nl,Bosrijk audio-tour,59,2020-01-27,achtergrond,51.646687,5.039970,,Efteling Bosrijk; Efteling Loonsche Land
+137,nl,In gesprek met Erik van den Brand,141,2020-02-03,interview,,,Erik van den Brand,Droomvlucht; PandaDroom; De Vliegende Hollander,Techniek en onderhoud,In gesprek met
+138,nl,Teer-aan-m’n-schoen,123,2020-02-10,nieuws,,,,Polles Keuken; Max & Moritz
+139,nl,’t Loonsche Land audio-tour,49,2020-02-17,achtergrond,51.645490,5.047561,,Efteling Loonsche Land; Efteling Bosrijk
+140,nl,Een Halve Maen weg zitten peuzelen,102,2020-02-24,nieuws,,,,Max & Moritz
+141,nl,In gesprek met Cees Kikstra,100,2020-03-02,interview,,,Cees Kikstra,,,In gesprek met
+142,nl,Hoeveelste was je nu geworden?,123,2020-03-09,nieuws,,,,Max & Moritz; Huis van de Vijf Zintuigen; Jokie; Efteling Hotel; Kaatsheuvel
+143,nl,Max + Moritz bouwplaats-tour,56,2020-03-10,reportage,51.648073,5.047392,,Max & Moritz
+144,nl,Klassieke muziek in de Efteling,69,2020-03-16,achtergrond,,,Rebecca van der Weijde,,Muziek
+145,nl,Coronaval Festival,101,2020-03-23,nieuws,,,,Max & Moritz; Huis van de Vijf Zintuigen
+146,nl,Het Efteling Golfpark,72,2020-03-30,achtergrond,51.639022,5.031781,Walter Kessels; Ans van Zon,Efteling Golfpark
+147,nl,Jullie favoriete karakters in de Efteling,31,2020-04-01,achtergrond,,,,,,Onze favoriete
+148,nl,Storm in plaswater,123,2020-04-06,nieuws,,,,Max & Moritz
 149,nl,Pieckblauwe luchten,100,2020-04-13,achtergrond
-150,nl,Anderhalve meter ijs,130,2020-04-20,nieuws
+150,nl,Anderhalve meter ijs,130,2020-04-20,nieuws,,,,Sprookjesbos; Max & Moritz; Gemeente Loon op Zand; Anton Pieck
 151,nl,Werken bij de Efteling,82,2020-04-27,nieuws
-152,nl,Corny Island,79,2020-05-04,nieuws
-153,nl,Reacties van luisteraars,57,2020-05-11,achtergrond
-154,nl,TjoepTjoep,141,2020-05-18,nieuws
-155,nl,Efteling boeken,153,2020-05-25,achtergrond,,,Erwin Taets
-156,nl,De Grote Heropeningsshow,166,2020-06-01,nieuws
-157,nl,Ouder en wijzer?,60,2020-06-08,achtergrond
-158,nl,Verstopte bestemmingen,138,2020-06-15,nieuws
-159,nl,Max & Moritz,113,2020-06-22,reportage,51.648073,5.047392
-160,nl,De vlieg is nog aan het winnen,117,2020-06-29,nieuws
-161,nl,Reacties van luisteraars,70,2020-07-06,achtergrond
-162,nl,IJskoffie klinkt spannender dan Drenthe,105,2020-07-13,nieuws
-163,nl,Onze masterplannen voor de Efteling,108,2020-07-20,achtergrond,,,Danny van der Weel; Niels Damen
-164,nl,Volgens mij was de LSD in de aanbieding,103,2020-07-27,nieuws
-165,nl,Jullie Pieckblauwe luchten,77,2020-08-03,achtergrond
-166,nl,Wat is écht Eftelings?,81,2020-08-10,achtergrond
-167,nl,Een ode aan het Diorama,70,2020-08-17,achtergrond,51.650909,5.048781
-168,nl,De geschiedenis van de Stoomcarrousel,75,2020-08-24,achtergrond
-169,nl,De raad der Dumbasses,139,2020-08-31,nieuws
-170,nl,Afscheid van Bart de Boer,44,2020-09-03,achtergrond
-171,nl,Efteling-tatoeages met Bram Elstak,50,2020-09-07,interview,,,Bram Elstak
+152,nl,Corny Island,79,2020-05-04,nieuws,,,,Max & Moritz
+153,nl,Reacties van luisteraars,57,2020-05-11,achtergrond,,,,,,Reacties van luisteraars
+154,nl,TjoepTjoep,141,2020-05-18,nieuws,,,,Max & Moritz; Efteling Loonsche Land; Raveleijn
+155,nl,Efteling boeken,153,2020-05-25,achtergrond,,,Erwin Taets,,"Fans, media en verzamelen"
+156,nl,De Grote Heropeningsshow,166,2020-06-01,nieuws,,,,Max & Moritz; Efteling Bosrijk
+157,nl,Ouder en wijzer?,60,2020-06-08,achtergrond,,,,,Geschiedenis
+158,nl,Verstopte bestemmingen,138,2020-06-15,nieuws,,,,Max & Moritz; Monsieur Cannibale
+159,nl,Max & Moritz,113,2020-06-22,reportage,51.648073,5.047392,,Max & Moritz
+160,nl,De vlieg is nog aan het winnen,117,2020-06-29,nieuws,,,,Max & Moritz
+161,nl,Reacties van luisteraars,70,2020-07-06,achtergrond,,,,Lavenlaar; Efteling Bosrijk,,Reacties van luisteraars
+162,nl,IJskoffie klinkt spannender dan Drenthe,105,2020-07-13,nieuws,,,,Max & Moritz; Jokie; Anton Pieck; Raveleijn
+163,nl,Onze masterplannen voor de Efteling,108,2020-07-20,achtergrond,,,Danny van der Weel; Niels Damen,Efteling Golfpark,Plannen en toekomst
+164,nl,Volgens mij was de LSD in de aanbieding,103,2020-07-27,nieuws,,,,Max & Moritz; Sprookjesboom; Raveleijn
+165,nl,Jullie Pieckblauwe luchten,77,2020-08-03,achtergrond,,,,,Verhalen en sprookjes
+166,nl,Wat is écht Eftelings?,81,2020-08-10,achtergrond,,,,Fabula; Max & Moritz
+167,nl,Een ode aan het Diorama,70,2020-08-17,achtergrond,51.650909,5.048781,,Diorama
+168,nl,De geschiedenis van de Stoomcarrousel,75,2020-08-24,achtergrond,,,,Stoomcarrousel,Geschiedenis
+169,nl,De raad der Dumbasses,139,2020-08-31,nieuws,,,,Max & Moritz; Aquanura; Anton Pieck
+170,nl,Afscheid van Bart de Boer,44,2020-09-03,achtergrond,,,,Joris en de Draak; Raveleijn; Aquanura,"Fans, media en verzamelen"
+171,nl,Efteling-tatoeages met Bram Elstak,50,2020-09-07,interview,,,Bram Elstak,Draak Lichtgeraakt
 172,nl,Meesters van klefheid,88,2020-09-14,nieuws
-173,nl,Anton Pieck en het Anton Pieck museum,135,2020-09-21,interview,52.475454,6.067239,Francine Oonk; Pieter Aurik
-174,nl,De Fata Morgana fata morgana,129,2020-09-28,nieuws
-175,nl,De Glazen Bol,71,2020-10-05,achtergrond
-176,nl,Aquanura met een zachte G,72,2020-10-09,reportage,51.648282,5.044406
-177,nl,IJspegels in je bakkes,103,2020-10-12,nieuws
-178,nl,Nieuwsflitsbonusaflevering,35,2020-10-16,nieuws
-179,nl,Het Keienspoor met Ivo Südmeier,101,2020-10-19,achtergrond,51.644394,5.048800,Ivo Südmeier
-180,nl,Het Efteling Hotel,100,2020-10-26,achtergrond,51.653306,5.054457,Sven Olree
-181,nl,Heb je last van stemproblemen?,163,2020-11-02,nieuws
-182,nl,De financiën van de Efteling (deel 1),146,2020-11-09,achtergrond,,,Roel van Tilborg
-183,nl,Kernsplijting in de fontein,101,2020-11-16,nieuws
-184,nl,Theme Park Science achter de schermen bij de Pagode,51,2020-11-18,achtergrond,51.650575,5.050208,Danny van der Weel; Nick Stuy
-185,nl,In gesprek met Ronald van der Zijl,109,2020-11-23,interview,,,Ronald van der Zijl
-186,nl,Genoeg lichtpuntjes om naar uit te kijken,125,2020-11-30,nieuws
-187,nl,Polka Marina,29,2020-12-01,achtergrond,51.648205,5.053512
-188,nl,De financiën van de Efteling (deel 2),163,2020-12-07,achtergrond,,,Roel van Tilborg
-189,nl,Ze lijken familie van Spider-Man,128,2020-12-14,nieuws
+173,nl,Anton Pieck en het Anton Pieck museum,135,2020-09-21,interview,52.475454,6.067239,Francine Oonk; Pieter Aurik,Anton Pieck,Ontwerp en thematisering
+174,nl,De Fata Morgana fata morgana,129,2020-09-28,nieuws,,,,Grand Circus Balancé; Efteling Golfpark; Max & Moritz; Aquanura
+175,nl,De Glazen Bol,71,2020-10-05,achtergrond,,,,,Plannen en toekomst,De Glazen Bol
+176,nl,Aquanura met een zachte G,72,2020-10-09,reportage,51.648282,5.044406,,Aquanura,Entertainment en shows
+177,nl,IJspegels in je bakkes,103,2020-10-12,nieuws,,,,Aquanura; Winter Efteling; Symbolica; Raveleijn
+178,nl,Nieuwsflitsbonusaflevering,35,2020-10-16,nieuws,,,,Polka Marina; Speelbos Nest
+179,nl,Het Keienspoor met Ivo Südmeier,101,2020-10-19,achtergrond,51.644394,5.048800,Ivo Südmeier,Efteling Loonsche Land,Natuur en duurzaamheid
+180,nl,Het Efteling Hotel,100,2020-10-26,achtergrond,51.653306,5.054457,Sven Olree,Efteling Hotel; Efteling Bosrijk; Efteling Loonsche Land,Overnachten
+181,nl,Heb je last van stemproblemen?,163,2020-11-02,nieuws,,,,Polka Marina; Speelbos Nest; Aquanura; Efteling Golfpark; Jokie
+182,nl,De financiën van de Efteling (deel 1),146,2020-11-09,achtergrond,,,Roel van Tilborg,,Financiën en bedrijf,De financiën van de Efteling
+183,nl,Kernsplijting in de fontein,101,2020-11-16,nieuws,,,,Winter Efteling; Speelbos Nest; Efteling Loonsche Land; Anton Pieck
+184,nl,Theme Park Science achter de schermen bij de Pagode,51,2020-11-18,achtergrond,51.650575,5.050208,Danny van der Weel; Nick Stuy,Pagode,Personeel en achter de schermen
+185,nl,In gesprek met Ronald van der Zijl,109,2020-11-23,interview,,,Ronald van der Zijl,Sprookjesbos; Winter Efteling,,In gesprek met
+186,nl,Genoeg lichtpuntjes om naar uit te kijken,125,2020-11-30,nieuws,,,,Winter Efteling
+187,nl,Polka Marina,29,2020-12-01,achtergrond,51.648205,5.053512,,Polka Marina
+188,nl,De financiën van de Efteling (deel 2),163,2020-12-07,achtergrond,,,Roel van Tilborg,,Financiën en bedrijf,De financiën van de Efteling
+189,nl,Ze lijken familie van Spider-Man,128,2020-12-14,nieuws,,,,Bäckerei Krümel; Max & Moritz; Efteling Hotel; Winter Efteling; Fata Morgana
 190,nl,Villa Pardoes,122,2020-12-21,interview,51.645677,5.053032,Peter Persoon
-191,nl,Als warme muizen over de toonbank,96,2020-12-28,nieuws
-192,nl,Een plattegrond uit 1978,62,2021-01-04,achtergrond
+191,nl,Als warme muizen over de toonbank,96,2020-12-28,nieuws,,,,Polka Marina
+192,nl,Een plattegrond uit 1978,62,2021-01-04,achtergrond,,,,,Geschiedenis
 193,nl,En een aspirientje,90,2021-01-11,nieuws
 194,nl,De toiletten van de Efteling,98,2021-01-18,achtergrond
-195,nl,De wolkenkrabber van Vrouw Holle,108,2021-01-25,nieuws
-196,nl,Efteling en media (deel 1),137,2021-02-01,achtergrond,,,Bjorn Bouwens
-197,nl,Jij bent de nuchtere,113,2021-02-08,nieuws
-198,nl,In gesprek met Reinoud van Assendelft de Coningh,156,2021-02-15,interview,,,Reinoud van Assendelft de Coningh
-199,nl,Achter de schermen bij Kleine Boodschap,153,2021-02-17,achtergrond,,,Mark Dekkers
-200,nl,"Om tafel met Efteling-ontwerpers Sander, Jeroen en Ronald",106,2021-02-22,interview,,,Sander de Bruijn; Jeroen Verheij; Ronald Donkers
+195,nl,De wolkenkrabber van Vrouw Holle,108,2021-01-25,nieuws,,,,Speelbos Nest; Efteling Golfpark
+196,nl,Efteling en media (deel 1),137,2021-02-01,achtergrond,,,Bjorn Bouwens,,"Fans, media en verzamelen"
+197,nl,Jij bent de nuchtere,113,2021-02-08,nieuws,,,,Speelbos Nest; Efteling Hotel
+198,nl,In gesprek met Reinoud van Assendelft de Coningh,156,2021-02-15,interview,,,Reinoud van Assendelft de Coningh,Droomvlucht,,In gesprek met
+199,nl,Achter de schermen bij Kleine Boodschap,153,2021-02-17,achtergrond,,,Mark Dekkers,,Personeel en achter de schermen
+200,nl,"Om tafel met Efteling-ontwerpers Sander, Jeroen en Ronald",106,2021-02-22,interview,,,Sander de Bruijn; Jeroen Verheij; Ronald Donkers,,Ontwerp en thematisering
 201,nl,Bij een bruggetje heb je ook hout onder je,104,2021-03-01,nieuws
 202,nl,Wie is de Mol in de Efteling,86,2021-03-04,achtergrond,,,Mark Versteden
-203,nl,In gesprek met Pieter Cornelis,161,2021-03-08,interview,,,Pieter Cornelis
-204,nl,Opa Tim,91,2021-03-15,nieuws
-205,nl,Golfpark de Loonsche Duynen,60,2021-03-18,interview,51.639022,5.031781,Joris Slooten
-206,nl,Efteling en de fanmedia,94,2021-03-22,interview,,,Steven van Gils; Marwin van de Hoeve
-207,nl,Vertel dat maar aan de grootmoeder van Roodkapje,102,2021-03-29,nieuws
-208,nl,"Licht in de Efteling met Jaap, Stan en Eric",136,2021-04-05,interview,,,Jaap den Bleker; Stan Dingemans; Eric Brekelmans
-209,nl,Een Sprookjesboom gaan slaan,124,2021-04-12,nieuws
-210,nl,Efteling en media (deel 2),155,2021-04-19,achtergrond,,,Bjorn Bouwens
-211,nl,In gesprek met Jack Rijnen,114,2021-04-26,interview,,,Jack Rijnen
-212,nl,Het centrum van m’n hele leven,130,2021-05-03,nieuws
-213,nl,Reacties van luisteraars,70,2021-05-10,achtergrond
-214,nl,Achter de schermen bij het Efteling Theater,110,2021-05-17,reportage,51.648425,5.043599
-215,nl,De Nog Grotere Heropeningsshow,172,2021-05-24,nieuws
-216,nl,Het Efteling Hotel na de renovatie,49,2021-05-27,achtergrond,,,Sven Olree
-217,nl,Onze favoriete darkrides,114,2021-05-31,achtergrond
-218,nl,Speelbos Nest!,91,2021-06-03,reportage,51.647854,5.052708
-219,nl,We gaan naar Strookrijk toe!,142,2021-06-07,nieuws
-220,nl,In gesprek met Lex Lemmens (deel 1),131,2021-06-14,interview,,,Lex Lemmens
-221,nl,Bedrijvige gezelligheid,129,2021-06-21,nieuws
+203,nl,In gesprek met Pieter Cornelis,161,2021-03-08,interview,,,Pieter Cornelis,,,In gesprek met
+204,nl,Opa Tim,91,2021-03-15,nieuws,,,,Speelbos Nest; Efteling Hotel; Monsieur Cannibale; Piraña; Gemeente Loon op Zand
+205,nl,Golfpark de Loonsche Duynen,60,2021-03-18,interview,51.639022,5.031781,Joris Slooten,Efteling Golfpark
+206,nl,Efteling en de fanmedia,94,2021-03-22,interview,,,Steven van Gils; Marwin van de Hoeve,Huis van de Vijf Zintuigen,Geschiedenis
+207,nl,Vertel dat maar aan de grootmoeder van Roodkapje,102,2021-03-29,nieuws,,,,Gemeente Loon op Zand
+208,nl,"Licht in de Efteling met Jaap, Stan en Eric",136,2021-04-05,interview,,,Jaap den Bleker; Stan Dingemans; Eric Brekelmans,,Techniek en onderhoud
+209,nl,Een Sprookjesboom gaan slaan,124,2021-04-12,nieuws,,,,Speelbos Nest
+210,nl,Efteling en media (deel 2),155,2021-04-19,achtergrond,,,Bjorn Bouwens,,"Fans, media en verzamelen"
+211,nl,In gesprek met Jack Rijnen,114,2021-04-26,interview,,,Jack Rijnen,Efteling Golfpark; Lavenlaar,,In gesprek met
+212,nl,Het centrum van m’n hele leven,130,2021-05-03,nieuws,,,,Bäckerei Krümel; Efteling Hotel
+213,nl,Reacties van luisteraars,70,2021-05-10,achtergrond,,,,,,Reacties van luisteraars
+214,nl,Achter de schermen bij het Efteling Theater,110,2021-05-17,reportage,51.648425,5.043599,,,Entertainment en shows; Personeel en achter de schermen
+215,nl,De Nog Grotere Heropeningsshow,172,2021-05-24,nieuws,,,,Bäckerei Krümel; Speelbos Nest
+216,nl,Het Efteling Hotel na de renovatie,49,2021-05-27,achtergrond,,,Sven Olree,Efteling Hotel,Overnachten; Techniek en onderhoud
+217,nl,Onze favoriete darkrides,114,2021-05-31,achtergrond,,,,,,Onze favoriete
+218,nl,Speelbos Nest!,91,2021-06-03,reportage,51.647854,5.052708,,Speelbos Nest
+219,nl,We gaan naar Strookrijk toe!,142,2021-06-07,nieuws,,,,Speelbos Nest; Bäckerei Krümel; Raveleijn
+220,nl,In gesprek met Lex Lemmens (deel 1),131,2021-06-14,interview,,,Lex Lemmens,Spookslot; Python; Carnaval Festival,,In gesprek met
+221,nl,Bedrijvige gezelligheid,129,2021-06-21,nieuws,,,,Monsieur Cannibale; Speelbos Nest; Bäckerei Krümel; Jokie; Gemeente Loon op Zand
 222,nl,Efteling Kids Radio met Arnoud en Mayoni,142,2021-06-28,interview,51.649358,5.043747,Arnoud Schellenberg; Mayoni Oosterhoff
-223,nl,Een miezer van mayonaise,165,2021-07-05,nieuws
-224,nl,In gesprek met Lex Lemmens (deel 2),133,2021-07-12,interview,,,Lex Lemmens
-225,nl,Botox kuurtje gone wrong,120,2021-07-19,nieuws
-226,nl,In gesprek met burgemeester Hanne van Aart,67,2021-07-26,interview,,,Hanne van Aart
-227,nl,Sander de Bruijn over De Wereld van Sindbad,67,2021-07-29,interview,,,Sander de Bruijn
-228,nl,Staafjesparadijs,86,2021-08-02,nieuws
+223,nl,Een miezer van mayonaise,165,2021-07-05,nieuws,,,,De Wereld van Sindbad; Sirocco; Archipel; Bäckerei Krümel; Monsieur Cannibale
+224,nl,In gesprek met Lex Lemmens (deel 2),133,2021-07-12,interview,,,Lex Lemmens,Fata Morgana; Droomvlucht; Vogel Rok,,In gesprek met
+225,nl,Botox kuurtje gone wrong,120,2021-07-19,nieuws,,,,Bäckerei Krümel; Dwarrelplein
+226,nl,In gesprek met burgemeester Hanne van Aart,67,2021-07-26,interview,,,Hanne van Aart,Gemeente Loon op Zand; Kaatsheuvel,,In gesprek met
+227,nl,Sander de Bruijn over De Wereld van Sindbad,67,2021-07-29,interview,,,Sander de Bruijn,De Wereld van Sindbad; Sirocco; Monsieur Cannibale
+228,nl,Staafjesparadijs,86,2021-08-02,nieuws,,,,De Wereld van Sindbad; Bäckerei Krümel; Lavenlaar; Monsieur Cannibale
 229,nl,Mijmeren over de Efteling met Rob Janssen,97,2021-08-09,interview,,,Rob Janssen
-230,nl,De financiën van de Efteling in 2020,158,2021-08-16,achtergrond,,,Roel van Tilborg
-231,nl,Het bestemmingsplan met Wyke Smit en Ivo Südmeier,107,2021-08-23,interview,,,Wyke Smit; Ivo Südmeier
-232,nl,In gesprek met Pieter Cornelis (deel 2),145,2021-08-30,interview,,,Pieter Cornelis
-233,nl,In gesprek met Michel den Dulk,204,2021-09-06,interview,,,Michel den Dulk
-234,nl,Draconiconnieomhoogkomen,163,2021-09-13,nieuws
-235,nl,De muziek van Caro,76,2021-09-20,interview,,,René Merkelbach
-236,nl,In levende lijven zien dat het je niks interesseert,109,2021-09-27,nieuws
-237,nl,De Glazen bol 2021,82,2021-10-04,achtergrond
-238,nl,Bij Walibi zouden ze zeggen “Festivalisation”,125,2021-10-11,nieuws
-239,nl,Dat ik een pretzel in m’n bek steken mag,98,2021-10-18,nieuws
-240,nl,In gesprek met Dennis Bots,136,2021-10-25,interview,,,Dennis Bots; Bjorn Bouwens
+230,nl,De financiën van de Efteling in 2020,158,2021-08-16,achtergrond,,,Roel van Tilborg,,Financiën en bedrijf,De financiën van de Efteling
+231,nl,Het bestemmingsplan met Wyke Smit en Ivo Südmeier,107,2021-08-23,interview,,,Wyke Smit; Ivo Südmeier,,Plannen en toekomst
+232,nl,In gesprek met Pieter Cornelis (deel 2),145,2021-08-30,interview,,,Pieter Cornelis,,Andere parken,In gesprek met
+233,nl,In gesprek met Michel den Dulk,204,2021-09-06,interview,,,Michel den Dulk,Anton Pieckplein; Het Meisje met de Zwavelstokjes,Andere parken,In gesprek met
+234,nl,Draconiconnieomhoogkomen,163,2021-09-13,nieuws,,,,Monsieur Cannibale; De Wereld van Sindbad; Bäckerei Krümel; Lavenlaar; Speelbos Nest
+235,nl,De muziek van Caro,76,2021-09-20,interview,,,René Merkelbach,,Muziek; Entertainment en shows
+236,nl,In levende lijven zien dat het je niks interesseert,109,2021-09-27,nieuws,,,,De Wereld van Sindbad; Bäckerei Krümel; Droomvlucht; Huis van de Vijf Zintuigen; Fata Morgana
+237,nl,De Glazen bol 2021,82,2021-10-04,achtergrond,,,,,,De Glazen Bol
+238,nl,Bij Walibi zouden ze zeggen “Festivalisation”,125,2021-10-11,nieuws,,,,Bäckerei Krümel; De Wereld van Sindbad; Huis van de Vijf Zintuigen; Fata Morgana; Winter Efteling
+239,nl,Dat ik een pretzel in m’n bek steken mag,98,2021-10-18,nieuws,,,,De Wereld van Sindbad; Bäckerei Krümel
+240,nl,In gesprek met Dennis Bots,136,2021-10-25,interview,,,Dennis Bots; Bjorn Bouwens,Sprookjesboom; Het Meisje met de Zwavelstokjes; De Vliegende Hollander,,In gesprek met
 241,nl,Halloween in de Efteling,98,2021-11-01,achtergrond,,,Dennis van Breukelen
-242,nl,Coronatest met de Kango,133,2021-11-08,nieuws
-243,nl,Lavenlaar audio-tour,140,2021-11-15,achtergrond,51.653120,5.048905
-244,nl,Mijn hart van steen,143,2021-11-22,nieuws
-245,nl,Onze favoriete beeldjes in de Efteling,62,2021-11-29,achtergrond
-246,nl,Het heelal mét tuinslang,142,2021-12-06,nieuws
-247,nl,Bäckerei Krümel,73,2021-12-08,reportage,51.647657,5.046968
-248,nl,In gesprek met Frans Goenee,105,2021-12-13,interview,,,Frans Goenee
-249,nl,Broodmager,131,2021-12-20,nieuws
-250,nl,Het Gildehuis,110,2021-12-27,reportage,51.653261,5.051418
-251,nl,The making of The Making of Fata Morgana,120,2021-12-29,interview,,,Marwin van de Hoeve; Sander Roeling
-252,nl,Aquanura met een Zachte G verbieden,123,2022-01-03,nieuws
-253,nl,Onze favoriete infill attracties,75,2022-01-10,achtergrond
-254,nl,Eclecticisme,101,2022-01-17,nieuws
-255,nl,Alles over Eftepedia,100,2022-01-24,interview,,,Friso Geerlings; Thijs Kinkhorst
-256,nl,Een kuub haarspeldjes,163,2022-01-31,nieuws
-257,nl,De Wereld van Sindbad,49,2022-02-03,reportage
-258,nl,Aan tafel met Ton Merkx (deel 1),114,2022-02-07,interview,,,Ton Merkx
-259,nl,Alsof je bier in een vet glas schenkt,165,2022-02-14,nieuws
-260,nl,De verweven historie van Kaatsheuvel en de Efteling,193,2022-02-21,achtergrond,,,Kees Grootswagers; Mari van Heumen
-261,nl,Bermpje,123,2022-02-28,nieuws
+242,nl,Coronatest met de Kango,133,2021-11-08,nieuws,,,,Bäckerei Krümel; De Wereld van Sindbad; Winter Efteling
+243,nl,Lavenlaar audio-tour,140,2021-11-15,achtergrond,51.653120,5.048905,,Lavenlaar
+244,nl,Mijn hart van steen,143,2021-11-22,nieuws,,,,De Wereld van Sindbad; Bäckerei Krümel; Winter Efteling; Gemeente Loon op Zand
+245,nl,Onze favoriete beeldjes in de Efteling,62,2021-11-29,achtergrond,,,,,Ontwerp en thematisering,Onze favoriete
+246,nl,Het heelal mét tuinslang,142,2021-12-06,nieuws,,,,De Wereld van Sindbad; Dwarrelplein; Spookslot; Winter Efteling; Bäckerei Krümel
+247,nl,Bäckerei Krümel,73,2021-12-08,reportage,51.647657,5.046968,,Bäckerei Krümel; Max & Moritz
+248,nl,In gesprek met Frans Goenee,105,2021-12-13,interview,,,Frans Goenee,,"Eten, drinken en winkels",In gesprek met
+249,nl,Broodmager,131,2021-12-20,nieuws,,,,De Wereld van Sindbad; Bäckerei Krümel; Dwarrelplein; Winter Efteling; Sirocco
+250,nl,Het Gildehuis,110,2021-12-27,reportage,51.653261,5.051418,,,Techniek en onderhoud
+251,nl,The making of The Making of Fata Morgana,120,2021-12-29,interview,,,Marwin van de Hoeve; Sander Roeling,Fata Morgana; Huis van de Vijf Zintuigen
+252,nl,Aquanura met een Zachte G verbieden,123,2022-01-03,nieuws,,,,Dwarrelplein; Winter Efteling
+253,nl,Onze favoriete infill attracties,75,2022-01-10,achtergrond,,,,,,Onze favoriete
+254,nl,Eclecticisme,101,2022-01-17,nieuws,,,,De Wereld van Sindbad; Dwarrelplein; Sirocco
+255,nl,Alles over Eftepedia,100,2022-01-24,interview,,,Friso Geerlings; Thijs Kinkhorst,,"Fans, media en verzamelen"
+256,nl,Een kuub haarspeldjes,163,2022-01-31,nieuws,,,,Spookslot; Dwarrelplein; De Wereld van Sindbad; Bäckerei Krümel; Sirocco
+257,nl,De Wereld van Sindbad,49,2022-02-03,reportage,,,,De Wereld van Sindbad; Monsieur Cannibale; Sirocco
+258,nl,Aan tafel met Ton Merkx (deel 1),114,2022-02-07,interview,,,Ton Merkx,Fata Morgana,Techniek en onderhoud
+259,nl,Alsof je bier in een vet glas schenkt,165,2022-02-14,nieuws,,,,De Wereld van Sindbad; Spookslot; Café-Restaurant
+260,nl,De verweven historie van Kaatsheuvel en de Efteling,193,2022-02-21,achtergrond,,,Kees Grootswagers; Mari van Heumen,Kaatsheuvel; Gemeente Loon op Zand,Geschiedenis
+261,nl,Bermpje,123,2022-02-28,nieuws,,,,Spookslot
 262,nl,Taste of Europe,109,2022-03-02,interview,,,Nicky de Waal; Tim Beeren; Wim Strijbosch
-263,nl,In gesprek met Frans Goenee (deel 2),131,2022-03-07,interview,,,Frans Goenee
-264,nl,VHS band op een brakke LCD-televisie,122,2022-03-14,nieuws
-265,nl,Mijmeren met Jerik van Nuenen,81,2022-03-21,interview,,,Jerik van Nuenen
-266,nl,Bond voor de Vliegende Hollander,120,2022-03-28,nieuws
-267,nl,Efteling Wonderland,54,2022-03-30,reportage,51.651630,5.050506
-268,nl,Aan tafel met Ton Merkx (deel 2),110,2022-04-01,interview,,,Ton Merkx
-269,nl,Groot onderhoud bij de Pagode,59,2022-04-06,reportage,51.650433,5.050711
-270,nl,BN’er-kenner,126,2022-04-11,nieuws
-271,nl,Ik gun jou mijn eitjes,118,2022-04-18,nieuws
-272,nl,Een kijkje in de kas van de Efteling,79,2022-04-25,achtergrond,51.650963,5.039565,Gert-Jan van Empel
+263,nl,In gesprek met Frans Goenee (deel 2),131,2022-03-07,interview,,,Frans Goenee,,,In gesprek met
+264,nl,VHS band op een brakke LCD-televisie,122,2022-03-14,nieuws,,,,Danse Macabre; Sprookjesbos
+265,nl,Mijmeren met Jerik van Nuenen,81,2022-03-21,interview,,,Jerik van Nuenen,,"Fans, media en verzamelen",Mijmeren met
+266,nl,Bond voor de Vliegende Hollander,120,2022-03-28,nieuws,,,,Spookslot; Dwarrelplein; Efteling Wonderland; Raveleijn; Kaatsheuvel
+267,nl,Efteling Wonderland,54,2022-03-30,reportage,51.651630,5.050506,,Efteling Wonderland
+268,nl,Aan tafel met Ton Merkx (deel 2),110,2022-04-01,interview,,,Ton Merkx,,Techniek en onderhoud; Andere parken
+269,nl,Groot onderhoud bij de Pagode,59,2022-04-06,reportage,51.650433,5.050711,,Pagode,Techniek en onderhoud
+270,nl,BN’er-kenner,126,2022-04-11,nieuws,,,,Efteling Grand Hotel; Dwarrelplein; Efteling Wonderland; Spookslot; Raveleijn
+271,nl,Ik gun jou mijn eitjes,118,2022-04-18,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Vrouw Holle; Efteling Wonderland; Spookslot
+272,nl,Een kijkje in de kas van de Efteling,79,2022-04-25,achtergrond,51.650963,5.039565,Gert-Jan van Empel,,Natuur en duurzaamheid
 273,nl,Wat missen we het meest uit de Efteling?,76,2022-05-02,achtergrond
 274,nl,Wat te doen buiten de Efteling,95,2022-05-09,achtergrond
-275,nl,There’s a rat in my ketting,173,2022-05-16,nieuws
-276,nl,We hebben ze voor het toiletblok gezet,132,2022-05-23,nieuws
-277,nl,In gesprek met Cees Sprangers,131,2022-05-30,interview,,,Cees Sprangers
-278,nl,Lichtmasten met een identiteitscrisis,124,2022-06-06,nieuws
-279,nl,Onze favoriete plekken in de Efteling in het donker,57,2022-06-13,achtergrond
-280,nl,Nog hypedter,151,2022-06-20,nieuws
-281,nl,Onze favoriete Efteling-attracties,96,2022-06-27,achtergrond
-282,nl,Kleine Boodschap in het theater,129,2022-07-04,interview,51.659722,5.032634,Jonas Rietbergen; Jeroen Verheij
-283,nl,Lekker zwemmen in de sprinklerkelder,149,2022-07-11,nieuws
-284,nl,De financiën van de Efteling in 2021,192,2022-07-18,achtergrond,,,Roel van Tilborg
-285,nl,De accomodaties in Bosrijk en ’t Loonsche Land,100,2022-07-25,achtergrond,,,Sven Olree
-286,nl,Plassen op het kerkhof,139,2022-08-01,nieuws
-287,nl,In gesprek met Anja Klis,84,2022-08-08,interview,,,Anja Klis
-288,nl,Onze favoriete bordjes in de Efteling,82,2022-08-15,achtergrond
-289,nl,De speeltuinen in de Efteling,111,2022-08-22,achtergrond
-290,nl,In gesprek met Koos de Graaf,132,2022-08-29,interview,,,Koos de Graaf
-291,nl,Entrees en parkeerterreinen van de Efteling,103,2022-09-05,achtergrond,51.650926,5.042896
-292,nl,De sluiting van het Spookslot,78,2022-09-07,reportage,51.649019,5.048274
-293,nl,Een soort van Scooby-Doo aflevering,176,2022-09-12,nieuws
-294,nl,Thematisering in de Efteling met Martin en Patrick,121,2022-09-19,interview,,,Martin Simons; Patrick van den Nieuwenhuizen
-295,nl,Blausibel,128,2022-09-26,nieuws
-296,nl,De Glazen Bol 2022,70,2022-10-03,achtergrond
-297,nl,Peter Reijnders,92,2022-10-10,achtergrond,,,Bjorn Bouwens
-298,nl,Gewoon de CO2-blusser erop,149,2022-10-17,nieuws
-299,nl,De oudste gebouwen in de Efteling,58,2022-10-24,achtergrond
-300,nl,Feestelijke reacties van luisteraars,114,2022-10-31,achtergrond
-301,nl,Het Textielmuseum en het Efteling tafellinnen,33,2022-11-02,achtergrond,51.570848,5.079455,Hebe Verstappen
-302,nl,Verticale verrassing,172,2022-11-07,nieuws
-303,nl,Mijmeren met Sander Kesseler,93,2022-11-14,interview,,,Sander Kesseler
-304,nl,Een rondje proefroken,137,2022-11-21,nieuws
-305,nl,De Efteling als verteller van sprookjes met Moniek Hover,162,2022-11-28,interview,,,Moniek Hover
-306,nl,Een kwakje spuitbeton,122,2022-12-05,nieuws
+275,nl,There’s a rat in my ketting,173,2022-05-16,nieuws,,,,Efteling Grand Hotel; Café-Restaurant; Vrouw Holle; Efteling Wonderland
+276,nl,We hebben ze voor het toiletblok gezet,132,2022-05-23,nieuws,,,,Danse Macabre; Spookslot
+277,nl,In gesprek met Cees Sprangers,131,2022-05-30,interview,,,Cees Sprangers,,Techniek en onderhoud; Personeel en achter de schermen,In gesprek met
+278,nl,Lichtmasten met een identiteitscrisis,124,2022-06-06,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Archipel; Spookslot
+279,nl,Onze favoriete plekken in de Efteling in het donker,57,2022-06-13,achtergrond,,,,,,Onze favoriete
+280,nl,Nog hypedter,151,2022-06-20,nieuws,,,,Danse Macabre; Spookslot; Raveleijn; Café-Restaurant
+281,nl,Onze favoriete Efteling-attracties,96,2022-06-27,achtergrond,,,,,,Onze favoriete
+282,nl,Kleine Boodschap in het theater,129,2022-07-04,interview,51.659722,5.032634,Jonas Rietbergen; Jeroen Verheij,Kaatsheuvel; Bäckerei Krümel,Entertainment en shows
+283,nl,Lekker zwemmen in de sprinklerkelder,149,2022-07-11,nieuws,,,,Zomer Efteling; Efteling Grand Hotel; Danse Macabre; Spookslot
+284,nl,De financiën van de Efteling in 2021,192,2022-07-18,achtergrond,,,Roel van Tilborg,,Financiën en bedrijf,De financiën van de Efteling
+285,nl,De accomodaties in Bosrijk en ’t Loonsche Land,100,2022-07-25,achtergrond,,,Sven Olree,Efteling Loonsche Land; Efteling Bosrijk; Efteling Hotel
+286,nl,Plassen op het kerkhof,139,2022-08-01,nieuws,,,,Spookslot; Danse Macabre; Efteling Grand Hotel; Vrouw Holle; Zomer Efteling
+287,nl,In gesprek met Anja Klis,84,2022-08-08,interview,,,Anja Klis,,,In gesprek met
+288,nl,Onze favoriete bordjes in de Efteling,82,2022-08-15,achtergrond,,,,,Ontwerp en thematisering; Geschiedenis,Onze favoriete
+289,nl,De speeltuinen in de Efteling,111,2022-08-22,achtergrond,,,,,Geschiedenis
+290,nl,In gesprek met Koos de Graaf,132,2022-08-29,interview,,,Koos de Graaf,Fata Morgana; Huis van de Vijf Zintuigen,,In gesprek met
+291,nl,Entrees en parkeerterreinen van de Efteling,103,2022-09-05,achtergrond,51.650926,5.042896,,Huis van de Vijf Zintuigen,Geschiedenis
+292,nl,De sluiting van het Spookslot,78,2022-09-07,reportage,51.649019,5.048274,,Spookslot
+293,nl,Een soort van Scooby-Doo aflevering,176,2022-09-12,nieuws,,,,Spookslot; Danse Macabre; Zomer Efteling; Efteling Grand Hotel; Vrouw Holle
+294,nl,Thematisering in de Efteling met Martin en Patrick,121,2022-09-19,interview,,,Martin Simons; Patrick van den Nieuwenhuizen,,Ontwerp en thematisering
+295,nl,Blausibel,128,2022-09-26,nieuws,,,,Spookslot
+296,nl,De Glazen Bol 2022,70,2022-10-03,achtergrond,,,,,,De Glazen Bol
+297,nl,Peter Reijnders,92,2022-10-10,achtergrond,,,Bjorn Bouwens,Sprookjesbos
+298,nl,Gewoon de CO2-blusser erop,149,2022-10-17,nieuws,,,,Winter Efteling; Vrouw Holle; Danse Macabre; Efteling Grand Hotel
+299,nl,De oudste gebouwen in de Efteling,58,2022-10-24,achtergrond,,,,Vrouw Holle; Spookslot,Ontwerp en thematisering
+300,nl,Feestelijke reacties van luisteraars,114,2022-10-31,achtergrond,,,,,,Reacties van luisteraars
+301,nl,Het Textielmuseum en het Efteling tafellinnen,33,2022-11-02,achtergrond,51.570848,5.079455,Hebe Verstappen,Anton Pieck
+302,nl,Verticale verrassing,172,2022-11-07,nieuws,,,,Danse Macabre; Winter Efteling; Efteling Grand Hotel; Spookslot; Kaatsheuvel
+303,nl,Mijmeren met Sander Kesseler,93,2022-11-14,interview,,,Sander Kesseler,,,Mijmeren met
+304,nl,Een rondje proefroken,137,2022-11-21,nieuws,,,,Winter Efteling; Danse Macabre; Spookslot
+305,nl,De Efteling als verteller van sprookjes met Moniek Hover,162,2022-11-28,interview,,,Moniek Hover,,Verhalen en sprookjes
+306,nl,Een kwakje spuitbeton,122,2022-12-05,nieuws,,,,Winter Efteling; Danse Macabre; Kaatsheuvel
 307,nl,De boerderij aan de Horst,59,2022-12-12,interview,,,Maria Kuijsters
-308,nl,CARO en Sky Radio,112,2022-12-19,nieuws
-309,nl,In gesprek met Tim Nusselein,109,2022-12-26,interview,,,Tim Nusselein
-310,nl,Hoodie Woodie,141,2023-01-02,nieuws
-311,nl,In gesprek met Sebastiaan Smits,97,2023-01-09,interview,,,Sebastiaan Smits
-312,nl,Beunmeester Big,126,2023-01-16,nieuws
-313,nl,In gesprek met Bertus Kemmeren,66,2023-01-23,interview,,,Bertus Kemmeren
-314,nl,In gesprek met Jordan Middleton (Cupcakes & Coasters),61,2023-01-26,interview,,,Jordan Middleton
-315,nl,Direct na de dummies,116,2023-01-30,nieuws
-316,nl,De Efteling Stoomtrein Maatschappij,126,2023-02-06,interview,51.651720,5.045275,Vicky Meeuwsen
-317,nl,Team Erfgoedbeheer,86,2023-02-13,interview,51.652277,5.053445,Ronald Donkers; Patrick van den Nieuwenhuizen
-318,nl,Anarchie op de Europalaan,131,2023-02-20,nieuws
-319,nl,De muziek van de Wereld van Sindbad,75,2023-02-27,achtergrond,51.654690,5.040829,René Merkelbach
+308,nl,CARO en Sky Radio,112,2022-12-19,nieuws,,,,Winter Efteling; Danse Macabre; Efteling Grand Hotel; Droomvlucht
+309,nl,In gesprek met Tim Nusselein,109,2022-12-26,interview,,,Tim Nusselein,,,In gesprek met
+310,nl,Hoodie Woodie,141,2023-01-02,nieuws,,,,Winter Efteling; Joris en de Draak; Carnaval Festival
+311,nl,In gesprek met Sebastiaan Smits,97,2023-01-09,interview,,,Sebastiaan Smits,,,In gesprek met
+312,nl,Beunmeester Big,126,2023-01-16,nieuws,,,,Danse Macabre; Efteling Hotel; Café-Restaurant; Grand Circus Balancé
+313,nl,In gesprek met Bertus Kemmeren,66,2023-01-23,interview,,,Bertus Kemmeren,Efteling Museum,,In gesprek met
+314,nl,In gesprek met Jordan Middleton (Cupcakes & Coasters),61,2023-01-26,interview,,,Jordan Middleton,,Andere parken,In gesprek met
+315,nl,Direct na de dummies,116,2023-01-30,nieuws,,,,Danse Macabre; Café-Restaurant
+316,nl,De Efteling Stoomtrein Maatschappij,126,2023-02-06,interview,51.651720,5.045275,Vicky Meeuwsen,Stoomtrein
+317,nl,Team Erfgoedbeheer,86,2023-02-13,interview,51.652277,5.053445,Ronald Donkers; Patrick van den Nieuwenhuizen,Spookslot
+318,nl,Anarchie op de Europalaan,131,2023-02-20,nieuws,,,,Winter Efteling; Danse Macabre; Efteling Grand Hotel; Café-Restaurant; De Vliegende Hollander
+319,nl,De muziek van de Wereld van Sindbad,75,2023-02-27,achtergrond,51.654690,5.040829,René Merkelbach,De Wereld van Sindbad; Sirocco,Muziek
 320,nl,Efteling - De Tentoonstelling,76,2023-03-06,achtergrond,51.686574,5.304683,Joris Westerink
-321,nl,Mijn eerste hoop zal niet de laatste zijn,147,2023-03-13,nieuws
-322,nl,Efteling in Concert,81,2023-03-20,interview,52.357230,4.866466,Annerieke Glaser; Jasper van Rosmalen; Jerom Fischer
-323,nl,We hebben goeie hoop,130,2023-03-27,nieuws
-324,nl,Efteling-personeelskleding met Loet Smits,113,2023-04-03,achtergrond,,,Loet Smits
-325,nl,De Efteling achter de schermen,101,2023-04-10,achtergrond
-326,nl,Wishful sinking,138,2023-04-17,nieuws
-327,nl,Het vernieuwde Anton Pieckplein,79,2023-04-20,reportage,51.652399,5.049865
-328,nl,De Efteling als verteller van sprookjes met Moniek Hover (deel 2),166,2023-04-24,interview,,,Moniek Hover
-329,nl,In gesprek met Paul Beck,109,2023-05-01,interview,51.656474,5.052016,Paul Beck; Agertha Beck
-330,nl,Ode aan het Spookslot,101,2023-05-08,achtergrond
-331,nl,Tot zover het toiletblok,149,2023-05-15,nieuws
-332,nl,Het Efteling Kostuumatelier,98,2023-05-22,interview,51.652412,5.051402,Carla de Kroon
-333,nl,Koffie-abonnement,141,2023-05-29,nieuws
-334,nl,In gesprek met Goof Lukken,170,2023-06-05,interview,,,Goof Lukken
-335,nl,On fire op de Laetste Hoop,88,2023-06-12,nieuws
-336,nl,De financiën van de Efteling in 2022,155,2023-06-19,achtergrond,,,Roel van Tilborg; Bas van Tilborg
-337,nl,Extra zompige pannenkoeken,97,2023-06-26,nieuws
-338,nl,Bram van Binnendijk over Theo Hochwald,140,2023-07-03,interview,,,Bram van Binnendijk
-339,nl,Onderhoud aan de Stoomcarrousel,27,2023-07-05,reportage,51.651122,5.048912
-340,nl,Friethoest,151,2023-07-10,nieuws
+321,nl,Mijn eerste hoop zal niet de laatste zijn,147,2023-03-13,nieuws,,,,Droomvlucht; Café-Restaurant; Danse Macabre
+322,nl,Efteling in Concert,81,2023-03-20,interview,52.357230,4.866466,Annerieke Glaser; Jasper van Rosmalen; Jerom Fischer,,Muziek
+323,nl,We hebben goeie hoop,130,2023-03-27,nieuws,,,,Spookslot
+324,nl,Efteling-personeelskleding met Loet Smits,113,2023-04-03,achtergrond,,,Loet Smits,,Personeel en achter de schermen
+325,nl,De Efteling achter de schermen,101,2023-04-10,achtergrond,,,,Café-Restaurant,Personeel en achter de schermen
+326,nl,Wishful sinking,138,2023-04-17,nieuws,,,,Café-Restaurant; De Vliegende Hollander; Anton Pieckplein; Efteling Hotel; Fata Morgana
+327,nl,Het vernieuwde Anton Pieckplein,79,2023-04-20,reportage,51.652399,5.049865,,Anton Pieckplein; Anton Pieck; Efteling Museum
+328,nl,De Efteling als verteller van sprookjes met Moniek Hover (deel 2),166,2023-04-24,interview,,,Moniek Hover,,Verhalen en sprookjes
+329,nl,In gesprek met Paul Beck,109,2023-05-01,interview,51.656474,5.052016,Paul Beck; Agertha Beck,Kaatsheuvel,,In gesprek met
+330,nl,Ode aan het Spookslot,101,2023-05-08,achtergrond,,,,Spookslot; Danse Macabre
+331,nl,Tot zover het toiletblok,149,2023-05-15,nieuws,,,,Anton Pieckplein; Danse Macabre; Efteling Grand Hotel; Kabouterdorp
+332,nl,Het Efteling Kostuumatelier,98,2023-05-22,interview,51.652412,5.051402,Carla de Kroon,,Personeel en achter de schermen
+333,nl,Koffie-abonnement,141,2023-05-29,nieuws,,,,Danse Macabre
+334,nl,In gesprek met Goof Lukken,170,2023-06-05,interview,,,Goof Lukken,,,In gesprek met
+335,nl,On fire op de Laetste Hoop,88,2023-06-12,nieuws,,,,Huyverwoud; Danse Macabre; Sprookjesbos; Raveleijn
+336,nl,De financiën van de Efteling in 2022,155,2023-06-19,achtergrond,,,Roel van Tilborg; Bas van Tilborg,,Financiën en bedrijf,De financiën van de Efteling
+337,nl,Extra zompige pannenkoeken,97,2023-06-26,nieuws,,,,Huyverwoud; Efteling Grand Hotel; Zomer Efteling; Huis van de Vijf Zintuigen
+338,nl,Bram van Binnendijk over Theo Hochwald,140,2023-07-03,interview,,,Bram van Binnendijk,Anton Pieck
+339,nl,Onderhoud aan de Stoomcarrousel,27,2023-07-05,reportage,51.651122,5.048912,,Stoomcarrousel,Techniek en onderhoud
+340,nl,Friethoest,151,2023-07-10,nieuws,,,,Zomer Efteling; Jokie; Danse Macabre; Kaatsheuvel
 341,nl,Frietje Blitzkrieg,106,2023-07-17,nieuws
-342,nl,Mijmeren met Domien Verschuuren,71,2023-07-24,interview,,,Domien Verschuuren
-343,nl,Onze favoriete ritsystemen,147,2023-07-31,achtergrond,,,Danny van der Weel; Nick Stuy
-344,nl,Mijmeren met Job van Tol,148,2023-08-07,interview,,,Job van Tol
-345,nl,Onze favoriete special effects in de Efteling,129,2023-08-14,achtergrond,,,Maurice de Zeeuw
-346,nl,Adieu Grand Circus Balancé,115,2023-08-21,achtergrond,,,Wessel Wit
-347,nl,Sneeuw in Droomvlucht,161,2023-08-28,nieuws
-348,nl,Mark Jansen over technisch ontwerp en duurzaamheid,90,2023-09-04,interview,,,Mark Jansen
-349,nl,Strijden tegen draken van vliegjes,110,2023-09-10,nieuws
-350,nl,In gesprek met Arijan van Bavel,134,2023-09-17,interview,,,Arijan van Bavel
-351,nl,Pieckwashing,104,2023-09-25,nieuws
-352,nl,Boekpresentatie Raveleijn - Het bloed van de laatste draak,25,2023-09-29,reportage,51.652861,5.046311
-353,nl,De Glazen Bol 2023,91,2023-10-02,achtergrond
-354,nl,Nek aan nek met een klittenbandje,88,2023-10-09,nieuws
-355,nl,Mijmeren met Xander de Rycke,101,2023-10-16,interview,,,Xander de Rycke
-356,nl,Popcornverkooppunttekort,125,2023-10-23,nieuws
-357,nl,Efteling pins,177,2023-10-30,achtergrond,,,Dennis Pestman; Carlo van Schijndel
-358,nl,Een strobaal afdoen met een doekje,114,2023-11-06,nieuws
-359,nl,Mijmeren met Willem Sikkers,99,2023-11-13,interview,,,Willem Sikkers
-360,nl,Champignons buiten knikkeren,116,2023-11-20,nieuws
-361,nl,Achter de schermen bij de Spookslot-documentaire van De Vijf Zintuigen,210,2023-11-26,interview,,,Marwin van de Hoeve; Melvin Blootshoofd; Sander Roeling; Carlo van Schijndel
-362,nl,Gas(t)beleving,104,2023-12-04,nieuws
-363,nl,De restauratie van het kasteel van Doornroosje,51,2023-12-11,reportage,51.650768,5.047225,Mark Elings; Koen Hellings
-364,nl,Als Shrek thuiskomen,111,2023-12-18,nieuws
+342,nl,Mijmeren met Domien Verschuuren,71,2023-07-24,interview,,,Domien Verschuuren,Bäckerei Krümel,,Mijmeren met
+343,nl,Onze favoriete ritsystemen,147,2023-07-31,achtergrond,,,Danny van der Weel; Nick Stuy,,Techniek en onderhoud,Onze favoriete
+344,nl,Mijmeren met Job van Tol,148,2023-08-07,interview,,,Job van Tol,,,Mijmeren met
+345,nl,Onze favoriete special effects in de Efteling,129,2023-08-14,achtergrond,,,Maurice de Zeeuw,,Techniek en onderhoud; Verhalen en sprookjes,Onze favoriete
+346,nl,Adieu Grand Circus Balancé,115,2023-08-21,achtergrond,,,Wessel Wit,Grand Circus Balancé,Plannen en toekomst
+347,nl,Sneeuw in Droomvlucht,161,2023-08-28,nieuws,,,,Zomer Efteling; Danse Macabre; Efteling Grand Hotel; Baron 1898
+348,nl,Mark Jansen over technisch ontwerp en duurzaamheid,90,2023-09-04,interview,,,Mark Jansen,,Techniek en onderhoud; Ontwerp en thematisering; Natuur en duurzaamheid
+349,nl,Strijden tegen draken van vliegjes,110,2023-09-10,nieuws,,,,Zomer Efteling; Danse Macabre; Efteling Grand Hotel; Huis van de Vijf Zintuigen; Spookslot
+350,nl,In gesprek met Arijan van Bavel,134,2023-09-17,interview,,,Arijan van Bavel,,,In gesprek met
+351,nl,Pieckwashing,104,2023-09-25,nieuws,,,,Danse Macabre; Efteling Grand Hotel; Doornroosje
+352,nl,Boekpresentatie Raveleijn - Het bloed van de laatste draak,25,2023-09-29,reportage,51.652861,5.046311,,Raveleijn
+353,nl,De Glazen Bol 2023,91,2023-10-02,achtergrond,,,,,,De Glazen Bol
+354,nl,Nek aan nek met een klittenbandje,88,2023-10-09,nieuws,,,,Danse Macabre; Doornroosje; Efteling Grand Hotel
+355,nl,Mijmeren met Xander de Rycke,101,2023-10-16,interview,,,Xander de Rycke,Spookslot,,Mijmeren met
+356,nl,Popcornverkooppunttekort,125,2023-10-23,nieuws,,,,Huyverwoud; Doornroosje; Winter Efteling; Joris en de Draak; Gemeente Loon op Zand
+357,nl,Efteling pins,177,2023-10-30,achtergrond,,,Dennis Pestman; Carlo van Schijndel,,"Fans, media en verzamelen"
+358,nl,Een strobaal afdoen met een doekje,114,2023-11-06,nieuws,,,,Winter Efteling; Danse Macabre
+359,nl,Mijmeren met Willem Sikkers,99,2023-11-13,interview,,,Willem Sikkers,,"Fans, media en verzamelen",Mijmeren met
+360,nl,Champignons buiten knikkeren,116,2023-11-20,nieuws,,,,Winter Efteling; Piraña; Danse Macabre; Efteling Grand Hotel
+361,nl,Achter de schermen bij de Spookslot-documentaire van De Vijf Zintuigen,210,2023-11-26,interview,,,Marwin van de Hoeve; Melvin Blootshoofd; Sander Roeling; Carlo van Schijndel,Huis van de Vijf Zintuigen; Spookslot,Personeel en achter de schermen
+362,nl,Gas(t)beleving,104,2023-12-04,nieuws,,,,Winter Efteling
+363,nl,De restauratie van het kasteel van Doornroosje,51,2023-12-11,reportage,51.650768,5.047225,Mark Elings; Koen Hellings,Doornroosje,Techniek en onderhoud
+364,nl,Als Shrek thuiskomen,111,2023-12-18,nieuws,,,,Winter Efteling; Danse Macabre; Hans & Grietje
 365,nl,De internationalisering van de Efteling,119,2023-12-22,achtergrond,,,Danny Nobel
-366,nl,Struikelblokken,112,2024-01-01,nieuws
-367,nl,In gesprek met Marjolein Mens,149,2024-01-08,interview,,,Marjolein Mens
-368,nl,De Koningssuite en Droomvlucht Suite in het Efteling Hotel,17,2024-01-11,reportage,51.653306,5.054457
-369,nl,Suske & Wiske en de Varende Vissen,117,2024-01-14,nieuws
-370,nl,De muziek van Baron 1898,83,2024-01-22,achtergrond,51.654690,5.040829,René Merkelbach
-371,nl,Pieckvermogen,119,2024-01-29,nieuws
-372,nl,Het hoogste punt van Danse Macabre,35,2024-02-02,reportage,51.648746,5.048502
-373,nl,Mijmeren met Bart Baan en Niels Kooyman,168,2024-02-05,interview,,,Bart van Iersel; Niels Kooyman
+366,nl,Struikelblokken,112,2024-01-01,nieuws,,,,Danse Macabre; Winter Efteling
+367,nl,In gesprek met Marjolein Mens,149,2024-01-08,interview,,,Marjolein Mens,,,In gesprek met
+368,nl,De Koningssuite en Droomvlucht Suite in het Efteling Hotel,17,2024-01-11,reportage,51.653306,5.054457,,Efteling Hotel; Droomvlucht,Overnachten
+369,nl,Suske & Wiske en de Varende Vissen,117,2024-01-14,nieuws,,,,Danse Macabre; Huis van de Vijf Zintuigen; Winter Efteling; De Prinses op de Erwt; Gemeente Loon op Zand
+370,nl,De muziek van Baron 1898,83,2024-01-22,achtergrond,51.654690,5.040829,René Merkelbach,Baron 1898; Kaatsheuvel,Muziek
+371,nl,Pieckvermogen,119,2024-01-29,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Gemeente Loon op Zand
+372,nl,Het hoogste punt van Danse Macabre,35,2024-02-02,reportage,51.648746,5.048502,,Danse Macabre
+373,nl,Mijmeren met Bart Baan en Niels Kooyman,168,2024-02-05,interview,,,Bart van Iersel; Niels Kooyman,,,Mijmeren met
 374,nl,De Legende van Familie Vos,106,2024-02-07,achtergrond,51.687166,5.070593,Lucio Messercola
-375,nl,Witheet,128,2024-02-12,nieuws
-376,en,In gesprek met Steven Grant,56,2024-02-19,interview,,,Steven Grant
-377,nl,Meej glans van de schaans,124,2024-02-25,nieuws
+375,nl,Witheet,128,2024-02-12,nieuws,,,,Efteling Grand Hotel; Huyverwoud; Efteling Bosrijk; Spookslot
+376,en,In gesprek met Steven Grant,56,2024-02-19,interview,,,Steven Grant,,Andere parken,In gesprek met
+377,nl,Meej glans van de schaans,124,2024-02-25,nieuws,,,,Efteling Grand Hotel; Danse Macabre
 378,nl,Escapisme in de Efteling,121,2024-03-03,achtergrond
-379,nl,Smaakexplosie,109,2024-03-11,nieuws
-380,nl,Wat met de Winter Efteling?,138,2024-03-18,achtergrond,,,Roel van Tilborg; Yves Kortleven
-381,nl,Oranje knoeperts,111,2024-03-25,nieuws
+379,nl,Smaakexplosie,109,2024-03-11,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Doornroosje
+380,nl,Wat met de Winter Efteling?,138,2024-03-18,achtergrond,,,Roel van Tilborg; Yves Kortleven,Winter Efteling
+381,nl,Oranje knoeperts,111,2024-03-25,nieuws,,,,Efteling Grand Hotel; Doornroosje; Danse Macabre
 382,nl,De Grote Podcastlas: de Efteling,108,2024-04-01,achtergrond,,,Leon Boelens
-383,nl,Hein Oomen over onderhoud in de Efteling,124,2024-04-08,interview,,,Hein Oomen
-384,nl,De start van het onderhoud aan Hans & Grietje,35,2024-04-10,reportage,51.650255,5.046480,Mark Elings; Koen Hellings
-385,nl,Sink Nicolaasplaets,129,2024-04-15,nieuws
-386,nl,In gesprek met Wieteke van Dort,47,2024-04-22,interview,,,Wieteke van Dort
-387,nl,Reacties van luisteraars,85,2024-04-29,achtergrond
-388,nl,In gesprek met Alma Nieto,93,2024-05-06,interview,,,Alma Nieto
-389,nl,Truth or dare,110,2024-05-13,achtergrond,,,Marwin van de Hoeve
+383,nl,Hein Oomen over onderhoud in de Efteling,124,2024-04-08,interview,,,Hein Oomen,,Techniek en onderhoud
+384,nl,De start van het onderhoud aan Hans & Grietje,35,2024-04-10,reportage,51.650255,5.046480,Mark Elings; Koen Hellings,Hans & Grietje; Doornroosje,Techniek en onderhoud
+385,nl,Sink Nicolaasplaets,129,2024-04-15,nieuws,,,,Doornroosje; Danse Macabre; Efteling Grand Hotel
+386,nl,In gesprek met Wieteke van Dort,47,2024-04-22,interview,,,Wieteke van Dort,Ton van de Ven,Verhalen en sprookjes,In gesprek met
+387,nl,Reacties van luisteraars,85,2024-04-29,achtergrond,,,,,,Reacties van luisteraars
+388,nl,In gesprek met Alma Nieto,93,2024-05-06,interview,,,Alma Nieto,Droomvlucht,Entertainment en shows,In gesprek met
+389,nl,Truth or dare,110,2024-05-13,achtergrond,,,Marwin van de Hoeve,Huis van de Vijf Zintuigen
 390,nl,Perspresentatie van Een Nacht in de Efteling,35,2024-05-15,reportage
-391,nl,Bilsensoren,191,2024-05-20,nieuws
-392,nl,Mijmeren met dominee Otto Grevink,103,2024-05-25,interview,,,Otto Grevink
-393,nl,Chique steriel,127,2024-06-03,nieuws
+391,nl,Bilsensoren,191,2024-05-20,nieuws,,,,Stoomtrein; Danse Macabre; Efteling Grand Hotel
+392,nl,Mijmeren met dominee Otto Grevink,103,2024-05-25,interview,,,Otto Grevink,,Verhalen en sprookjes,Mijmeren met
+393,nl,Chique steriel,127,2024-06-03,nieuws,,,,Raveleijn; Efteling Hotel; Huyverwoud; Piraña
 394,nl,Olaf vertel eens…,98,2024-06-10,interview,,,Pascale Vugts; Olaf Vugts
-395,nl,Het Witwasvrouwtje,126,2024-06-17,nieuws
-396,nl,Het Badhuys,67,2024-06-24,reportage,51.646629,5.040407
-397,nl,Pinakelpijn,114,2024-06-30,nieuws
-398,nl,De financiën van de Efteling in 2023,118,2024-07-08,achtergrond,,,Roel van Tilborg; Martijn van der Werf
-399,nl,Persvak,152,2024-07-15,nieuws
+395,nl,Het Witwasvrouwtje,126,2024-06-17,nieuws,,,,Danse Macabre; Efteling Grand Hotel
+396,nl,Het Badhuys,67,2024-06-24,reportage,51.646629,5.040407,,Efteling Bosrijk
+397,nl,Pinakelpijn,114,2024-06-30,nieuws,,,,Zomer Efteling; De Prinses op de Erwt; Danse Macabre; Efteling Grand Hotel
+398,nl,De financiën van de Efteling in 2023,118,2024-07-08,achtergrond,,,Roel van Tilborg; Martijn van der Werf,,Financiën en bedrijf,De financiën van de Efteling
+399,nl,Persvak,152,2024-07-15,nieuws,,,,Kaatsheuvel; Piraña; Zomer Efteling; Droomvlucht; Danse Macabre
 400,nl,Eftelings bouwen met Henk Schellekens en Frank Poels,105,2024-07-22,interview,,,Henk Schellekens; Frank Poels
-401,nl,De Mini-Efteling,193,2024-07-29,interview,51.693441,5.190034,Tristan Sekeris; Sander de Vaan; Erwin van Veldhoven; Jordi van Veldhoven
-402,nl,Mijmeren met Adri van Esch,144,2024-08-05,interview,,,Adri van Esch
-403,nl,Blind genieten van de Efteling met Bart,64,2024-08-12,interview,,,Rick van Miert
-404,nl,Schriel katje,159,2024-08-19,nieuws
-405,nl,Mijmeren met Tom Rijpert,139,2024-08-26,interview,,,Tom Rijpert
-406,nl,Een beetje WD40 erin,114,2024-09-01,nieuws
-407,nl,LEGO en de Efteling,120,2024-09-08,achtergrond,,,Mark Versteden; Roeland Van de Walle
-408,nl,In den Swarte Long,114,2024-09-16,nieuws
-409,nl,In gesprek met Jaap den Bleker,104,2024-09-23,interview,,,Jaap den Bleker
-410,nl,Mâitresse Mystique,132,2024-09-30,nieuws
-411,nl,Het onderhoud aan Hans & Grietje,41,2024-10-02,reportage,51.650255,5.046480,Mark Elings; Koen Hellings
-412,nl,De Glazen Bol 2024,72,2024-10-06,achtergrond
-413,nl,Zwavelsmaak,129,2024-10-13,nieuws
+401,nl,De Mini-Efteling,193,2024-07-29,interview,51.693441,5.190034,Tristan Sekeris; Sander de Vaan; Erwin van Veldhoven; Jordi van Veldhoven,,"Fans, media en verzamelen"
+402,nl,Mijmeren met Adri van Esch,144,2024-08-05,interview,,,Adri van Esch,,,Mijmeren met
+403,nl,Blind genieten van de Efteling met Bart,64,2024-08-12,interview,,,Rick van Miert,,Toegankelijkheid
+404,nl,Schriel katje,159,2024-08-19,nieuws,,,,Zomer Efteling; Aquanura; Danse Macabre; Efteling Grand Hotel; Droomvlucht
+405,nl,Mijmeren met Tom Rijpert,139,2024-08-26,interview,,,Tom Rijpert,,,Mijmeren met
+406,nl,Een beetje WD40 erin,114,2024-09-01,nieuws,,,,Zomer Efteling; Danse Macabre; Efteling Grand Hotel
+407,nl,LEGO en de Efteling,120,2024-09-08,achtergrond,,,Mark Versteden; Roeland Van de Walle,Pagode; Efteling Hotel; Raveleijn
+408,nl,In den Swarte Long,114,2024-09-16,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Fata Morgana
+409,nl,In gesprek met Jaap den Bleker,104,2024-09-23,interview,,,Jaap den Bleker,Joris en de Draak; Aquanura; Baron 1898,,In gesprek met
+410,nl,Mâitresse Mystique,132,2024-09-30,nieuws,,,,Danse Macabre; Efteling Grand Hotel; Raveleijn; Villa Pardoes WinterRun; Gemeente Loon op Zand
+411,nl,Het onderhoud aan Hans & Grietje,41,2024-10-02,reportage,51.650255,5.046480,Mark Elings; Koen Hellings,Hans & Grietje,Techniek en onderhoud
+412,nl,De Glazen Bol 2024,72,2024-10-06,achtergrond,,,,,,De Glazen Bol
+413,nl,Zwavelsmaak,129,2024-10-13,nieuws,,,,Danse Macabre; Huyverwoud; Efteling Grand Hotel; De Prinses op de Erwt; Carnaval Festival
 414,nl,De wetenschap achter achtbanen,149,2024-10-21,interview,,,Jurnan Schilder
-415,nl,Het muziekstuk Danse Macabre,78,2024-10-28,achtergrond,,,Rebecca van der Weijde; Ben Mathot
-416,nl,De opening van Danse Macabre,122,2024-10-31,reportage,51.648498,5.048754
-417,nl,Op een gitzwarte wolk,123,2024-11-03,nieuws
-418,nl,Paul van Loon over Danse Macabre Het Begin,30,2024-11-06,interview,,,Paul van Loon
-419,nl,Coen Janssen over The Ghost in Me,125,2024-11-11,interview,,,Coen Janssen
-420,nl,Op z’n nokkenschijfs,120,2024-11-18,nieuws
-421,nl,In gesprek met Marc en Marjan Taminiau (deel 1),141,2024-11-25,interview,,,Marc Taminiau; Marjan Taminiau
-422,nl,Hele bijzondere Delights,114,2024-12-02,nieuws
-423,nl,De overeenkomsten tussen de Efteling en Madurodam met Peter Koppelmans en Yvette Nieboer,77,2024-12-09,interview,52.099132,4.298970,Peter Koppelmans; Yvette Nieboer
-424,nl,Efteling Symphonica,34,2024-12-12,reportage,51.648225,5.045975
-425,nl,Top gevels,99,2024-12-16,nieuws
-426,nl,De Villa Pardoes WinterRun 2024,30,2024-12-18,reportage
-427,nl,De draaiorgels van de Efteling met Martin Conrads,145,2024-12-23,interview,51.812632,5.249012,Martin Conrads
-428,nl,Reacties van luisteraars,78,2024-12-30,achtergrond
-429,nl,Grote groene knoeperd,169,2025-01-06,nieuws
-430,nl,Wachten in de Efteling,138,2025-01-13,achtergrond
-431,nl,Pinnekes,107,2025-01-20,nieuws
-432,nl,In gesprek met Marc en Marjan Taminiau (deel 2),110,2025-01-27,interview,,,Marc Taminiau; Marjan Taminiau
-433,nl,Familie Vermeer-gevoel,134,2025-02-03,nieuws
-434,nl,De operatie en showtechniek van Danse Macabre,126,2025-02-10,interview,51.648746,5.048502,Stan Dingemans; Michelle Jansen
-435,nl,Erwtensoepspetters,121,2025-02-17,nieuws
-436,nl,In gesprek met Bernadette van der Velden,42,2025-02-24,interview,,,Bernadette van der Velden
-437,nl,Het verdwaalplein,120,2025-03-03,nieuws
-438,nl,Het Efteling Museum met Patrick van den Nieuwenhuizen,92,2025-03-10,achtergrond,51.652104,5.049709,Patrick van den Nieuwenhuizen
-439,nl,Het hoogste punt van het Efteling Grand Hotel,73,2025-03-11,reportage,51.649253,5.045128
-440,nl,Heks over vleermuis,104,2025-03-17,nieuws
-441,nl,In gesprek met Robert-Jaap Jansen,125,2025-03-24,interview,,,Robert-Jaap Jansen
-442,nl,Reus met spillebeentjes,130,2025-03-31,nieuws
-443,nl,In gesprek met Coen Schelfhorst,149,2025-04-07,interview,,,Coen Schelfhorst
-444,nl,De groene draad,139,2025-04-14,nieuws
-445,en,In gesprek met Ray Eddy,72,2025-04-21,interview,,,Ray Eddy
-446,nl,Onze favoriete scènes in de Efteling,89,2025-04-28,achtergrond
-447,nl,Polles Keuken,76,2025-05-05,achtergrond,51.650227,5.048660,Jorg Verbart; Dimphy Arons
-448,nl,Het eerste ritje met de elektrische stoomtrein,30,2025-05-08,reportage,51.652139,5.046906
-449,nl,Sprookjessprokkelaar van Temu,181,2025-05-12,nieuws
-450,nl,De opening van De Prinses op de Erwt,37,2025-05-14,reportage,51.649876,5.045477
-451,nl,Efteling Wonder Hotel,107,2025-05-19,reportage,51.653306,5.054457
-452,nl,De spookpoes in de kamer,159,2025-05-26,nieuws
-453,nl,Sleutelmomenten in de geschiedenis van de Efteling,118,2025-06-02,achtergrond,,,Thijs Kinkhorst; Friso Geerlings
-454,nl,Uitgedroogde verschrompelde zombie,125,2025-06-09,nieuws
-455,nl,In gesprek met Stefan van der Putten,119,2025-06-16,interview,,,Stefan van der Putten
-456,nl,One donkey show,138,2025-06-23,nieuws
-457,nl,De muziek van De Vliegende Hollander,99,2025-06-30,achtergrond,51.654690,5.040829,René Merkelbach
+415,nl,Het muziekstuk Danse Macabre,78,2024-10-28,achtergrond,,,Rebecca van der Weijde; Ben Mathot,Danse Macabre
+416,nl,De opening van Danse Macabre,122,2024-10-31,reportage,51.648498,5.048754,,Danse Macabre; Huyverwoud
+417,nl,Op een gitzwarte wolk,123,2024-11-03,nieuws,,,,Danse Macabre; Efteling Grand Hotel; De Prinses op de Erwt; Aquanura; Hans & Grietje
+418,nl,Paul van Loon over Danse Macabre Het Begin,30,2024-11-06,interview,,,Paul van Loon,Danse Macabre
+419,nl,Coen Janssen over The Ghost in Me,125,2024-11-11,interview,,,Coen Janssen,Danse Macabre
+420,nl,Op z’n nokkenschijfs,120,2024-11-18,nieuws,,,,Winter Efteling; Danse Macabre; Efteling Grand Hotel; De Prinses op de Erwt
+421,nl,In gesprek met Marc en Marjan Taminiau (deel 1),141,2024-11-25,interview,,,Marc Taminiau; Marjan Taminiau,,,In gesprek met
+422,nl,Hele bijzondere Delights,114,2024-12-02,nieuws,,,,Winter Efteling; Efteling Wonder Hotel; Efteling Grand Hotel; Danse Macabre
+423,nl,De overeenkomsten tussen de Efteling en Madurodam met Peter Koppelmans en Yvette Nieboer,77,2024-12-09,interview,52.099132,4.298970,Peter Koppelmans; Yvette Nieboer,,Andere parken
+424,nl,Efteling Symphonica,34,2024-12-12,reportage,51.648225,5.045975,,Aquanura
+425,nl,Top gevels,99,2024-12-16,nieuws,,,,Villa Pardoes WinterRun; De Vliegende Hollander
+426,nl,De Villa Pardoes WinterRun 2024,30,2024-12-18,reportage,,,,Villa Pardoes WinterRun
+427,nl,De draaiorgels van de Efteling met Martin Conrads,145,2024-12-23,interview,51.812632,5.249012,Martin Conrads,,Muziek
+428,nl,Reacties van luisteraars,78,2024-12-30,achtergrond,,,,,,Reacties van luisteraars
+429,nl,Grote groene knoeperd,169,2025-01-06,nieuws,,,,Efteling Grand Hotel; Aquanura
+430,nl,Wachten in de Efteling,138,2025-01-13,achtergrond,,,,,Bezoekerstips
+431,nl,Pinnekes,107,2025-01-20,nieuws,,,,Efteling Hotel; Efteling Grand Hotel; Huis van de Vijf Zintuigen; Danse Macabre
+432,nl,In gesprek met Marc en Marjan Taminiau (deel 2),110,2025-01-27,interview,,,Marc Taminiau; Marjan Taminiau,,,In gesprek met
+433,nl,Familie Vermeer-gevoel,134,2025-02-03,nieuws,,,,Efteling Grand Hotel; Danse Macabre
+434,nl,De operatie en showtechniek van Danse Macabre,126,2025-02-10,interview,51.648746,5.048502,Stan Dingemans; Michelle Jansen,Danse Macabre
+435,nl,Erwtensoepspetters,121,2025-02-17,nieuws,,,,Efteling Grand Hotel; Huis van de Vijf Zintuigen; Danse Macabre
+436,nl,In gesprek met Bernadette van der Velden,42,2025-02-24,interview,,,Bernadette van der Velden,,,In gesprek met
+437,nl,Het verdwaalplein,120,2025-03-03,nieuws,,,,De Vliegende Hollander; Efteling Grand Hotel; Huis van de Vijf Zintuigen; Efteling Wonder Hotel
+438,nl,Het Efteling Museum met Patrick van den Nieuwenhuizen,92,2025-03-10,achtergrond,51.652104,5.049709,Patrick van den Nieuwenhuizen,Efteling Museum
+439,nl,Het hoogste punt van het Efteling Grand Hotel,73,2025-03-11,reportage,51.649253,5.045128,,Efteling Grand Hotel,Overnachten
+440,nl,Heks over vleermuis,104,2025-03-17,nieuws,,,,Efteling Grand Hotel; Huis van de Vijf Zintuigen; De Prinses op de Erwt; Efteling Wonder Hotel
+441,nl,In gesprek met Robert-Jaap Jansen,125,2025-03-24,interview,,,Robert-Jaap Jansen,,Ontwerp en thematisering,In gesprek met
+442,nl,Reus met spillebeentjes,130,2025-03-31,nieuws,,,,Efteling Grand Hotel; Huis van de Vijf Zintuigen; De Prinses op de Erwt; Efteling Wonder Hotel; Europalaan
+443,nl,In gesprek met Coen Schelfhorst,149,2025-04-07,interview,,,Coen Schelfhorst,Efteling Golfpark; Efteling Bosrijk,,In gesprek met
+444,nl,De groene draad,139,2025-04-14,nieuws,,,,Efteling Wonder Hotel; Efteling Bosrijk; Efteling Grand Hotel; Huis van de Vijf Zintuigen; De Prinses op de Erwt
+445,en,In gesprek met Ray Eddy,72,2025-04-21,interview,,,Ray Eddy,,Entertainment en shows; Andere parken,In gesprek met
+446,nl,Onze favoriete scènes in de Efteling,89,2025-04-28,achtergrond,,,,,,Onze favoriete
+447,nl,Polles Keuken,76,2025-05-05,achtergrond,51.650227,5.048660,Jorg Verbart; Dimphy Arons,Polles Keuken
+448,nl,Het eerste ritje met de elektrische stoomtrein,30,2025-05-08,reportage,51.652139,5.046906,,Stoomtrein,Ontwerp en thematisering; Techniek en onderhoud
+449,nl,Sprookjessprokkelaar van Temu,181,2025-05-12,nieuws,,,,Baron 1898; De Vliegende Hollander; Efteling Grand Hotel; De Prinses op de Erwt; Danse Macabre
+450,nl,De opening van De Prinses op de Erwt,37,2025-05-14,reportage,51.649876,5.045477,,De Prinses op de Erwt
+451,nl,Efteling Wonder Hotel,107,2025-05-19,reportage,51.653306,5.054457,,Efteling Wonder Hotel; Efteling Hotel; Jokie,Overnachten
+452,nl,De spookpoes in de kamer,159,2025-05-26,nieuws,,,,Danse Macabre; De Prinses op de Erwt; Efteling Wonder Hotel; Efteling Grand Hotel
+453,nl,Sleutelmomenten in de geschiedenis van de Efteling,118,2025-06-02,achtergrond,,,Thijs Kinkhorst; Friso Geerlings,,Geschiedenis
+454,nl,Uitgedroogde verschrompelde zombie,125,2025-06-09,nieuws,,,,Efteling Grand Hotel; Danse Macabre; Efteling Wonder Hotel
+455,nl,In gesprek met Stefan van der Putten,119,2025-06-16,interview,,,Stefan van der Putten,Speelbos Nest; Droomvlucht; Danse Macabre,,In gesprek met
+456,nl,One donkey show,138,2025-06-23,nieuws,,,,Zomer Efteling; Efteling Grand Hotel; Sprookjesboom
+457,nl,De muziek van De Vliegende Hollander,99,2025-06-30,achtergrond,51.654690,5.040829,René Merkelbach,De Vliegende Hollander,Muziek
 458,nl,Eftelings schilderen,116,2025-07-07,achtergrond,,,Michiel Reijnders
-459,nl,Snuiven aan m'n pin,167,2025-07-14,nieuws
-460,nl,De financiën van de Efteling in 2024,187,2025-07-21,achtergrond,,,Roel van Tilborg; Joris Teuwen
-461,nl,Mijmeren met Themepark Explorers Lars en Bryan,126,2025-07-28,interview,,,Lars Janssen; Bryan Geraards
-462,nl,Robert Eggenkamp over Pretpark in Bedrijf,91,2025-08-04,interview,,,Robert Eggenkamp
-463,nl,De plantaardige Efteling,101,2025-08-11,achtergrond,,,Cynthia Pallandt; Johanna van Langen
-464,nl,Plebstoiletten,175,2025-08-18,nieuws
-465,nl,Efteling Grand Hotel,118,2025-08-25,reportage,51.649726,5.044862
-466,nl,Geurkaars met waterorgelgeur,125,2025-09-01,nieuws
-467,nl,In gesprek over Efteling Symphonica,157,2025-09-08,interview,,,Jaap den Bleker; Eric Brekelmans
-468,nl,Het Warme Winter Strand,97,2025-09-15,nieuws
-469,nl,De Efteling en videogames,153,2025-09-22,achtergrond,,,Tara Blommaart
-470,nl,Klaterwaterfans,130,2025-09-29,nieuws
-471,nl,Groot onderhoud bij Baron 1898,57,2025-10-03,reportage,51.648216,5.050568
-472,nl,De Glazen Bol 2025,73,2025-10-06,achtergrond
+459,nl,Snuiven aan m'n pin,167,2025-07-14,nieuws,,,,Zomer Efteling; Huis van de Vijf Zintuigen; Efteling Grand Hotel
+460,nl,De financiën van de Efteling in 2024,187,2025-07-21,achtergrond,,,Roel van Tilborg; Joris Teuwen,,Financiën en bedrijf,De financiën van de Efteling
+461,nl,Mijmeren met Themepark Explorers Lars en Bryan,126,2025-07-28,interview,,,Lars Janssen; Bryan Geraards,,,Mijmeren met
+462,nl,Robert Eggenkamp over Pretpark in Bedrijf,91,2025-08-04,interview,,,Robert Eggenkamp,,Financiën en bedrijf
+463,nl,De plantaardige Efteling,101,2025-08-11,achtergrond,,,Cynthia Pallandt; Johanna van Langen,,"Eten, drinken en winkels"
+464,nl,Plebstoiletten,175,2025-08-18,nieuws,,,,Efteling Grand Hotel; Zomer Efteling; Sprookjesbos; Baron 1898; Gemeente Loon op Zand
+465,nl,Efteling Grand Hotel,118,2025-08-25,reportage,51.649726,5.044862,,Efteling Grand Hotel,Overnachten
+466,nl,Geurkaars met waterorgelgeur,125,2025-09-01,nieuws,,,,Raveleijn; Efteling Grand Hotel
+467,nl,In gesprek over Efteling Symphonica,157,2025-09-08,interview,,,Jaap den Bleker; Eric Brekelmans,Aquanura,Entertainment en shows; Ontwerp en thematisering
+468,nl,Het Warme Winter Strand,97,2025-09-15,nieuws,,,,Efteling Grand Hotel
+469,nl,De Efteling en videogames,153,2025-09-22,achtergrond,,,Tara Blommaart,,"Fans, media en verzamelen"
+470,nl,Klaterwaterfans,130,2025-09-29,nieuws,,,,Huis van de Vijf Zintuigen; Villa Pardoes WinterRun; Joris en de Draak; Pardoes
+471,nl,Groot onderhoud bij Baron 1898,57,2025-10-03,reportage,51.648216,5.050568,,Baron 1898,Techniek en onderhoud
+472,nl,De Glazen Bol 2025,73,2025-10-06,achtergrond,,,,,,De Glazen Bol
 473,nl,Olifantensnelweg,100,2025-10-13,nieuws
-474,nl,Reacties van luisteraars,98,2025-10-20,achtergrond
+474,nl,Reacties van luisteraars,98,2025-10-20,achtergrond,,,,,,Reacties van luisteraars
 475,nl,25 Jaar Villa Pardoes,37,2025-10-26,interview,51.646063,5.053231,Yvonne Keasberry
-476,nl,Guirlandedistributiecentrum,138,2025-10-27,nieuws
-477,nl,In gesprek met Wessel Wit en Steven van Gils over Efteling-primeurs,71,2025-11-03,interview,51.685696,5.126605,Wessel Wit; Steven van Gils
-478,nl,Daar lekt het wel op,122,2025-11-10,nieuws
-479,nl,In gesprek met Sander de Bruijn en Ronald Donkers over het Efteling Grand Hotel,80,2025-11-17,interview,51.685696,5.126605,Sander de Bruijn; Ronald Donkers
-480,nl,Als ik veel bouillon op heb,148,2025-11-24,nieuws
-481,nl,De opbouw van de Winter Efteling,110,2025-12-01,reportage,51.651580,5.050952
-482,nl,Onderuit schoefelen,182,2025-12-08,nieuws
-483,nl,In gesprek met Leroy Koevoets,219,2025-12-15,interview,,,Leroy Koevoets
-484,nl,De Efteling komt naar je toe deze winter,124,2025-12-22,nieuws
+476,nl,Guirlandedistributiecentrum,138,2025-10-27,nieuws,,,,Villa Volta; Europalaan; Jokie
+477,nl,In gesprek met Wessel Wit en Steven van Gils over Efteling-primeurs,71,2025-11-03,interview,51.685696,5.126605,Wessel Wit; Steven van Gils,Anton Pieck,"Fans, media en verzamelen",In gesprek met
+478,nl,Daar lekt het wel op,122,2025-11-10,nieuws,,,,Anton Pieck; Winter Efteling; Fabula; Danse Macabre; Efteling Grand Hotel
+479,nl,In gesprek met Sander de Bruijn en Ronald Donkers over het Efteling Grand Hotel,80,2025-11-17,interview,51.685696,5.126605,Sander de Bruijn; Ronald Donkers,Efteling Grand Hotel; Anton Pieck,Ontwerp en thematisering; Overnachten,In gesprek met
+480,nl,Als ik veel bouillon op heb,148,2025-11-24,nieuws,,,,Winter Efteling; Huis van de Vijf Zintuigen; Baron 1898; Efteling Wonder Hotel
+481,nl,De opbouw van de Winter Efteling,110,2025-12-01,reportage,51.651580,5.050952,,Winter Efteling; Huis van de Vijf Zintuigen,Ontwerp en thematisering
+482,nl,Onderuit schoefelen,182,2025-12-08,nieuws,,,,De Chinese Nachtegaal; Sprookjesbibliotheek; Huis van de Vijf Zintuigen; Winter Efteling; Efteling Wonder Hotel
+483,nl,In gesprek met Leroy Koevoets,219,2025-12-15,interview,,,Leroy Koevoets,,,In gesprek met
+484,nl,De Efteling komt naar je toe deze winter,124,2025-12-22,nieuws,,,,Villa Pardoes WinterRun; Joris en de Draak; De Chinese Nachtegaal; Danse Macabre; Winter Efteling
 485,nl,De Grote Feestdagenspecial,107,2025-12-29,achtergrond
-486,nl,Is de Efteling duur?,168,2026-01-05,achtergrond,,,Bas Reuwer
-487,nl,De laatste Raveleijn show,33,2026-01-06,reportage,51.652861,5.046311
-488,nl,Gevleugelde spreuk,154,2026-01-12,nieuws
-489,nl,In gesprek met Sven Olree,129,2026-01-19,interview,,,Sven Olree
-490,nl,Mini-Titanics,127,2026-01-26,nieuws
-491,nl,De Efteling en inclusiviteit,117,2026-02-02,achtergrond,,,Roos Houtman
-492,nl,Bob-arrangement,143,2026-02-09,nieuws
-493,nl,Dieren in de Efteling,190,2026-02-16,achtergrond,,,Manuël Schiesser; Erwin Kompanje
-494,nl,Entertainment in de Efteling met Ellen Jongbloed en Mark van Haasteren,98,2026-02-23,interview,,,Ellen Jongbloed; Mark van Haasteren
-495,nl,Een bus van rechts en een bus van links,150,2026-03-02,nieuws
-496,nl,Veiligheid in pretparken,160,2026-03-09,achtergrond,,,Pierre van der Wijst; Peter van der Schans
-497,nl,Afscheid van De Chinese Nachtegaal,50,2026-03-16,reportage,51.651601,5.047435
-498,nl,Sedumdakcompensatie,141,2026-03-23,nieuws
+486,nl,Is de Efteling duur?,168,2026-01-05,achtergrond,,,Bas Reuwer,,Bezoekerstips
+487,nl,De laatste Raveleijn show,33,2026-01-06,reportage,51.652861,5.046311,,Raveleijn,Entertainment en shows
+488,nl,Gevleugelde spreuk,154,2026-01-12,nieuws,,,,Raveleijn; Efteling Wonder Hotel; Sprookjesbos
+489,nl,In gesprek met Sven Olree,129,2026-01-19,interview,,,Sven Olree,,,In gesprek met
+490,nl,Mini-Titanics,127,2026-01-26,nieuws,,,,Sprookjesbibliotheek; De Chinese Nachtegaal; Het Meisje met de Zwavelstokjes; LEM-terrein; Raveleijn
+491,nl,De Efteling en inclusiviteit,117,2026-02-02,achtergrond,,,Roos Houtman,,Toegankelijkheid
+492,nl,Bob-arrangement,143,2026-02-09,nieuws,,,,Winter Efteling
+493,nl,Dieren in de Efteling,190,2026-02-16,achtergrond,,,Manuël Schiesser; Erwin Kompanje,,Natuur en duurzaamheid
+494,nl,Entertainment in de Efteling met Ellen Jongbloed en Mark van Haasteren,98,2026-02-23,interview,,,Ellen Jongbloed; Mark van Haasteren,,Entertainment en shows
+495,nl,Een bus van rechts en een bus van links,150,2026-03-02,nieuws,,,,Raveleijn; Sprookjesbos; Anton Pieck
+496,nl,Veiligheid in pretparken,160,2026-03-09,achtergrond,,,Pierre van der Wijst; Peter van der Schans,,Andere parken
+497,nl,Afscheid van De Chinese Nachtegaal,50,2026-03-16,reportage,51.651601,5.047435,,De Chinese Nachtegaal
+498,nl,Sedumdakcompensatie,141,2026-03-23,nieuws,,,,De Chinese Nachtegaal; Raveleijn; Gondoletta
 499,nl,Alles wat je wil weten over Kleine Boodschap,125,2026-03-30,achtergrond,51.650578,5.047376
-500,nl,Werken in de Efteling,69,2026-04-06,achtergrond
-501,nl,Suite Surprise,179,2026-04-13,nieuws
-502,nl,Autisme en de Efteling,99,2026-04-20,achtergrond,,,Richard de Witte; Stefan Voogt
-503,nl,De muziek van Raveleijn,84,2026-04-27,achtergrond,51.654690,5.040829,René Merkelbach
-504,nl,Cultureel erfgoed in de Efteling,172,2026-05-04,achtergrond,,,Calogero Dell’Aira
-505,nl,Een verhaal van kaal staal,191,2026-05-11,nieuws
-506,nl,Mijmeren met Hylke Steggerda,83,2026-05-18,interview,,,Hylke Steggerda
-507,nl,Niks zo permanent als een schapenhekje,132,2026-05-25,nieuws
-508,nl,Efteling retail met Michael en Roy,98,2026-06-01,interview,,,Michael van Dort; Roy van Gils
-509,en,In gesprek met Carissa Baker,106,2026-06-08,interview,,,Carissa Baker
-510,nl,Almar z'n stash,202,2026-06-15,nieuws
-511,nl,Hooghmoed,60,2026-06-22,reportage,51.647624,5.050374
-512,nl,PAK,140,2026-06-29,nieuws
-513,nl,In gesprek met Niels Wittkampf,158,2026-07-06,interview,,,Niels Wittkampf
-514,nl,Ilumina Transferia,179,2026-07-13,nieuws
-515,nl,De financiën van de Efteling in 2025,210,2026-07-20,achtergrond,,,Roel van Tilborg; Joris Teuwen
+500,nl,Werken in de Efteling,69,2026-04-06,achtergrond,,,,Huis van de Vijf Zintuigen; Anton Pieckplein; Lavenlaar
+501,nl,Suite Surprise,179,2026-04-13,nieuws,,,,LEM-terrein; Raveleijn; Sprookjesbos
+502,nl,Autisme en de Efteling,99,2026-04-20,achtergrond,,,Richard de Witte; Stefan Voogt,,Toegankelijkheid
+503,nl,De muziek van Raveleijn,84,2026-04-27,achtergrond,51.654690,5.040829,René Merkelbach,Raveleijn,Muziek
+504,nl,Cultureel erfgoed in de Efteling,172,2026-05-04,achtergrond,,,Calogero Dell’Aira,Spookslot
+505,nl,Een verhaal van kaal staal,191,2026-05-11,nieuws,,,,LEM-terrein; Sprookjesbos; Raveleijn; Baron 1898
+506,nl,Mijmeren met Hylke Steggerda,83,2026-05-18,interview,,,Hylke Steggerda,,,Mijmeren met
+507,nl,Niks zo permanent als een schapenhekje,132,2026-05-25,nieuws,,,,Raveleijn; Sprookjesbos; LEM-terrein
+508,nl,Efteling retail met Michael en Roy,98,2026-06-01,interview,,,Michael van Dort; Roy van Gils,,"Eten, drinken en winkels"
+509,en,In gesprek met Carissa Baker,106,2026-06-08,interview,,,Carissa Baker,,Andere parken,In gesprek met
+510,nl,Almar z'n stash,202,2026-06-15,nieuws,,,,Sprookjesbos; Baron 1898
+511,nl,Hooghmoed,60,2026-06-22,reportage,51.647624,5.050374,,Baron 1898,Ontwerp en thematisering
+512,nl,PAK,140,2026-06-29,nieuws,,,,LEM-terrein; Raveleijn; Draak Lichtgeraakt
+513,nl,In gesprek met Niels Wittkampf,158,2026-07-06,interview,,,Niels Wittkampf,,Entertainment en shows,In gesprek met
+514,nl,Ilumina Transferia,179,2026-07-13,nieuws,,,,Missie Luminar; Zomer Efteling; Fata Morgana; Draak Lichtgeraakt; Pagode
+515,nl,De financiën van de Efteling in 2025,210,2026-07-20,achtergrond,,,Roel van Tilborg; Joris Teuwen,,Financiën en bedrijf,De financiën van de Efteling
 516,nl,AI in de Efteling,131,2026-07-27,achtergrond,,,Bob Snoeren
-517,nl,Reacties van luisteraars,73,2026-08-03,achtergrond
-518,nl,Mijmeren met William van Beek (over LEGO),86,2026-08-10,interview,,,William van Beek
+517,nl,Reacties van luisteraars,73,2026-08-03,achtergrond,,,,,,Reacties van luisteraars
+518,nl,Mijmeren met William van Beek (over LEGO),86,2026-08-10,interview,,,William van Beek,Sprookjesbos,,Mijmeren met
 519,nl,De Efteling naar een 9+,105,2026-08-17,achtergrond
-520,nl,Zakske zooi,190,2026-08-24,nieuws
-521,nl,Terugblik op Raveleijn,164,2026-08-31,achtergrond,,,Philip Corsius; Christel Goorden
-522,nl,De Efteling bezoeken met een lichamelijke beperking,153,2026-09-07,achtergrond,,,An de Cleyn; Nicky Tabak
-523,nl,Signature puke ride,154,2026-09-14,nieuws
-524,nl,De Efteling als natuurpark met Casper Boot,227,2026-09-21,achtergrond,,,Casper Boot
-525,nl,Het schuurtje van de keizer,112,2026-09-28,nieuws
-526,nl,Glazen Bol 2026,83,2026-10-05,achtergrond
-527,nl,Job schiet eens op!,134,2026-10-12,nieuws
-528,nl,De Grote Kleine Boodschap Show,155,2026-10-19,achtergrond,51.687166,5.070593,Reinoud van Assendelft de Coningh; Moniek Hover; Alma Nieto; Goof Lukken; Pieter Cornelis; Rob Janssen; Niels Kooyman; Danny van der Weel; Luc van Laar; Jurnan Schilder
-529,nl,Erfgoedontwikkeling in de Efteling met Emile Castelain en Ronald Donkers,188,2026-10-26,interview,,,Emile Castelain; Ronald Donkers
-530,nl,Zo glad als een spiegel,166,2026-11-02,nieuws
-531,nl,De Efteling en Anton Pieck Verzamelbeurs 2026,66,2026-11-04,reportage,51.580747,4.837265
-532,nl,In gesprek met Patrick van de Sanden,159,2026-11-09,interview,,,Patrick van de Sanden
-533,nl,Flink op dreef,121,2026-11-16,nieuws
-534,nl,Onderhoud aan de Vliegende Fakir,27,2026-11-18,reportage,51.651878,5.046654,Mark Elings; Koen Hellings
-535,nl,Nostalgie en de Efteling met Laura Spruyt,102,2026-11-23,achtergrond,,,Laura Spruyt
-536,nl,Sprookjesboom met een gehoorapparaat,130,2026-11-30,nieuws
+520,nl,Zakske zooi,190,2026-08-24,nieuws,,,,Zomer Efteling; Raveleijn; Sprookjesbos; Missie Luminar; Efteling Grand Hotel
+521,nl,Terugblik op Raveleijn,164,2026-08-31,achtergrond,,,Philip Corsius; Christel Goorden,Raveleijn,Entertainment en shows; Verhalen en sprookjes
+522,nl,De Efteling bezoeken met een lichamelijke beperking,153,2026-09-07,achtergrond,,,An de Cleyn; Nicky Tabak,,Toegankelijkheid
+523,nl,Signature puke ride,154,2026-09-14,nieuws,,,,Raveleijn; Missie Luminar; Sprookjesbos
+524,nl,De Efteling als natuurpark met Casper Boot,227,2026-09-21,achtergrond,,,Casper Boot,,Natuur en duurzaamheid
+525,nl,Het schuurtje van de keizer,112,2026-09-28,nieuws,,,,Villa Pardoes WinterRun; Raveleijn; Missie Luminar; Sprookjesbos
+526,nl,Glazen Bol 2026,83,2026-10-05,achtergrond,,,,,,De Glazen Bol
+527,nl,Job schiet eens op!,134,2026-10-12,nieuws,,,,Winter Efteling; Raveleijn; LEM-terrein; Sprookjesbos
+528,nl,De Grote Kleine Boodschap Show,155,2026-10-19,achtergrond,51.687166,5.070593,Reinoud van Assendelft de Coningh; Moniek Hover; Alma Nieto; Goof Lukken; Pieter Cornelis; Rob Janssen; Niels Kooyman; Danny van der Weel; Luc van Laar; Jurnan Schilder,,Entertainment en shows
+529,nl,Erfgoedontwikkeling in de Efteling met Emile Castelain en Ronald Donkers,188,2026-10-26,interview,,,Emile Castelain; Ronald Donkers,Fata Morgana
+530,nl,Zo glad als een spiegel,166,2026-11-02,nieuws,,,,Fata Morgana; Raveleijn; Missie Luminar; Sprookjesbibliotheek
+531,nl,De Efteling en Anton Pieck Verzamelbeurs 2026,66,2026-11-04,reportage,51.580747,4.837265,,Anton Pieck
+532,nl,In gesprek met Patrick van de Sanden,159,2026-11-09,interview,,,Patrick van de Sanden,,Techniek en onderhoud,In gesprek met
+533,nl,Flink op dreef,121,2026-11-16,nieuws,,,,Winter Efteling; Raveleijn; Sprookjesbibliotheek; Missie Luminar; Droomvlucht
+534,nl,Onderhoud aan de Vliegende Fakir,27,2026-11-18,reportage,51.651878,5.046654,Mark Elings; Koen Hellings,De Vliegende Fakir,Techniek en onderhoud
+535,nl,Nostalgie en de Efteling met Laura Spruyt,102,2026-11-23,achtergrond,,,Laura Spruyt,,Geschiedenis; Andere parken
+536,nl,Sprookjesboom met een gehoorapparaat,130,2026-11-30,nieuws,,,,Winter Efteling; Huis van de Vijf Zintuigen; Raveleijn; Missie Luminar; Sprookjesbos

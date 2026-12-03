@@ -1,2 +1,5 @@
 # Pakketten van npm: maak je lokaal opnieuw aan met `npm install`
 node_modules/
+
+# Werkbestand van onderwerpen-vullen.js: alleen nodig tijdens het controleren
+onderwerpen-controle.csv
