@@ -50,6 +50,12 @@
                         maand: datum.getMonth(),
                         weekdag: (datum.getDay() + 6) % 7,
                         gasten: Array.isArray(ep.gasten) ? ep.gasten.length : 0,
+                        // Voor het filter "Alleen afleveringen over": o:Naam, t:Naam en r:Naam
+                        over: [
+                            ...(ep.onderwerpen || []).map(n => 'o:' + n),
+                            ...(ep.themas || []).map(n => 't:' + n),
+                            ...(ep.reeks ? ['r:' + ep.reeks] : []),
+                        ],
                     };
                 })
                 .filter(ep => isFinite(ep.minuten) && !isNaN(ep.datum)));
@@ -59,7 +65,7 @@
     function standaard() {
         return {
             modus: 'bouw', soort: 'staaf', x: 'jaar', y: 'aantal', splits: 'categorie',
-            van: eersteJaar, tot: laatsteVolle, lopend: false,
+            van: eersteJaar, tot: laatsteVolle, lopend: false, over: '',
             aVan: eersteJaar, aTot: Math.min(eersteJaar + 1, laatsteVolle), aCat: 'alle',
             bVan: Math.max(laatsteVolle - 1, eersteJaar), bTot: laatsteVolle, bCat: 'alle',
         };
@@ -78,6 +84,8 @@
         kies('aCat', ['alle'].concat(CATEGORIEEN));
         kies('bCat', ['alle'].concat(CATEGORIEEN));
         if (p.get('lopend') === '1' && lopendJaar) s.lopend = true;
+        const over = p.get('over');
+        if (over && afleveringen.some(ep => ep.over.includes(over))) s.over = over;
         return s;
     }
     function schrijfAdres() {
@@ -86,6 +94,7 @@
         if (staat.modus === 'bouw') {
             ['soort', 'x', 'y', 'splits', 'van', 'tot'].forEach(k => p.set(k, staat[k]));
             if (staat.lopend) p.set('lopend', '1');
+            if (staat.over) p.set('over', staat.over);
         } else {
             ['aVan', 'aTot', 'aCat', 'bVan', 'bTot', 'bCat'].forEach(k => p.set(k, staat[k]));
         }
@@ -114,6 +123,7 @@
         $('kiesVan').value = staat.van;
         $('kiesTot').value = staat.tot;
         $('kiesLopend').checked = staat.lopend;
+        $('kiesOver').value = staat.over;
 
         // Bij verdeling en spreiding liggen sommige keuzes vast
         const verdeling = staat.soort === 'verdeling', spreiding = staat.soort === 'spreiding';
@@ -139,6 +149,7 @@
         staat.van = parseInt($('kiesVan').value, 10);
         staat.tot = parseInt($('kiesTot').value, 10);
         staat.lopend = $('kiesLopend').checked;
+        staat.over = $('kiesOver').value;
         if (staat.van > staat.tot) [staat.van, staat.tot] = [staat.tot, staat.van];
         ['a', 'b'].forEach(r => {
             let van = parseInt($(r + 'Van').value, 10), tot = parseInt($(r + 'Tot').value, 10);
@@ -151,6 +162,7 @@
 
     // ---------- Bouw je grafiek: berekenen ----------
     function inPeriode(ep) {
+        if (staat.over && !ep.over.includes(staat.over)) return false;
         if (ep.jaar >= staat.van && ep.jaar <= staat.tot) return true;
         return staat.lopend && ep.jaar === lopendJaar;
     }
@@ -230,9 +242,15 @@
 
     // ---------- Bouw je grafiek: tekst ----------
     function titelBouw(r) {
-        if (r.soort === 'verdeling') return 'Verdeling van de duur' + (staat.splits !== 'geen' ? `, gesplitst op ${SPLITS_NAMEN[staat.splits]}` : '');
-        if (r.soort === 'spreiding') return `Duur van elke aflevering, per ${X_NAMEN[r.x]}`;
-        return `${Y_NAMEN[r.y]} per ${X_NAMEN[r.x]}` + (staat.splits !== 'geen' ? `, gesplitst op ${SPLITS_NAMEN[staat.splits]}` : '');
+        if (r.soort === 'verdeling') return 'Verdeling van de duur' + overTekst() + (staat.splits !== 'geen' ? `, gesplitst op ${SPLITS_NAMEN[staat.splits]}` : '');
+        if (r.soort === 'spreiding') return `Duur van elke aflevering${overTekst()}, per ${X_NAMEN[r.x]}`;
+        return `${Y_NAMEN[r.y]} per ${X_NAMEN[r.x]}` + overTekst() + (staat.splits !== 'geen' ? `, gesplitst op ${SPLITS_NAMEN[staat.splits]}` : '');
+    }
+    // " over Danse Macabre", " met thema Muziek" of " in de reeks Mijmeren met"
+    function overTekst() {
+        if (!staat.over) return '';
+        const [soort, naam] = [staat.over.slice(0, 1), staat.over.slice(2)];
+        return soort === 't' ? ` met thema ${naam}` : soort === 'r' ? ` in de reeks ${naam}` : ` over ${naam}`;
     }
     function periodeTekst() {
         const tot = staat.lopend && lopendJaar ? `${lopendJaar} (tot nu)` : staat.tot;
@@ -493,10 +511,10 @@
 
     // ---------- Voorbeeldvragen en snelkeuzes ----------
     const VRAGEN = {
-        groei: { soort: 'staaf', x: 'jaar', y: 'aantal', splits: 'categorie' },
-        langer: { soort: 'lijn', x: 'jaar', y: 'gemiddeld', splits: 'geen' },
-        dag: { soort: 'staaf', x: 'weekdag', y: 'aantal', splits: 'categorie' },
-        interview: { soort: 'verdeling', x: 'duur', y: 'aantal', splits: 'categorie' },
+        groei: { soort: 'staaf', x: 'jaar', y: 'aantal', splits: 'categorie', over: '' },
+        langer: { soort: 'lijn', x: 'jaar', y: 'gemiddeld', splits: 'geen', over: '' },
+        dag: { soort: 'staaf', x: 'weekdag', y: 'aantal', splits: 'categorie', over: '' },
+        interview: { soort: 'verdeling', x: 'duur', y: 'aantal', splits: 'categorie', over: '' },
     };
     function snelkeuze(naam) {
         if (naam === 'beginnu') Object.assign(staat, { aVan: eersteJaar, aTot: Math.min(eersteJaar + 1, laatsteVolle), aCat: 'alle', bVan: Math.max(laatsteVolle - 1, eersteJaar), bTot: laatsteVolle, bCat: 'alle' });
@@ -597,7 +615,7 @@
         document.querySelectorAll('[data-soort]').forEach(k => k.addEventListener('click', () => {
             staat.soort = k.dataset.soort; staat.vraag = null; zetFormulier(); teken_();
         }));
-        ['kiesX', 'kiesY', 'kiesSplits', 'kiesVan', 'kiesTot', 'kiesLopend'].forEach(id => $(id).addEventListener('change', () => {
+        ['kiesX', 'kiesY', 'kiesSplits', 'kiesVan', 'kiesTot', 'kiesLopend', 'kiesOver'].forEach(id => $(id).addEventListener('change', () => {
             leesFormulier(); staat.vraag = null; zetFormulier(); teken_();
         }));
         ['aVan', 'aTot', 'aCat', 'bVan', 'bTot', 'bCat'].forEach(id => $(id).addEventListener('change', () => {
@@ -621,6 +639,18 @@
         document.addEventListener('kb-thema', () => teken_());
     }
 
+    // Keuzelijst "Alleen afleveringen over": onderwerpen, thema's en reeksen, met het aantal afleveringen
+    function vulOver() {
+        const telling = new Map();
+        afleveringen.forEach(ep => ep.over.forEach(w => telling.set(w, (telling.get(w) || 0) + 1)));
+        const veilig = s => String(s).replace(/[&<>"]/g, t => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[t]));
+        const groep = (prefix, label) => {
+            const namen = [...telling].filter(([w]) => w.startsWith(prefix + ':')).sort((a, b) => a[0].localeCompare(b[0], 'nl'));
+            return namen.length ? `<optgroup label="${label}">${namen.map(([w, n]) => `<option value="${veilig(w)}">${veilig(w.slice(2))} (${n})</option>`).join('')}</optgroup>` : '';
+        };
+        $('kiesOver').innerHTML = '<option value="">Alle afleveringen</option>' + groep('o', 'Onderwerpen') + groep('t', "Thema's") + groep('r', 'Reeksen');
+    }
+
     function start() {
         laad().then(data => {
             afleveringen = data;
@@ -642,6 +672,7 @@
                 $(r + 'Cat').innerHTML = '<option value="alle">Alle categorieën</option>' + CATEGORIEEN.map(c => `<option value="${c}">${hoofdletter(c)}</option>`).join('');
             });
 
+            vulOver();
             staat = leesAdres();
             staat.vraag = Object.keys(VRAGEN).find(v => Object.entries(VRAGEN[v]).every(([k, w]) => staat[k] === w)) || null;
             zetFormulier();

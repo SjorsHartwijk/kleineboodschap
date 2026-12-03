@@ -17,6 +17,7 @@
         { href: 'kaart.html', titel: 'Kaart' },
         { href: 'kalender.html', titel: 'Kalender' },
         { href: 'gasten.html', titel: 'Gasten' },
+        { href: 'onderwerpen.html', titel: 'Onderwerpen' },
         { href: 'mijlpalen.html', titel: 'Mijlpalen' },
         { href: 'luisteren.html', titel: 'Luistertip' },
         { href: 'reeks.html', titel: 'Reeks' },

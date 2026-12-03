@@ -26,6 +26,8 @@
                     titel: ep.titel,
                     categorie: ep.categorie,
                     gasten: ep.gasten || [],
+                    onderwerpen: ep.onderwerpen || [],
+                    themas: ep.themas || [],
                     minuten: parseFloat(ep.tijd),
                     datum: new Date(ep.datum),
                 }))
@@ -197,7 +199,18 @@
         const vaakstTeGast = [...tellingGasten.entries()].filter(([, n]) => n === meestGast).map(([naam]) => naam);
         const meesteGasten = hoogste(afl, ep => ep.gasten.length);
 
+        // Onderwerpen en thema's: hoe vaak ze voorkomen, hoogste eerst (met alle afleveringen en zonder nieuws)
+        const telNamen = (eps, veld) => {
+            const t = new Map();
+            eps.forEach(ep => ep[veld].forEach(n => t.set(n, (t.get(n) || 0) + 1)));
+            return [...t].map(([naam, aantal]) => ({ naam, aantal })).sort((a, b) => b.aantal - a.aantal || a.naam.localeCompare(b.naam, 'nl'));
+        };
+        const onderwerpen = telNamen(afl, 'onderwerpen');
+        const onderwerpenZonderNieuws = telNamen(afl.filter(ep => ep.categorie !== 'nieuws'), 'onderwerpen');
+        const themas = telNamen(afl, 'themas');
+
         return {
+            onderwerpen, onderwerpenZonderNieuws, themas,
             langste: opDuur.slice(-5).reverse(),
             kortste: opDuur.slice(0, 5),
             perCategorie,

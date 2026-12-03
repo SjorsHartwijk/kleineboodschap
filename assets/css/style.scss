@@ -987,6 +987,11 @@ nav.navbar.navbar-top {
             font-weight: 700;
             font-size: 1.3rem;
             color: var(--kb-nav-tekst);
+            /* Telefoon: compacter, zodat het hele menu zonder veel scrollen past */
+            @media (max-width: 767.98px) {
+                padding: 7px 0;
+                font-size: 1.1rem;
+            }
             &:hover, &:focus-visible {
                 color: var(--kb-nav-tekst);
                 text-decoration: underline;
@@ -2575,5 +2580,77 @@ main:focus {
     th[scope=row] {
         font-weight: 500;
     }
+}
+
+/* ==========================================================================
+   Onderwerpen (onderwerpen.html): per onderwerp een strookje per jaar en labeltjes
+   ========================================================================== */
+.kb-onderwerp {
+    scroll-margin-top: 120px;
+    .kb-jaarstrook { grid-column: 1 / -1; }
+}
+.kb-onderwerp-naam {
+    font-weight: 500;
+}
+/* Strookje: kleine staafjes per jaar, de piek in inktkleur */
+.kb-jaarstrook {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    margin-top: 2px;
+}
+.kb-gastentop .kb-jaarstrook { margin-top: 8px; }
+.kb-jaarstrook-staven {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 22px;
+    border-bottom: 1px solid var(--kb-border);
+    > span {
+        flex: 1 1 0;
+        height: var(--h);
+        background-color: var(--kb-primary);
+        opacity: .55;
+    }
+    > .is-piek {
+        background-color: var(--kb-text);
+        opacity: 1;
+    }
+}
+.kb-jaarstrook-jaren {
+    display: flex;
+    justify-content: space-between;
+    font-size: .6875rem;
+    line-height: 1.6;
+    color: var(--kb-muted);
+    font-variant-numeric: tabular-nums;
+}
+/* Labeltje met een streepje in de kleur van de categorie */
+.kb-afllabel-cat {
+    border-bottom-width: 3px;
+    &[data-cat=nieuws] { border-bottom-color: var(--kb-cat-nieuws); }
+    &[data-cat=achtergrond] { border-bottom-color: var(--kb-cat-achtergrond); }
+    &[data-cat=interview] { border-bottom-color: var(--kb-cat-interview); }
+    &[data-cat=reportage] { border-bottom-color: var(--kb-cat-reportage); }
+}
+/* Gekozen onderwerp (via het adres) licht even op */
+.is-gemarkeerd {
+    animation: kb-oplichten 2.4s ease-out;
+}
+@keyframes kb-oplichten {
+    0%, 30% { background-color: color-mix(in srgb, var(--kb-primary) 14%, transparent); }
+    100% { background-color: transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .is-gemarkeerd { animation: none; outline: 2px solid var(--kb-primary); outline-offset: 4px; }
+}
+/* Onderwerpen bij een aflevering in de tabel op Afleveringen */
+.kb-tabelonderwerpen {
+    display: block;
+    margin-top: 4px;
+    font-size: .8125rem;
+    color: var(--kb-muted);
+    a { color: inherit; }
+    a:hover { color: var(--kb-primary); }
 }
 }

@@ -7,7 +7,7 @@
     <script src="assets/js/theme.js?v=20261119a"></script>
     <script src="assets/js/instellingen.js?v=20261119a"></script>
     <link rel="stylesheet" href="assets/vendor/bootstrap-6.0.0-alpha.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261203a">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203d">
     <link rel="preload" href="assets/fonts/geist-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/alegreya-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -33,7 +33,7 @@
     <div data-layout="nav"></div>
     <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
     <script src="assets/js/cookies.js?v=20261203b"></script>
-    <script src="assets/js/layout.js?v=20261203a"></script>
+    <script src="assets/js/layout.js?v=20261203b"></script>
         <main class="flex-shrink-0">
             <section id="about" class="py-12">
                 <div class="container">
@@ -65,6 +65,9 @@
                                             <li><code>categorie</code>: <code>nieuws</code>, <code>achtergrond</code>, <code>reportage</code> of <code>interview</code></li>
                                             <li><code>latitude</code> en <code>longitude</code>: de locatie, alleen bij afleveringen over een plek in het park</li>
                                             <li><code>gasten</code>: de gasten van een interview of achtergrondaflevering, gescheiden door een puntkomma</li>
+                                            <li><code>onderwerpen</code>: waar de aflevering over gaat, zoals een attractie, sprookje of show, gescheiden door een puntkomma (maximaal drie, bij nieuws vijf)</li>
+                                            <li><code>themas</code>: het thema, zoals <em>Geschiedenis</em> of <em>Muziek</em>, gescheiden door een puntkomma</li>
+                                            <li><code>reeks</code>: de vaste reeks, zoals <em>Mijmeren met</em> of <em>De Glazen Bol</em></li>
                                         </ul>
                                         <p class="mb-0 kb-muted">Het bestand is kommagescheiden en UTF-8. Titels met een komma staan tussen aanhalingstekens. Openen in Excel? Gebruik dan <em>Gegevens &gt; Van tekst/CSV</em>, zodat letters als ë en é goed worden weergegeven.</p>
                                     </details>
@@ -95,7 +98,7 @@
                                         Wat kan ik allemaal bekijken op deze website?
                                         <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
                                     </summary>
-                                    <div class="accordion-body">Op de <a href="./" title="Statistieken">homepage</a> vind je kerncijfers, records, trends, voorspellingen en grafieken. Verder is er een doorzoekbaar overzicht van <a href="afleveringen.html" title="Afleveringen">alle afleveringen</a>, een <a href="kaart.html" title="Kaart">kaart</a> met de plekken in het park waar afleveringen over gaan, een <a href="kalender.html" title="Kalender">kalender</a>, een overzicht van alle <a href="gasten.html" title="Gasten">gasten</a> en een pagina met <a href="mijlpalen.html" title="Mijlpalen, records en voorspellingen">mijlpalen, records en voorspellingen</a>, bijvoorbeeld wanneer de volgende aflevering waarschijnlijk verschijnt. Met <a href="reeks.html" title="Reeks">Reeks</a> zie je je eigen luisterstatistieken. Weet je niet wat je wilt luisteren? De <a href="luisteren.html" title="Wat zal ik luisteren?">luistertip</a> zoekt afleveringen die passen in de tijd die je hebt. In de <a href="speeltuin.html" title="Speeltuin">Speeltuin</a> bouw je zelf grafieken met de data. In januari en februari staat Wrapped in het menu: een overzicht van het afgelopen jaar, waarin je ook je favoriete afleveringen kunt kiezen en als afbeelding kunt delen. Alle data kun je <a href="#data-downloaden" title="Data downloaden">downloaden</a>.</div>
+                                    <div class="accordion-body">Op de <a href="./" title="Statistieken">homepage</a> vind je kerncijfers, records, trends, voorspellingen en grafieken. Verder is er een doorzoekbaar overzicht van <a href="afleveringen.html" title="Afleveringen">alle afleveringen</a>, een <a href="kaart.html" title="Kaart">kaart</a> met de plekken in het park waar afleveringen over gaan, een <a href="kalender.html" title="Kalender">kalender</a>, een overzicht van alle <a href="gasten.html" title="Gasten">gasten</a>, alle <a href="onderwerpen.html" title="Onderwerpen">onderwerpen</a> waar afleveringen over gaan, en een pagina met <a href="mijlpalen.html" title="Mijlpalen, records en voorspellingen">mijlpalen, records en voorspellingen</a>, bijvoorbeeld wanneer de volgende aflevering waarschijnlijk verschijnt. Met <a href="reeks.html" title="Reeks">Reeks</a> zie je je eigen luisterstatistieken. Weet je niet wat je wilt luisteren? De <a href="luisteren.html" title="Wat zal ik luisteren?">luistertip</a> zoekt afleveringen die passen in de tijd die je hebt. In de <a href="speeltuin.html" title="Speeltuin">Speeltuin</a> bouw je zelf grafieken met de data. In januari en februari staat Wrapped in het menu: een overzicht van het afgelopen jaar, waarin je ook je favoriete afleveringen kunt kiezen en als afbeelding kunt delen. Alle data kun je <a href="#data-downloaden" title="Data downloaden">downloaden</a>.</div>
                                 </details>
                                 <details class="accordion-item" id="faq-speeltuin" name="over-faq">
                                     <summary class="accordion-header">
@@ -195,7 +198,7 @@
                                   "name": "Wat kan ik allemaal bekijken op deze website?",
                                   "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Op de <a href=\"https://kbdata.nl/\">homepage</a> vind je kerncijfers, records, trends, voorspellingen en grafieken. Verder is er een doorzoekbaar overzicht van <a href=\"https://kbdata.nl/afleveringen.html\">alle afleveringen</a>, een <a href=\"https://kbdata.nl/kaart.html\">kaart</a> met de plekken in het park waar afleveringen over gaan, een <a href=\"https://kbdata.nl/kalender.html\">kalender</a>, een overzicht van alle <a href=\"https://kbdata.nl/gasten.html\">gasten</a> en een pagina met <a href=\"https://kbdata.nl/mijlpalen.html\">mijlpalen, records en voorspellingen</a>, bijvoorbeeld wanneer de volgende aflevering waarschijnlijk verschijnt. Met <a href=\"https://kbdata.nl/reeks.html\">Reeks</a> zie je je eigen luisterstatistieken. Weet je niet wat je wilt luisteren? De <a href=\"https://kbdata.nl/luisteren.html\">luistertip</a> zoekt afleveringen die passen in de tijd die je hebt. In de <a href=\"https://kbdata.nl/speeltuin.html\">Speeltuin</a> bouw je zelf grafieken met de data. In januari en februari staat Wrapped in het menu: een overzicht van het afgelopen jaar, waarin je ook je favoriete afleveringen kunt kiezen en als afbeelding kunt delen. Alle data kun je <a href=\"https://kbdata.nl/over.html#data-downloaden\">downloaden</a>."
+                                    "text": "Op de <a href=\"https://kbdata.nl/\">homepage</a> vind je kerncijfers, records, trends, voorspellingen en grafieken. Verder is er een doorzoekbaar overzicht van <a href=\"https://kbdata.nl/afleveringen.html\">alle afleveringen</a>, een <a href=\"https://kbdata.nl/kaart.html\">kaart</a> met de plekken in het park waar afleveringen over gaan, een <a href=\"https://kbdata.nl/kalender.html\">kalender</a>, een overzicht van alle <a href=\"https://kbdata.nl/gasten.html\">gasten</a>, alle <a href=\"https://kbdata.nl/onderwerpen.html\">onderwerpen</a> waar afleveringen over gaan, en een pagina met <a href=\"https://kbdata.nl/mijlpalen.html\">mijlpalen, records en voorspellingen</a>, bijvoorbeeld wanneer de volgende aflevering waarschijnlijk verschijnt. Met <a href=\"https://kbdata.nl/reeks.html\">Reeks</a> zie je je eigen luisterstatistieken. Weet je niet wat je wilt luisteren? De <a href=\"https://kbdata.nl/luisteren.html\">luistertip</a> zoekt afleveringen die passen in de tijd die je hebt. In de <a href=\"https://kbdata.nl/speeltuin.html\">Speeltuin</a> bouw je zelf grafieken met de data. In januari en februari staat Wrapped in het menu: een overzicht van het afgelopen jaar, waarin je ook je favoriete afleveringen kunt kiezen en als afbeelding kunt delen. Alle data kun je <a href=\"https://kbdata.nl/over.html#data-downloaden\">downloaden</a>."
                                   }
                                 },
                                 {

@@ -23,7 +23,7 @@
     <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="assets/vendor/bootstrap-6.0.0-alpha.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261203a">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203d">
     <link rel="preload" href="assets/fonts/geist-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/alegreya-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
@@ -34,14 +34,14 @@
         <div data-layout="nav"></div>
         <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
         <script src="assets/js/cookies.js?v=20261203b"></script>
-        <script src="assets/js/layout.js?v=20261203a"></script>
+        <script src="assets/js/layout.js?v=20261203b"></script>
         <section class="afleveringen pt-12">
             <div class="container">
                 <div class="row">
                     <div class="col-12">
                         <div class="mb-7">
                             <h1 class="kb-paginakop">Afleveringen</h1>
-                            <p>Hier staan alle afleveringen van Kleine Boodschap, de nieuwste bovenaan en 100 per pagina. Zoek op titel, onderwerp, afleveringsnummer of categorie.</p>
+                            <p>Hier staan alle afleveringen van Kleine Boodschap, de nieuwste bovenaan en 100 per pagina. Zoek op titel, afleveringsnummer, categorie, onderwerp, thema of reeks. Klik op een onderwerp om alle afleveringen erover te zien.</p>
                             <p>Liever per dag van het jaar? Bekijk dan de <a href="kalender.html">kalender</a>.</p>
                             <label for="searchInput" class="visually-hidden">Zoek een aflevering</label>
                             <div class="input-group">
@@ -97,6 +97,17 @@
                 let pagina = 1;
 
                 const veilig = s => String(s).replace(/[&<>"']/g, t => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[t]));
+                // Onderwerpen, thema's en reeks als links naar onderwerpen.html (zelfde adres als daar)
+                const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' en ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+                const kenmerken = ep => [
+                    ...(ep.onderwerpen || []).map(n => ['o', n]),
+                    ...(ep.themas || []).map(n => ['t', n]),
+                    ...(ep.reeks ? [['r', ep.reeks]] : []),
+                ];
+                const kenmerkLinks = ep => {
+                    const k = kenmerken(ep);
+                    return k.length ? `<span class="kb-tabelonderwerpen">${k.map(([p, n]) => `<a href="onderwerpen.html#${p}-${slug(n)}">${veilig(n)}</a>`).join(' · ')}</span>` : '';
+                };
                 const datum = d => { const [j, m, dg] = d.split('-'); return `${dg}-${m}-${j}`; };
                 const aantalPaginas = () => Math.max(1, Math.ceil(gefilterd.length / PER_PAGINA));
                 const stuk = p => gefilterd.slice((p - 1) * PER_PAGINA, p * PER_PAGINA);
@@ -115,7 +126,7 @@
                     body.innerHTML = rijen.length ? rijen.map(ep => `
                         <tr>
                             <td>${veilig(ep.id)}</td>
-                            <td>${veilig(ep.titel)}</td>
+                            <td>${veilig(ep.titel)}${kenmerkLinks(ep)}</td>
                             <td><span class="d-inline-flex align-items-center gap-3"><span class="kb-legendablokje ${veilig(ep.categorie)}" aria-hidden="true"></span>${veilig(ep.categorie)}</span></td>
                             <td class="small text-nowrap">${veilig(ep.tijd)} min</td>
                             <td class="small text-nowrap">${datum(ep.datum)}</td>
@@ -147,7 +158,8 @@
                 function filter() {
                     const zoek = zoekveld.value.trim().toLowerCase();
                     gefilterd = zoek
-                        ? alle.filter(ep => ep.titel.toLowerCase().includes(zoek) || String(ep.id) === zoek || ep.categorie.toLowerCase() === zoek)
+                        ? alle.filter(ep => ep.titel.toLowerCase().includes(zoek) || String(ep.id) === zoek || ep.categorie.toLowerCase() === zoek
+                            || kenmerken(ep).some(([, n]) => n.toLowerCase().includes(zoek)))
                         : alle;
                 }
 

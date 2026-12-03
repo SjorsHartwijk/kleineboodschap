@@ -50,6 +50,7 @@ function updateWrapped() {
     }
 
     document.getElementById("stats").innerHTML = statistiekKaarten(filteredEpisodes, selectedCategory);
+    toonOnderwerpenTop(filteredEpisodes, selectedYear, selectedCategory);
 
     // 🔹 Sorteer afleveringen voor de tabel (1 januari → 31 december)
     const sortedEpisodes = [...filteredEpisodes].sort((a, b) => new Date(a.datum) - new Date(b.datum));
@@ -107,12 +108,62 @@ function statistiekKaarten(afleveringen, categorie) {
     return kaarten.join('');
 }
 
+// 🔹 Top 3 van de onderwerpen van dit jaar; gelijke aantallen delen een plek
+function toonOnderwerpenTop(afleveringen, jaar, categorie) {
+    const veilig = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const slug = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+        .replace(/&/g, ' en ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const telling = new Map();
+    afleveringen.forEach(ep => (ep.onderwerpen || []).forEach(o => telling.set(o, (telling.get(o) || 0) + 1)));
+    const items = [...telling].map(([naam, aantal]) => ({ naam, aantal }))
+        .sort((a, b) => b.aantal - a.aantal || a.naam.localeCompare(b.naam, 'nl'));
+
+    const uitleg = document.getElementById('onderwerpenUitleg');
+    const doel = document.getElementById('onderwerpenTop');
+    if (!items.length) {
+        uitleg.textContent = '';
+        doel.innerHTML = `<p>Voor deze keuze zijn er nog geen onderwerpen.</p>`;
+        return;
+    }
+    const metOnderwerp = afleveringen.filter(ep => (ep.onderwerpen || []).length).length;
+    uitleg.textContent = `Waar ging het in ${jaar} het vaakst over? Geteld over ${metOnderwerp} van de ${afleveringen.length} afleveringen${categorie === 'all' ? '' : ` in de categorie ${categorie}`}.`;
+
+    const groepen = [];
+    items.forEach(item => {
+        const plek = 1 + items.filter(x => x.aantal > item.aantal).length;
+        if (plek > 3) return;
+        const g = groepen.find(x => x.aantal === item.aantal);
+        if (g) g.namen.push(item.naam); else groepen.push({ plek, aantal: item.aantal, namen: [item.naam] });
+    });
+    const link = n => `<a href="onderwerpen.html#o-${slug(n)}">${veilig(n)}</a>`;
+    const opsomming = namen => {
+        const getoond = namen.length > 4 ? namen.slice(0, 3) : namen;
+        const rest = namen.length - getoond.length;
+        const delen = getoond.map(link);
+        if (rest) delen.push(`${rest} andere`);
+        return delen.length < 2 ? delen[0] : delen.slice(0, -1).join(', ') + ' en ' + delen[delen.length - 1];
+    };
+    const hoogste = groepen[0].aantal;
+    doel.innerHTML = `
+        <ol class="kb-gastentop mb-5" aria-label="Top 3 onderwerpen van ${jaar}">
+            ${groepen.map((g, i) => `
+                <li class="${i === 0 ? 'is-eerste' : ''}">
+                    <span class="kb-gastentop-plek">${g.plek}</span>
+                    <span class="kb-gastentop-midden">
+                        <span class="kb-gastentop-namen">${opsomming(g.namen)}${g.namen.length > 1 ? ' <span class="kb-muted small">(gedeeld)</span>' : ''}</span>
+                        <span class="kb-gastentop-staaf" style="width: ${(g.aantal / hoogste * 100).toFixed(1)}%" aria-hidden="true"></span>
+                    </span>
+                    <span class="kb-gastentop-aantal">${g.aantal}×</span>
+                </li>`).join('')}
+        </ol>`;
+}
+
 // De grafiek wordt één keer gemaakt zodra hij in beeld komt (kbGrafiek in theme.js) en daarna
 // alleen nog bijgewerkt; tot hij er is, telt alleen de laatste config
 let barChartConfig;
 function updateChart(filteredEpisodes) {
     const config = chartConfig(filteredEpisodes);
-    if (barChart) { barChart.destroy(); barChart = new Chart(barChart.canvas, config); return; }
+    if (barChart) { barChart.destroy(); barChart = new Chart(document.getElementById('barChart'), config); return; }
     const eerste = !barChartConfig;
     barChartConfig = config;
     if (eerste) kbGrafiek(document.getElementById('barChart'), () => barChartConfig).then(g => { barChart = g; });

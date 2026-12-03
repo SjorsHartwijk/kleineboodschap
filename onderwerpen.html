@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="assets/js/theme.js?v=20261119a"></script>
+    <script src="assets/js/instellingen.js?v=20261119a"></script>
+    <link rel="stylesheet" href="assets/vendor/bootstrap-6.0.0-alpha.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203d">
+    <link rel="preload" href="assets/fonts/geist-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/alegreya-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#154666"/>
+    <title>Onderwerpen van Kleine Boodschap | Kleine Boodschap Data</title>
+    <meta name="description" content="Waar gaat Kleine Boodschap over? Per attractie, sprookje, show en plek zie je in welke afleveringen het centraal stond en wanneer er het meest over gepraat werd. Ook per thema en reeks.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://kbdata.nl/onderwerpen.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Kleine Boodschap Data">
+    <meta property="og:title" content="Onderwerpen van Kleine Boodschap | Kleine Boodschap Data">
+    <meta property="og:description" content="Waar gaat Kleine Boodschap over? Per attractie, sprookje, show en plek zie je in welke afleveringen het centraal stond en wanneer er het meest over gepraat werd. Ook per thema en reeks.">
+    <meta property="og:url" content="https://kbdata.nl/onderwerpen.html">
+    <meta property="og:image" content="https://kbdata.nl/assets/images/opengraph.png">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="d-flex flex-column h-100">
+    <!-- Navigation-->
+    <div data-layout="nav"></div>
+    <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
+    <script src="assets/js/cookies.js?v=20261203b"></script>
+    <script src="assets/js/layout.js?v=20261203b"></script>
+    <main class="flex-shrink-0" id="onderwerpen">
+        <section class="py-12">
+            <div class="container">
+                <h1 class="kb-paginakop">Onderwerpen</h1>
+                <p class="kb-speelintro">Waar gaat Kleine Boodschap eigenlijk over? Per attractie, sprookje, show of plek zie je in welke afleveringen het centraal stond, en aan het strookje zie je wanneer er het meest over gepraat werd.</p>
+
+                <div class="kb-speelmodus d-flex flex-wrap column-gap-7 row-gap-1" role="group" aria-label="Kies wat je wilt zien">
+                    <button type="button" class="btn btn-outline-secondary active" data-soort="onderwerpen" aria-pressed="true">Onderwerpen</button>
+                    <button type="button" class="btn btn-outline-secondary" data-soort="themas" aria-pressed="false">Thema's</button>
+                    <button type="button" class="btn btn-outline-secondary" data-soort="reeksen" aria-pressed="false">Reeksen</button>
+                </div>
+
+                <div class="kb-vragen" id="keuzes">
+                    <span class="small kb-muted">Sorteer op</span>
+                    <div class="d-flex flex-wrap gap-3" role="group" aria-label="Sorteren">
+                        <button type="button" class="kb-vraag" data-sort="aantal" aria-pressed="true">Aantal</button>
+                        <button type="button" class="kb-vraag" data-sort="groep" aria-pressed="false">Per groep</button>
+                        <button type="button" class="kb-vraag" data-sort="alfabet" aria-pressed="false">Alfabetisch</button>
+                    </div>
+                    <div class="form-field md:ms-auto" id="nieuwsKeuze">
+                        <input class="check" type="checkbox" id="metNieuws" checked>
+                        <label for="metNieuws">Nieuwsafleveringen meetellen</label>
+                    </div>
+                </div>
+
+                <p class="small kb-muted mb-5" id="uitleg" aria-live="polite">Onderwerpen laden…</p>
+                <div id="lijst"></div>
+
+                <div class="row my-7">
+                    <div class="col-12 2xl:col-9">
+                        <p class="small kb-muted mb-3">Een aflevering krijgt alleen onderwerpen die er echt centraal in staan: maximaal drie, bij nieuws maximaal vijf. Bij nieuws komen ze uit de beschrijving en de show notes, omdat de titel daar vaak een uitspraak uit de aflevering is. Wat lang in aanbouw was, zoals Danse Macabre, komt daardoor vaak terug in het nieuws. Zet het nieuws uit om te zien waar de achtergrond, interviews en reportages over gaan.</p>
+                        <p class="small kb-muted mb-0">Mis je een onderwerp of klopt er iets niet? Laat het me weten via <a href="https://bsky.app/profile/kbdata.nl" target="_blank" rel="noopener">Bluesky</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Details van een aflevering -->
+    <dialog class="dialog" id="afleveringModal" aria-labelledby="afleveringModalTitel">
+        <div class="dialog-header">
+            <h2 class="dialog-title h5" id="afleveringModalTitel">Aflevering</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Sluiten"></button>
+        </div>
+        <div class="dialog-body" id="afleveringModalBody"></div>
+    </dialog>
+    <div data-layout="footer"></div>
+    <script type="module" src="assets/js/bootstrap-global.js"></script>
+    <script src="assets/js/onderwerpenpagina.js?v=20261203a"></script>
+</body>
+
+</html>

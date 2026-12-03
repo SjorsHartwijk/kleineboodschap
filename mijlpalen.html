@@ -7,7 +7,7 @@
     <script src="assets/js/theme.js?v=20261119a"></script>
     <script src="assets/js/instellingen.js?v=20261119a"></script>
     <link rel="stylesheet" href="assets/vendor/bootstrap-6.0.0-alpha.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/style.css?v=20261203a">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261203d">
     <link rel="preload" href="assets/fonts/geist-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/alegreya-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -33,7 +33,7 @@
     <div data-layout="nav"></div>
     <!-- Cookiemelding en Google Analytics (alleen na toestemming) -->
     <script src="assets/js/cookies.js?v=20261203b"></script>
-    <script src="assets/js/layout.js?v=20261203a"></script>
+    <script src="assets/js/layout.js?v=20261203b"></script>
     <main class="flex-shrink-0" id="mijlpalen">
         <div class="container py-12">
             <div class="row mb-7">
@@ -154,7 +154,7 @@
     </main>
     <div data-layout="footer"></div>
 
-    <script src="assets/js/mijlpalen.js?v=20261119a"></script>
+    <script src="assets/js/mijlpalen.js?v=20261203a"></script>
     <script src="assets/js/voorspellingen.js?v=20261119a"></script>
     <script>
         (function () {
@@ -243,9 +243,42 @@
                 if (r.meestGast) blokken.push(record(`${r.meestGast}<small>×</small>`, 'Vaakst te gast', r.vaakstTeGast.map(veilig).join(', '), '<a href="gasten.html">Alle gasten</a>'));
                 if (r.meesteGasten.gasten.length) blokken.push(record(`${r.meesteGasten.gasten.length}<small>gasten</small>`, 'Meeste gasten in één aflevering', veilig(r.meesteGasten.titel), `Aflevering ${r.meesteGasten.id} · ${M.datum(r.meesteGasten.datum)}`));
                 vul('mijlpalenRecords', blokken.join(''));
+                toonOnderwerpRecords(r);
                 // Tooltips activeren. De Bootstrap-module laadt soms later dan de records klaar zijn: dan wachten we op "bootstrap-klaar"
                 const startTooltips = () => document.querySelectorAll('#mijlpalenRecords [data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
                 if (window.bootstrap) startTooltips(); else addEventListener('bootstrap-klaar', startTooltips, { once: true });
+            }
+
+            // Records over onderwerpen en thema's; de groep (zoals Sprookjesbos) staat in onderwerpen.json
+            const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' en ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+            const top5Namen = (lijst, prefix) => `
+                <details class="kb-top5">
+                    <summary>Bekijk de top 5<i class="bi bi-chevron-down" aria-hidden="true"></i></summary>
+                    <ol class="kb-top5-lijst">${lijst.slice(0, 5).map((t, i) => `
+                        <li>
+                            <span class="kb-top5-plek">${i + 1}</span>
+                            <span class="kb-top5-titel"><a href="onderwerpen.html#${prefix}-${slug(t.naam)}">${veilig(t.naam)}</a></span>
+                            <span class="kb-top5-duur">${t.aantal}×</span>
+                        </li>`).join('')}
+                    </ol>
+                </details>`;
+            function toonOnderwerpRecords(r) {
+                if (!r.onderwerpen.length) return;
+                fetch('onderwerpen.json').then(res => res.json()).then(lijst => {
+                    const groep = new Map(lijst.onderwerpen.map(o => [o.naam, o.groep]));
+                    const sprookjes = r.onderwerpen.filter(t => groep.get(t.naam) === 'Sprookjesbos' && t.naam !== 'Sprookjesbos');
+                    const link = (t, prefix) => `<a href="onderwerpen.html#${prefix}-${slug(t.naam)}">${veilig(t.naam)}</a>`;
+                    const blok = (soort, lijst, prefix, uitleg) => lijst.length
+                        ? record(`${lijst[0].aantal}<small>afl.</small>`, soort, link(lijst[0], prefix), uitleg, top5Namen(lijst, prefix), 'col-12 md:col-6')
+                        : '';
+                    const html = [
+                        blok('Meest besproken onderwerp', r.onderwerpen, 'o', 'In alle afleveringen, ook het nieuws'),
+                        blok('Meest besproken buiten het nieuws', r.onderwerpenZonderNieuws, 'o', 'In achtergrond, interviews en reportages'),
+                        blok('Meest besproken sprookje', sprookjes, 'o', 'Uit het Sprookjesbos'),
+                        blok('Meest voorkomend thema', r.themas, 't', '<a href="onderwerpen.html">Alle onderwerpen en thema\'s</a>'),
+                    ].join('');
+                    document.getElementById('mijlpalenRecords').insertAdjacentHTML('beforeend', html);
+                }).catch(() => {});
             }
 
             if (window.kbSnelheid && kbSnelheid.waarde() !== kbSnelheid.STANDAARD) {
