@@ -998,7 +998,8 @@
         "longitude": "5.049103",
         "onderwerpen": [
             "PandaDroom",
-            "Stoomcarrousel"
+            "Stoomcarrousel",
+            "Carrouselpaleis"
         ]
     },
     {
@@ -1636,6 +1637,9 @@
         "gasten": [
             "Tristan Sekeris"
         ],
+        "onderwerpen": [
+            "Waterorgel"
+        ],
         "themas": [
             "Muziek"
         ]
@@ -2022,7 +2026,8 @@
         "categorie": "achtergrond",
         "onderwerpen": [
             "Lavenlaar",
-            "Efteling Bosrijk"
+            "Efteling Bosrijk",
+            "Waterorgel"
         ],
         "reeks": "Reacties van luisteraars"
     },
@@ -2131,7 +2136,8 @@
         "onderwerpen": [
             "Max & Moritz",
             "Aquanura",
-            "Anton Pieck"
+            "Anton Pieck",
+            "Volk van Laaf"
         ]
     },
     {
@@ -2949,7 +2955,8 @@
             "De Wereld van Sindbad",
             "Bäckerei Krümel",
             "Lavenlaar",
-            "Monsieur Cannibale"
+            "Monsieur Cannibale",
+            "De Indische Waterlelies"
         ]
     },
     {
@@ -3147,7 +3154,8 @@
         "onderwerpen": [
             "Bäckerei Krümel",
             "De Wereld van Sindbad",
-            "Winter Efteling"
+            "Winter Efteling",
+            "De Indische Waterlelies"
         ]
     },
     {
@@ -4109,7 +4117,8 @@
             "Bertus Kemmeren"
         ],
         "onderwerpen": [
-            "Efteling Museum"
+            "Efteling Museum",
+            "Game Gallery"
         ],
         "reeks": "In gesprek met"
     },
@@ -6331,7 +6340,8 @@
             "Huis van de Vijf Zintuigen",
             "Villa Pardoes WinterRun",
             "Joris en de Draak",
-            "Pardoes"
+            "Pardoes",
+            "Volk van Laaf"
         ]
     },
     {
@@ -6677,7 +6687,8 @@
         "onderwerpen": [
             "Raveleijn",
             "Sprookjesbos",
-            "Anton Pieck"
+            "Anton Pieck",
+            "Hooghmoed"
         ]
     },
     {
@@ -6718,7 +6729,8 @@
         "onderwerpen": [
             "De Chinese Nachtegaal",
             "Raveleijn",
-            "Gondoletta"
+            "Gondoletta",
+            "Hooghmoed"
         ]
     },
     {
@@ -6754,7 +6766,8 @@
         "onderwerpen": [
             "LEM-terrein",
             "Raveleijn",
-            "Sprookjesbos"
+            "Sprookjesbos",
+            "Hooghmoed"
         ]
     },
     {
@@ -6816,7 +6829,8 @@
             "LEM-terrein",
             "Sprookjesbos",
             "Raveleijn",
-            "Baron 1898"
+            "Baron 1898",
+            "Hooghmoed"
         ]
     },
     {
@@ -6841,7 +6855,8 @@
         "onderwerpen": [
             "Raveleijn",
             "Sprookjesbos",
-            "LEM-terrein"
+            "LEM-terrein",
+            "Hooghmoed"
         ]
     },
     {
@@ -6883,7 +6898,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Sprookjesbos",
-            "Baron 1898"
+            "Baron 1898",
+            "Ravenring"
         ]
     },
     {
@@ -6896,7 +6912,8 @@
         "latitude": "51.647624",
         "longitude": "5.050374",
         "onderwerpen": [
-            "Baron 1898"
+            "Baron 1898",
+            "Hooghmoed"
         ],
         "themas": [
             "Ontwerp en thematisering"
@@ -7063,7 +7080,8 @@
         "onderwerpen": [
             "Raveleijn",
             "Missie Luminar",
-            "Sprookjesbos"
+            "Sprookjesbos",
+            "Ravenring"
         ]
     },
     {
@@ -7091,7 +7109,8 @@
             "Villa Pardoes WinterRun",
             "Raveleijn",
             "Missie Luminar",
-            "Sprookjesbos"
+            "Sprookjesbos",
+            "Ravenring"
         ]
     },
     {
@@ -7114,7 +7133,8 @@
             "Winter Efteling",
             "Raveleijn",
             "LEM-terrein",
-            "Sprookjesbos"
+            "Sprookjesbos",
+            "Ravenring"
         ]
     },
     {
