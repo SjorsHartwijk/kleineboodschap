@@ -4,6 +4,14 @@
 // omgerekend naar de gekozen afspeelsnelheid (instellingen.js).
 
 (function () {
+    // In januari en februari (net als het menu in layout.js) wijst de eerste tekstlink naar Wrapped van vorig jaar
+    const openingLink = document.getElementById('openingLink1');
+    const nu = new Date();
+    if (openingLink && nu.getMonth() <= 1) {
+        openingLink.href = 'wrapped.html';
+        openingLink.textContent = `Kleine Boodschap Wrapped ${nu.getFullYear() - 1}`;
+    }
+
     const M = window.kbMijlpalen;
     if (!M) return;
     const $ = id => document.getElementById(id);
