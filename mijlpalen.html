@@ -265,8 +265,9 @@
             function toonOnderwerpRecords(r) {
                 if (!r.onderwerpen.length) return;
                 fetch('onderwerpen.json').then(res => res.json()).then(lijst => {
-                    const groep = new Map(lijst.onderwerpen.map(o => [o.naam, o.groep]));
-                    const sprookjes = r.onderwerpen.filter(t => groep.get(t.naam) === 'Sprookjesbos' && t.naam !== 'Sprookjesbos');
+                    // Alleen echte sprookjes: poorten, horeca en andere plekken in het Sprookjesbos hebben "sprookje": false
+                    const sprookje = new Set(lijst.onderwerpen.filter(o => o.groep === 'Sprookjesbos' && o.sprookje !== false && o.naam !== 'Sprookjesbos').map(o => o.naam));
+                    const sprookjes = r.onderwerpen.filter(t => sprookje.has(t.naam));
                     const link = (t, prefix) => `<a href="onderwerpen.html#${prefix}-${slug(t.naam)}">${veilig(t.naam)}</a>`;
                     const blok = (soort, lijst, prefix, uitleg) => lijst.length
                         ? record(`${lijst[0].aantal}<small>afl.</small>`, soort, link(lijst[0], prefix), uitleg, top5Namen(lijst, prefix), 'col-12 md:col-6')

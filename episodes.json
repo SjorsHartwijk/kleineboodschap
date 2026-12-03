@@ -7,7 +7,10 @@
         "datum": "2017-12-30",
         "categorie": "achtergrond",
         "latitude": "51.649621",
-        "longitude": "5.055513"
+        "longitude": "5.055513",
+        "onderwerpen": [
+            "Strookrijk"
+        ]
     },
     {
         "id": "2",
@@ -88,7 +91,10 @@
         "titel": "Ons Fons",
         "tijd": "94",
         "datum": "2018-02-12",
-        "categorie": "nieuws"
+        "categorie": "nieuws",
+        "onderwerpen": [
+            "Strookrijk"
+        ]
     },
     {
         "id": "9",
@@ -235,7 +241,9 @@
         "latitude": "51.645490",
         "longitude": "5.047561",
         "onderwerpen": [
-            "Efteling Loonsche Land"
+            "Efteling Loonsche Land",
+            "'t Verdiende Loon",
+            "De Proeftuyn"
         ]
     },
     {
@@ -332,7 +340,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Negen Pleinen Festijn",
-            "Europalaan"
+            "Europalaan",
+            "Stichting Natuurpark de Efteling"
         ]
     },
     {
@@ -380,7 +389,8 @@
         "latitude": "51.656997",
         "longitude": "5.040410",
         "onderwerpen": [
-            "Kaatsheuvel"
+            "Kaatsheuvel",
+            "Schelfhorst Plein"
         ],
         "themas": [
             "Overnachten"
@@ -408,7 +418,8 @@
         "latitude": "51.649490",
         "longitude": "5.044586",
         "onderwerpen": [
-            "Dwarrelplein"
+            "Dwarrelplein",
+            "De Vrolijke Noot"
         ]
     },
     {
@@ -431,7 +442,8 @@
         "datum": "2018-08-06",
         "categorie": "nieuws",
         "onderwerpen": [
-            "Negen Pleinen Festijn"
+            "Negen Pleinen Festijn",
+            "De Vrolijke Noot"
         ]
     },
     {
@@ -442,7 +454,9 @@
         "datum": "2018-08-07",
         "categorie": "achtergrond",
         "onderwerpen": [
-            "Efteling Bosrijk"
+            "Efteling Bosrijk",
+            "Reizenrijk",
+            "Strookrijk"
         ],
         "themas": [
             "Plannen en toekomst"
@@ -477,7 +491,8 @@
         "datum": "2018-08-20",
         "categorie": "nieuws",
         "onderwerpen": [
-            "Symbolica"
+            "Symbolica",
+            "Reizenrijk"
         ]
     },
     {
@@ -516,7 +531,8 @@
         "datum": "2018-09-10",
         "categorie": "achtergrond",
         "onderwerpen": [
-            "Winter Efteling"
+            "Winter Efteling",
+            "Zeven Mijls Zomer"
         ]
     },
     {
@@ -540,6 +556,9 @@
         "categorie": "reportage",
         "latitude": "51.648425",
         "longitude": "5.043599",
+        "onderwerpen": [
+            "Robert-Jaap Jansen"
+        ],
         "themas": [
             "Entertainment en shows"
         ]
@@ -628,7 +647,8 @@
         "onderwerpen": [
             "Kabouterdorp",
             "Winter Efteling",
-            "Huis van de Vijf Zintuigen"
+            "Huis van de Vijf Zintuigen",
+            "Plaetjesmakers"
         ]
     },
     {
@@ -847,7 +867,8 @@
         "datum": "2019-02-11",
         "categorie": "achtergrond",
         "onderwerpen": [
-            "Efteling Hotel"
+            "Efteling Hotel",
+            "Gelagkamer"
         ]
     },
     {
@@ -936,7 +957,8 @@
         "datum": "2019-03-07",
         "categorie": "achtergrond",
         "onderwerpen": [
-            "Efteling Loonsche Land"
+            "Efteling Loonsche Land",
+            "De Proeftuyn"
         ],
         "themas": [
             "Plannen en toekomst"
@@ -1079,7 +1101,8 @@
             "De Oude Tufferbaan",
             "De Zes Zwanen",
             "Efteling Bosrijk",
-            "Anton Pieck"
+            "Anton Pieck",
+            "Kogeloog"
         ]
     },
     {
@@ -1256,7 +1279,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Negen Pleinen Festijn",
-            "Efteling Museum"
+            "Efteling Museum",
+            "Twinkel"
         ]
     },
     {
@@ -1313,7 +1337,9 @@
             "Boukje Koop"
         ],
         "onderwerpen": [
-            "Efteling Loonsche Land"
+            "Efteling Loonsche Land",
+            "'t Verdiende Loon",
+            "Bosrijkse Brouw"
         ]
     },
     {
@@ -1655,7 +1681,8 @@
             "Boukje Koop"
         ],
         "onderwerpen": [
-            "Efteling Hotel"
+            "Efteling Hotel",
+            "Hotel de Bottle"
         ],
         "themas": [
             "Overnachten"
@@ -1750,7 +1777,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Polles Keuken",
-            "Max & Moritz"
+            "Max & Moritz",
+            "Witte Paard"
         ]
     },
     {
@@ -1990,7 +2018,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Max & Moritz",
-            "Monsieur Cannibale"
+            "Monsieur Cannibale",
+            "Frau Boltes Küche"
         ]
     },
     {
@@ -2073,7 +2102,8 @@
         "onderwerpen": [
             "Max & Moritz",
             "Sprookjesboom",
-            "Raveleijn"
+            "Raveleijn",
+            "Efteling Theater"
         ]
     },
     {
@@ -2137,7 +2167,8 @@
             "Max & Moritz",
             "Aquanura",
             "Anton Pieck",
-            "Volk van Laaf"
+            "Volk van Laaf",
+            "Frau Boltes Küche"
         ]
     },
     {
@@ -2209,7 +2240,8 @@
             "Grand Circus Balancé",
             "Efteling Golfpark",
             "Max & Moritz",
-            "Aquanura"
+            "Aquanura",
+            "Reizenrijk"
         ]
     },
     {
@@ -2279,7 +2311,8 @@
             "Ivo Südmeier"
         ],
         "onderwerpen": [
-            "Efteling Loonsche Land"
+            "Efteling Loonsche Land",
+            "Keienspoor"
         ],
         "themas": [
             "Natuur en duurzaamheid"
@@ -2451,6 +2484,9 @@
         "longitude": "5.053032",
         "gasten": [
             "Peter Persoon"
+        ],
+        "onderwerpen": [
+            "Stichting Natuurpark de Efteling"
         ]
     },
     {
@@ -2526,7 +2562,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Speelbos Nest",
-            "Efteling Hotel"
+            "Efteling Hotel",
+            "Verwende Nest"
         ]
     },
     {
@@ -2689,7 +2726,8 @@
         "datum": "2021-04-12",
         "categorie": "nieuws",
         "onderwerpen": [
-            "Speelbos Nest"
+            "Speelbos Nest",
+            "Holle Bolle Gijs"
         ]
     },
     {
@@ -2718,7 +2756,8 @@
         ],
         "onderwerpen": [
             "Efteling Golfpark",
-            "Lavenlaar"
+            "Lavenlaar",
+            "Efteling Theater"
         ],
         "reeks": "In gesprek met"
     },
@@ -2752,6 +2791,9 @@
         "categorie": "reportage",
         "latitude": "51.648425",
         "longitude": "5.043599",
+        "onderwerpen": [
+            "Efteling Theater"
+        ],
         "themas": [
             "Entertainment en shows",
             "Personeel en achter de schermen"
@@ -2806,7 +2848,8 @@
         "latitude": "51.647854",
         "longitude": "5.052708",
         "onderwerpen": [
-            "Speelbos Nest"
+            "Speelbos Nest",
+            "Ruigrijk"
         ]
     },
     {
@@ -2866,6 +2909,9 @@
         "gasten": [
             "Arnoud Schellenberg",
             "Mayoni Oosterhoff"
+        ],
+        "onderwerpen": [
+            "Efteling Radio"
         ]
     },
     {
@@ -3059,6 +3105,9 @@
         "gasten": [
             "René Merkelbach"
         ],
+        "onderwerpen": [
+            "Efteling Theater"
+        ],
         "themas": [
             "Muziek",
             "Entertainment en shows"
@@ -3235,6 +3284,10 @@
         "categorie": "interview",
         "gasten": [
             "Frans Goenee"
+        ],
+        "onderwerpen": [
+            "Likkebaerd",
+            "Marerijk"
         ],
         "themas": [
             "Eten, drinken en winkels"
@@ -3444,6 +3497,10 @@
         "categorie": "interview",
         "gasten": [
             "Frans Goenee"
+        ],
+        "onderwerpen": [
+            "Likkebaerd",
+            "Marerijk"
         ],
         "reeks": "In gesprek met"
     },
@@ -3671,7 +3728,8 @@
             "Danse Macabre",
             "Spookslot",
             "Raveleijn",
-            "Café-Restaurant"
+            "Café-Restaurant",
+            "Wapen van Raveleijn"
         ]
     },
     {
@@ -3773,6 +3831,10 @@
         "categorie": "interview",
         "gasten": [
             "Anja Klis"
+        ],
+        "onderwerpen": [
+            "Herautenplein",
+            "Marerijk"
         ],
         "reeks": "In gesprek met"
     },
@@ -4039,6 +4101,9 @@
         "categorie": "interview",
         "gasten": [
             "Maria Kuijsters"
+        ],
+        "onderwerpen": [
+            "Station de Oost"
         ]
     },
     {
@@ -4282,6 +4347,9 @@
         "gasten": [
             "Loet Smits"
         ],
+        "onderwerpen": [
+            "Ruigrijk"
+        ],
         "themas": [
             "Personeel en achter de schermen"
         ]
@@ -4512,7 +4580,8 @@
             "Zomer Efteling",
             "Jokie",
             "Danse Macabre",
-            "Kaatsheuvel"
+            "Kaatsheuvel",
+            "In den Swarte Kat"
         ]
     },
     {
@@ -4534,7 +4603,8 @@
             "Domien Verschuuren"
         ],
         "onderwerpen": [
-            "Bäckerei Krümel"
+            "Bäckerei Krümel",
+            "Herautenplein"
         ],
         "reeks": "Mijmeren met"
     },
@@ -4771,6 +4841,10 @@
         "gasten": [
             "Willem Sikkers"
         ],
+        "onderwerpen": [
+            "Reizenrijk",
+            "Marerijk"
+        ],
         "themas": [
             "Fans, media en verzamelen"
         ],
@@ -4965,7 +5039,8 @@
         "latitude": "51.648746",
         "longitude": "5.048502",
         "onderwerpen": [
-            "Danse Macabre"
+            "Danse Macabre",
+            "'t Koetshuys"
         ]
     },
     {
@@ -5005,7 +5080,8 @@
             "Efteling Grand Hotel",
             "Huyverwoud",
             "Efteling Bosrijk",
-            "Spookslot"
+            "Spookslot",
+            "Poorthuys"
         ]
     },
     {
@@ -5249,7 +5325,8 @@
             "Raveleijn",
             "Efteling Hotel",
             "Huyverwoud",
-            "Piraña"
+            "Piraña",
+            "Soete Inval"
         ]
     },
     {
@@ -5286,7 +5363,8 @@
         "latitude": "51.646629",
         "longitude": "5.040407",
         "onderwerpen": [
-            "Efteling Bosrijk"
+            "Efteling Bosrijk",
+            "Badhuys"
         ]
     },
     {
@@ -5748,7 +5826,8 @@
         "categorie": "nieuws",
         "onderwerpen": [
             "Efteling Grand Hotel",
-            "Aquanura"
+            "Aquanura",
+            "Efteldingen"
         ]
     },
     {
@@ -5828,7 +5907,8 @@
         "onderwerpen": [
             "Efteling Grand Hotel",
             "Huis van de Vijf Zintuigen",
-            "Danse Macabre"
+            "Danse Macabre",
+            "Eiland van de Vijf Zintuigen"
         ]
     },
     {
@@ -5854,7 +5934,8 @@
             "De Vliegende Hollander",
             "Efteling Grand Hotel",
             "Huis van de Vijf Zintuigen",
-            "Efteling Wonder Hotel"
+            "Efteling Wonder Hotel",
+            "Eiland van de Vijf Zintuigen"
         ]
     },
     {
@@ -5900,7 +5981,8 @@
             "Efteling Grand Hotel",
             "Huis van de Vijf Zintuigen",
             "De Prinses op de Erwt",
-            "Efteling Wonder Hotel"
+            "Efteling Wonder Hotel",
+            "Eiland van de Vijf Zintuigen"
         ]
     },
     {
@@ -5911,6 +5993,9 @@
         "datum": "2025-03-24",
         "categorie": "interview",
         "gasten": [
+            "Robert-Jaap Jansen"
+        ],
+        "onderwerpen": [
             "Robert-Jaap Jansen"
         ],
         "themas": [
@@ -5945,7 +6030,8 @@
         ],
         "onderwerpen": [
             "Efteling Golfpark",
-            "Efteling Bosrijk"
+            "Efteling Bosrijk",
+            "Schelfhorst Plein"
         ],
         "reeks": "In gesprek met"
     },
@@ -6016,7 +6102,8 @@
         "latitude": "51.652139",
         "longitude": "5.046906",
         "onderwerpen": [
-            "Stoomtrein"
+            "Stoomtrein",
+            "Bas van Rijsbergen"
         ],
         "themas": [
             "Ontwerp en thematisering",
@@ -6108,7 +6195,8 @@
         "onderwerpen": [
             "Efteling Grand Hotel",
             "Danse Macabre",
-            "Efteling Wonder Hotel"
+            "Efteling Wonder Hotel",
+            "Mystique"
         ]
     },
     {
@@ -6181,7 +6269,8 @@
         "onderwerpen": [
             "Zomer Efteling",
             "Huis van de Vijf Zintuigen",
-            "Efteling Grand Hotel"
+            "Efteling Grand Hotel",
+            "Eiland van de Vijf Zintuigen"
         ]
     },
     {
@@ -6496,7 +6585,8 @@
         "longitude": "5.050952",
         "onderwerpen": [
             "Winter Efteling",
-            "Huis van de Vijf Zintuigen"
+            "Huis van de Vijf Zintuigen",
+            "Eiland van de Vijf Zintuigen"
         ],
         "themas": [
             "Ontwerp en thematisering"
@@ -6592,7 +6682,8 @@
         "onderwerpen": [
             "Raveleijn",
             "Efteling Wonder Hotel",
-            "Sprookjesbos"
+            "Sprookjesbos",
+            "Themasuite (Wonder Hotel)"
         ]
     },
     {
@@ -6644,7 +6735,8 @@
         "datum": "2026-02-09",
         "categorie": "nieuws",
         "onderwerpen": [
-            "Winter Efteling"
+            "Winter Efteling",
+            "Mystique"
         ]
     },
     {
@@ -6913,7 +7005,8 @@
         "longitude": "5.050374",
         "onderwerpen": [
             "Baron 1898",
-            "Hooghmoed"
+            "Hooghmoed",
+            "Karel Willemen"
         ],
         "themas": [
             "Ontwerp en thematisering"
