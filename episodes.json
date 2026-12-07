@@ -7376,5 +7376,20 @@
             "Missie Luminar",
             "Sprookjesbos"
         ]
+    },
+    {
+        "id": "537",
+        "taal": "nl",
+        "titel": "De heropening van Raveleijn",
+        "tijd": "109",
+        "datum": "2026-12-07",
+        "categorie": "reportage",
+        "latitude": "51.653126296260425",
+        "longitude": "5.0468088917232246",
+        "onderwerpen": [
+            "Raveleijn",
+            "Ravenring",
+            "In den Ravenkorf"
+        ]
     }
 ]
