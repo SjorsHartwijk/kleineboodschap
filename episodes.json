@@ -7391,5 +7391,20 @@
             "Ravenring",
             "In den Ravenkorf"
         ]
+    },
+    {
+        "id": "538",
+        "taal": "nl",
+        "titel": "Mijmeren met Louis Laros",
+        "tijd": "137",
+        "datum": "2026-12-14",
+        "categorie": "interview",
+        "gasten": [
+            "Louis Laros"
+        ],
+        "onderwerpen": [
+            "Gemeente Loon op Zand"
+        ],
+        "reeks": "Mijmeren met"
     }
 ]
